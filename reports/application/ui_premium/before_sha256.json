@@ -1,0 +1,37 @@
+{
+  "frontend": {
+    "frontend/src/api.js": "84423160f8550b4124f9e3603aeb71b05e67da08c8e346aa3e18a77627fee92a",
+    "frontend/src/api.test.js": "e2e7af1da17d325eea54005b37c014b293afe367c9353607ee0399f9f50b852e",
+    "frontend/src/App.jsx": "0e9b4448326dcd8c3ef98ed8332b2422d0b3b0b6f8e32d873fade42ddcc466c8",
+    "frontend/src/App.test.jsx": "e7bc2cbb08690e608bc66cb1a43e649f5dce88de1b7489b21ea9739da1c95e1b",
+    "frontend/src/images.js": "e1e5441ce706daf6e2ebcef04c0ec7c830786092227ee04e4dced831200e369c",
+    "frontend/src/images.test.js": "6b90521d3ee8c5f33c7c2cc3fba8d9764d359ca0c166aaf9052c313495cfea57",
+    "frontend/src/main.jsx": "16d04b44521edd00b5ce9d4da87f47da7b487d1ddcbfef9edbc8adc4b589acac",
+    "frontend/src/styles.css": "b09293af63f8a6d405fc1a77e9bb25158cc0c7b68bc9722342136bbffa22c90f",
+    "frontend/src/components/DetectionPreview.jsx": "06b9125e304289ce83b21129abbe0e96fb4e17ee751a1c62dce7f397fa2a8bb6",
+    "frontend/src/components/Icon.jsx": "7ad3b8ed0ce246d14aa59a6edd5a17844f2f3cc33ce3ff1e49892b9acb561538",
+    "frontend/src/components/ModelPanel.jsx": "2372f8afd2a8413cb3c78ed33d051b0c7f5039eac7053d20eb2ed4c427b53a98",
+    "frontend/src/components/Results.jsx": "e3dfe38d9d2ef1f2b62f26f46e7d6fbf8594f9712c57a9d540242c6d42ee4ea1",
+    "frontend/src/test/fixtures.js": "8b34a1f527eb54e7ad719d34d5252932ca7168a89d8c0b1b3e128d7ca8d36dd6",
+    "frontend/src/test/setup.js": "9d19314d628c779fbb1061f7db72dfde6795aa4caccab3d4e36812ac33dfb8ee",
+    "frontend/package.json": "6dc1358c4ec8b94a8ab4780f1f5b99984575cc3ea0e1a43c368057067262818d",
+    "frontend/package-lock.json": "30a844bdacf75cf7da6fc9654eda6862638a28b2e7b62aa88501deafa9bd7107",
+    "frontend/index.html": "74134efa7923c3c70fd2d62d328bda0eb308114532e5c7c4e76950b2939f8ea9"
+  },
+  "protected": {
+    "src/api/config.py": "f34ba6bfbe6e22c19cc40d23461966959ce0054109bce4ed3c37c0fb2aa51d5d",
+    "src/api/inference.py": "8c63bded813b39c354d36aa623823bd1e83e5bcaee6cf407a8a51d561e121c53",
+    "src/api/main.py": "cc8256809c4d66b8abe5a4edbf7755b6f7702e21f5a9b34ce88de3ffff7816e4",
+    "src/api/onnx_engine.py": "a1ff529dbbbf8ecfd4512be8b7bedca65989d6d853d2e2552bc9786976cdd776",
+    "src/api/routes.py": "4b589c30e922e23d92207be4d6a8dc46a70a92f16f7f6414375b93ea832ccc39",
+    "src/api/schemas.py": "848842b9a1d0efffbef32a853867e125956711a025e8372a32b93ba9238a8049",
+    "src/api/verify_onnx.py": "01bc0aa113b6c190298bad351ac1af8bf6f6ee0ccaacdcc7684abf61d009d182",
+    "src/api/__init__.py": "91bb50b8acf98d6e4db6d44280e6f9b888d8da7c6ed98faab211fafab01cda61",
+    "src/mlops/history.py": "3af12d535a14861d35e110876d7ff3afe559007f0bba1261eeffb852bceec69c",
+    "src/mlops/tracking.py": "fc71a6eed88f8b2884b39226b7b134ebdad0774b9750351800b2c8be8c1d26f2",
+    "src/mlops/__init__.py": "2b881520b3f1ac42d63d8851b73fb0cc26fb37a630c37e1784f54e964c7c34d5",
+    "src/mlops/__main__.py": "1628541b55b0f21a118b215262260ffa8b13c2bca0fd1321def624efe374231e",
+    "artifacts/roadguard_B2_onnx/B2_best.onnx": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "artifacts/roadguard_B2_onnx/B2_ONNX_provenance.json": "23723c26b8ad44430936804d072dffba37d744b4b6fcea7acd9df294966bd239"
+  }
+}

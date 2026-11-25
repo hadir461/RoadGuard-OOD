@@ -1,0 +1,129 @@
+{
+  "split": "test_id",
+  "conf": 0.25,
+  "iou_threshold": 0.5,
+  "images_audited": 1582,
+  "images_illustrated": 44,
+  "totals": {
+    "GT": 2302,
+    "B2_TP": 1076,
+    "B4_TP": 1200,
+    "GT_recovered_by_B4": 228,
+    "GT_lost_by_B4": 104
+  },
+  "archive_provenance": {
+    "execution_protocol_sha256": "d291c2453eb3237561c09a4a055416ac10307634e45887347c6458348df616bb",
+    "B4_epoch_conflict": true,
+    "chosen_split": "test_id",
+    "B2_predictions_sha256": "7c798ff6754507e68fba647d0f1d60a40244b39d18ea06a808644e3c777c5a1c",
+    "B2_raw_prediction_count": 105954,
+    "B2_above_fixed_conf_count": 1762,
+    "B4_predictions_sha256": "be0002c111007aa94eb327e3f6066d82abb0f090e401253a773bb67a6f8d08d0",
+    "B4_raw_prediction_count": 89413,
+    "B4_above_fixed_conf_count": 2079,
+    "format_desc": "category_id base=1, bbox=xywh",
+    "calibration_candidates": [
+      {
+        "category_base": 1,
+        "bbox_format": "xywh",
+        "fp_matches": 1565,
+        "fp_total": 1565,
+        "ratio": 1.0
+      },
+      {
+        "category_base": 0,
+        "bbox_format": "xywh",
+        "fp_matches": 0,
+        "fp_total": 1565,
+        "ratio": 0.0
+      },
+      {
+        "category_base": 0,
+        "bbox_format": "xyxy",
+        "fp_matches": 0,
+        "fp_total": 1565,
+        "ratio": 0.0
+      },
+      {
+        "category_base": 1,
+        "bbox_format": "xyxy",
+        "fp_matches": 0,
+        "fp_total": 1565,
+        "ratio": 0.0
+      }
+    ],
+    "audit_sha256": {
+      "paired_images.csv": "1be02b927c8287ebf0597b52646d195c32940d04f0b437a5ee8bd256a3ad262e",
+      "error_instances.csv": "c126f4f078a510555c1efc9bc16e1187ab91ed67477a2376bb471eb7b0dca2df"
+    }
+  },
+  "categories": {
+    "b4_only": {
+      "India": {
+        "matching_images": 24,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 60,
+        "illustrated_images": 4
+      }
+    },
+    "b2_only": {
+      "India": {
+        "matching_images": 14,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 22,
+        "illustrated_images": 4
+      }
+    },
+    "same_gt": {
+      "India": {
+        "matching_images": 181,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 558,
+        "illustrated_images": 4
+      }
+    },
+    "neither": {
+      "India": {
+        "matching_images": 99,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 141,
+        "illustrated_images": 4
+      }
+    },
+    "tradeoff": {
+      "India": {
+        "matching_images": 4,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 19,
+        "illustrated_images": 4
+      }
+    },
+    "more_fp": {
+      "India": {
+        "matching_images": 85,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 211,
+        "illustrated_images": 4
+      }
+    }
+  },
+  "limitations": [
+    "Cas illustratifs non tirés au hasard",
+    "FP/FN hérités du matching déjà effectué et vérifiés avec les prédictions archivées",
+    "IoU des TP reconstruit avec appariement un-à-un uniquement pour les images illustrées",
+    "Sous-types d'erreurs heuristiques, causalité non démontrée",
+    "Aucun entraînement ni inférence, aucune évaluation OOD réalisée"
+  ]
+}

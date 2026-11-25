@@ -1,0 +1,20 @@
+{
+  "tests_passed": 285,
+  "test_errors": 0,
+  "test_failures": 0,
+  "synthetic_new_tests": 12,
+  "local_Torch_installed": false,
+  "new_YOLO_evaluation_executed": false,
+  "training_executed": false,
+  "ID_images_verified": 1582,
+  "ID_labels_verified": 1582,
+  "OOD_images_verified": 2829,
+  "B4_epoch_conflict": {
+    "CSV_maximum_epoch": 48,
+    "archive_manifest_epoch": 49
+  },
+  "archive_SHA_verified": true,
+  "toolkit_CRC_and_members_verified": 19,
+  "protected_files_unchanged": 96,
+  "Kaggle_inputs_or_GPU_verified_remotely": false
+}

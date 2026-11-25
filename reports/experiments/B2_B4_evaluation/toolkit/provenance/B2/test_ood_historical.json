@@ -1,0 +1,25 @@
+{
+  "model": "B2",
+  "split": "test_ood",
+  "domain": "Czech",
+  "evaluation_type": "ood_diagnostic",
+  "checkpoint": "B2_best.pt",
+  "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+  "ultralytics_version": "8.4.211",
+  "images_expected": 2829,
+  "instances_expected": 1745,
+  "imgsz": 640,
+  "batch": 16,
+  "conf": 0.001,
+  "iou_nms": 0.7,
+  "precision": 0.23251186099800047,
+  "recall": 0.25107570868498513,
+  "map50": 0.1486559296185448,
+  "map50_95": 0.05251620377498791,
+  "per_class_map50_95": {
+    "D00": 0.08662282074889772,
+    "D10": 0.05828448864751763,
+    "D20": 0.05256302090749713,
+    "D40": 0.012594484796039146
+  }
+}

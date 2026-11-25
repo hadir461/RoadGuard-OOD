@@ -1,0 +1,18 @@
+{
+  "checked_files": 110,
+  "changed": {
+    "src/analysis/b4_runtime.py": {
+      "before": "203527b4266229eb428b58151334d3063bf0d45d4e728a5f1b5b4404e1a0f54d",
+      "after": "78b6e589a630c3f49e0814b32576beb0ec1bec3a1fd27d9cd08d92fd0792014e"
+    },
+    "src/analysis/b4_prepare.py": {
+      "before": "7db0bdda257fbfe8e4a269b385fa3b08b507f380d85772112e2d2b15af2b642b",
+      "after": "30cf5aebab0890710fe10f39a043082a176c0b208096d2fe47d6a371db63a350"
+    },
+    "tests/test_b4_yolo11s.py": {
+      "before": "7b84666e8dcabe2f8c8a7bcfc55661e9433225b393b9fec0f1ec9b235786ca23",
+      "after": "94daab5e6be74ad5bc17980f593886b727d8a587ca1244b3f161b9aa89172e47"
+    }
+  },
+  "old_toolkit_unchanged": true
+}

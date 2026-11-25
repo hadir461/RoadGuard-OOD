@@ -1,0 +1,19 @@
+{
+  "B2": {
+    "epochs": 50,
+    "best_logged_epoch": 49,
+    "best_logged_validation_ID_map50_95": 0.21214,
+    "elapsed_50_epochs_seconds": 5420.64,
+    "source": "artifacts/roadguard_B2_fulltrain_artifacts/results.csv",
+    "sha256": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88"
+  },
+  "B3": {
+    "epochs": 50,
+    "best_logged_epoch": 48,
+    "best_logged_validation_ID_map50_95": 0.21518,
+    "elapsed_50_epochs_seconds": 6209.28,
+    "source": "artifacts/RoadGuard_B3_Final_Results/results.csv",
+    "sha256": "540a9e683f6388dbf39fe6957c778d68f963727376582d4a813c52f7319fb7ab"
+  },
+  "B3_minus_B2_validation_ID": 0.003040000000000015
+}

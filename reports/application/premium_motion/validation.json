@@ -1,0 +1,174 @@
+{
+  "timestamp_utc": "2026-11-21T16:03:20.466462+00:00",
+  "scope": "KPI backgrounds/motion and official logo animation only; no redesign",
+  "files_modified": [
+    "frontend/src/App.jsx",
+    "frontend/src/light.css",
+    "frontend/src/components/Sidebar.jsx",
+    "frontend/src/components/ui.jsx"
+  ],
+  "files_created_source": [
+    "frontend/src/components/AnimatedLogo.jsx",
+    "frontend/src/PremiumMotion.test.jsx",
+    "frontend/src/PremiumReducedMotion.test.jsx"
+  ],
+  "files_unchanged_sha256": {
+    "frontend/src/api.js": "84423160f8550b4124f9e3603aeb71b05e67da08c8e346aa3e18a77627fee92a",
+    "frontend/src/api.test.js": "e2e7af1da17d325eea54005b37c014b293afe367c9353607ee0399f9f50b852e",
+    "frontend/src/App.test.jsx": "93f182524547d2a4643782034f75281285d36090763b36e7b94c230686f9440e",
+    "frontend/src/console.css": "5cd77870c158375c2fab22568c4f549e749d2a7b07e549531403b6f45d12c1f8",
+    "frontend/src/Console.test.jsx": "948748d56c1f2dfd7e9b8a67f25d4a53d255701e3827b63ca5b57868679f606b",
+    "frontend/src/Dashboard.test.jsx": "3f1e6f4d263874e822bf38f484a211ced20e3c1c1e7f352e19f1d9da25f81581",
+    "frontend/src/images.js": "e1e5441ce706daf6e2ebcef04c0ec7c830786092227ee04e4dced831200e369c",
+    "frontend/src/images.test.js": "6b90521d3ee8c5f33c7c2cc3fba8d9764d359ca0c166aaf9052c313495cfea57",
+    "frontend/src/InteractionV3.test.jsx": "e553d7d92a47e17562de9783e93b3ea1d3e501fde4e009ebe19529718ae3103a",
+    "frontend/src/main.jsx": "035fa9e54ffb674ac77b6c039286a7dc665e5643a7be766216bb0b2aadf3f4e9",
+    "frontend/src/Motion.test.jsx": "e8592221b8f679df101ea8dc9386ae2363c62b0f1117ba89cd01cbf69afccff6",
+    "frontend/src/navigation.js": "2726f6e9fb90b9f9a82f0cee31f24201bef8a5f549f38dc2639f976775696709",
+    "frontend/src/Navigation.test.jsx": "25336947e26097c91908dfe7eb0ab58ea0da94b46bb91596334f18eaa490dfef",
+    "frontend/src/presentation.js": "d7473fae421281cb72d6d52de39e37d24d0f3cd4e15c88f7def477d0831a3b61",
+    "frontend/src/styles.css": "b09293af63f8a6d405fc1a77e9bb25158cc0c7b68bc9722342136bbffa22c90f",
+    "frontend/src/components/Accordion.jsx": "0e7d6a233483b5e554c29a88a82585d899143ec7e4cf7b88c9341f7954f09592",
+    "frontend/src/components/charts.jsx": "af00c5803c1dc9bf8b24b38ebabe25e9e8f94ff92b955601e7e6b0ca99fd6a25",
+    "frontend/src/components/ConsoleViews.jsx": "88d7f63a162b2740cedf5343257de1d2ee2cf10313f53bc698f61884db0b50cf",
+    "frontend/src/components/DetectionPreview.jsx": "f264b6fef86fa96cab4c8907f32e30958e0382754573ed75503a6469ac013011",
+    "frontend/src/components/Icon.jsx": "24b7b57b56476bc6fed36b70e8928b1c7ffbe4eff1ac20728e862212b3831469",
+    "frontend/src/components/ImageViewport.jsx": "6f711e237f22dab8322631c72c509032c2d916f88d2dd61395a2f898eeeaf54f",
+    "frontend/src/components/LearningChart.jsx": "541bf77f8b9b39791b9b6d2f0fe28e92839581b0c7c86cf2e8b13de4a6af2ed1",
+    "frontend/src/components/ModelPanel.jsx": "a3c235ddb858640d5f20c00c1285579ca5cc98276daf395549b25c8f41394eaa",
+    "frontend/src/components/Results.jsx": "8f1a24e422cfa45a12e7051b1f2ddbd1128eb80607a1c6dcb08d7a7e0ac37472",
+    "frontend/src/components/SourceDetails.jsx": "0d8a04d36372c068dcb6665fc2e3bcbf4bcf78f464cc4b0e67b71b18191fdd9b",
+    "frontend/src/data/experiments.json": "c922b357ea3c69086d4691b627ea0b4730c87429ce9cd3f543b9ee94e9b170d8",
+    "frontend/src/data/learning-history.json": "7b3650fc8884d8f691e40c52ae6f6a36f0852dee8e302336af3fde0f2eab4434",
+    "frontend/src/pages/About.jsx": "b84c3aa347203ba3ce083037d71a0378ff1f324021d01d13e8c0c42f6d9d0917",
+    "frontend/src/pages/Dashboard.jsx": "562d410dd2e6cec34ce6a9e45e0b6ae0f677024a0ca694d38efe7801acfe9545",
+    "frontend/src/pages/Experiments.jsx": "99b70476e3f3ce12c1a1574489531771bba73f6e02fc16aec71184ff8da0862d",
+    "frontend/src/pages/Help.jsx": "a02f723365be3188c3be060bd49dac6a45b7836c93a2c27fbce8cc1cc60546f4",
+    "frontend/src/pages/Model.jsx": "8482e14012982b7266900f4645f7a5578710d5f75a5d527ec6405e94e148c207",
+    "frontend/src/test/fixtures.js": "8b34a1f527eb54e7ad719d34d5252932ca7168a89d8c0b1b3e128d7ca8d36dd6",
+    "frontend/src/test/setup.js": "d2dd6653a76aab268cbff8b8401ce91869bcc6cb4c65f61f6f2f52274d5d1b19",
+    "frontend/public/brand/favicon.svg": "03dc31ab1751e7fa70e56f41eb8c357239bbef61de3f44052c94b7811977407e",
+    "frontend/public/brand/logo-dark.svg": "55a382a45ed8a85152ea09ab8dee435626071ea4e41fe418bf29e83b1258f032",
+    "frontend/public/brand/logo-light.svg": "c58df08102bfbbe27a769196dc3f253a9abc25f781f890d0ac06f65b75a25daf",
+    "frontend/public/brand/README.md": "23f863a2fa75a23a33ff342b579e425fb81a2afd4a12dfb3158f98e69af4296d",
+    "frontend/public/brand/symbol-dark.svg": "2fb65fe985e8843525c9f6ad987bbd28f39332f75d4be3b95a2cb84eba43f395",
+    "frontend/public/brand/symbol-light.svg": "89a24697c5c91648541021556d1b55db3404023c2422d2ca2a54de059b81172a",
+    "src/api/config.py": "f34ba6bfbe6e22c19cc40d23461966959ce0054109bce4ed3c37c0fb2aa51d5d",
+    "src/api/inference.py": "8c63bded813b39c354d36aa623823bd1e83e5bcaee6cf407a8a51d561e121c53",
+    "src/api/main.py": "cc8256809c4d66b8abe5a4edbf7755b6f7702e21f5a9b34ce88de3ffff7816e4",
+    "src/api/onnx_engine.py": "a1ff529dbbbf8ecfd4512be8b7bedca65989d6d853d2e2552bc9786976cdd776",
+    "src/api/routes.py": "4b589c30e922e23d92207be4d6a8dc46a70a92f16f7f6414375b93ea832ccc39",
+    "src/api/schemas.py": "848842b9a1d0efffbef32a853867e125956711a025e8372a32b93ba9238a8049",
+    "src/api/verify_onnx.py": "01bc0aa113b6c190298bad351ac1af8bf6f6ee0ccaacdcc7684abf61d009d182",
+    "src/api/__init__.py": "91bb50b8acf98d6e4db6d44280e6f9b888d8da7c6ed98faab211fafab01cda61",
+    "src/mlops/history.py": "3af12d535a14861d35e110876d7ff3afe559007f0bba1261eeffb852bceec69c",
+    "src/mlops/tracking.py": "fc71a6eed88f8b2884b39226b7b134ebdad0774b9750351800b2c8be8c1d26f2",
+    "src/mlops/__init__.py": "2b881520b3f1ac42d63d8851b73fb0cc26fb37a630c37e1784f54e964c7c34d5",
+    "src/mlops/__main__.py": "1628541b55b0f21a118b215262260ffa8b13c2bca0fd1321def624efe374231e",
+    "frontend/package.json": "912ce1fd87c274337622ea2642df349cb0bcace47ab3f5969a4c1bad0977a868",
+    "frontend/package-lock.json": "ddb6fe80a6ab8eabb8eaff9119130625f6b25ff7545fd85ea600cdc2ec26d1cd",
+    "artifacts/roadguard_B2_onnx/B2_best.onnx": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3"
+  },
+  "source_sha256_after": {
+    "frontend/src/App.jsx": "1c769631dddde1aff88464c1467577e301b367b1f7e182072e9fa266b28e01d2",
+    "frontend/src/light.css": "88d4dbbe1b7d39ea8da28bad8a1cfd8f8457c9678306b335ec5cc8bfefdf3179",
+    "frontend/src/components/Sidebar.jsx": "4d8bbb9f577bd27f9cd4f13b8923c40c184acaa4d9fe3265c6e957445b0b4ab6",
+    "frontend/src/components/ui.jsx": "c2c1e1b85d3b9755310819dfb85711d9148da1c4b6735f883d7c40e13f25d602",
+    "frontend/src/components/AnimatedLogo.jsx": "9c09dc1a6841dafb745423d5ca69825d6388f44513389238c3b8b743eef29197",
+    "frontend/src/PremiumMotion.test.jsx": "0e391d8ad1e10acda3f963ea7b662297f29e2df366eaf872c97cb761f1cb6756",
+    "frontend/src/PremiumReducedMotion.test.jsx": "7022f5cae06a466da14bfb408d93a21f8bbb89ab8f26ef77796a82572cd8ac7a"
+  },
+  "dependencies_added": [],
+  "kpi": {
+    "pastel_pairs": [
+      [
+        "#e8f0ff",
+        "#dcebff"
+      ],
+      [
+        "#e4f8f4",
+        "#d6f4ee"
+      ],
+      [
+        "#e7f9ff",
+        "#d9f2fc"
+      ],
+      [
+        "#f0eaff",
+        "#e4e8ff"
+      ]
+    ],
+    "values_interpolated": false,
+    "entry_ms": 350,
+    "existing_stagger_delays_ms": [
+      0,
+      50,
+      100,
+      150
+    ],
+    "hover_lift_px": 4,
+    "hover_transition_ms": 300,
+    "entry_light_ms": 450,
+    "icon_entry_ms": 350,
+    "secondary_text_min_endpoint_contrast": 5.1,
+    "primary_text_min_endpoint_contrast": 11.61
+  },
+  "logo": {
+    "original_assets_unchanged": true,
+    "source": "Existing four public/brand SVG variants, imported raw and annotated inline",
+    "corners": 4,
+    "road_geometry_unchanged": true,
+    "intro_cleanup_ms": 750,
+    "entry_restarts_on_same_props_rerender": false,
+    "hover": "Brief frame glow and central line translation of 0.6 px",
+    "reduced_motion": "CSS disables all SVG animations and hover glow/translation; KPI Motion disables translation"
+  },
+  "tests": {
+    "command": "npm.cmd test -- --run",
+    "passed": 68,
+    "failed": 0,
+    "files": 10,
+    "previous_scenarios": 60,
+    "new_scenarios": 8,
+    "duration_seconds": 13.1,
+    "warning": "Existing jsdom Window.scrollTo not implemented notices; no test failure"
+  },
+  "build": {
+    "command": "npm.cmd run build",
+    "success": true,
+    "duration_ms": 729,
+    "js_kB": 496.84,
+    "js_gzip_kB": 153.73,
+    "css_kB": 65.57,
+    "css_gzip_kB": 13.68,
+    "assets": [
+      {
+        "path": "frontend/dist/assets/index-Bu4ulZHj.css",
+        "bytes": 65573,
+        "sha256": "c71c7b84fecad52bb7f544042cf47309caf1c76da5ddd9360909bf2be327c443"
+      },
+      {
+        "path": "frontend/dist/assets/index-Bw2kqLkE.js",
+        "bytes": 496841,
+        "sha256": "bcb1b65d1c45b65ca114990959dba9d449c5c89cac9ab5216511b03e3d796911"
+      }
+    ]
+  },
+  "browser": {
+    "inspected": false,
+    "screenshots": [],
+    "reason": "Browser access host unavailable. No native Chrome retry after the previous expired approval.",
+    "css_animation_playback_observed": false
+  },
+  "chrome_manual_check": [
+    "Open http://127.0.0.1:5173/#/overview and reload",
+    "Watch four KPI entries and the original logo drawing; hover cards and logo",
+    "Collapse/expand sidebar and open the mobile menu; check logo proportions",
+    "Refresh metadata: values update directly without replaying entry animations",
+    "Enable prefers-reduced-motion in Chrome DevTools Rendering and reload: cards/logo stay immediately legible and still"
+  ],
+  "limitations": [
+    "DOM/geometry and reduced-motion tests are not native browser animation playback proof",
+    "No backend tests or inference rerun was needed; their sources and B2 artifact are unchanged"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 340060754,
+  "name": "yolo11s.pt",
+  "size": 19313732,
+  "digest": "sha256:85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt",
+  "created_at": "2026-01-13T18:19:55Z",
+  "updated_at": "2026-01-13T18:19:56Z",
+  "release_tag": "v8.4.0",
+  "release_url": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+  "publisher": "glenn-jocher",
+  "binary_downloaded": false
+}

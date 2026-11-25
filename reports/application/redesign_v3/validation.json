@@ -1,0 +1,274 @@
+{
+  "timestamp_utc": "2026-11-21T15:51:43.113665+00:00",
+  "scope": "Frontend V3 only. No backend/model/data/MLflow changes or commit/push",
+  "modified_files": [
+    "frontend/src/App.jsx",
+    "frontend/src/App.test.jsx",
+    "frontend/src/Console.test.jsx",
+    "frontend/src/Dashboard.test.jsx",
+    "frontend/src/light.css",
+    "frontend/src/navigation.js",
+    "frontend/src/Navigation.test.jsx",
+    "frontend/src/components/charts.jsx",
+    "frontend/src/components/Icon.jsx",
+    "frontend/src/components/ModelPanel.jsx",
+    "frontend/src/components/Results.jsx",
+    "frontend/src/components/Sidebar.jsx",
+    "frontend/src/components/ui.jsx",
+    "frontend/src/pages/About.jsx",
+    "frontend/src/pages/Dashboard.jsx",
+    "frontend/src/pages/Experiments.jsx",
+    "frontend/src/pages/Help.jsx",
+    "frontend/src/pages/Model.jsx",
+    "frontend/src/test/setup.js",
+    "README.md",
+    "frontend/package.json",
+    "frontend/package-lock.json"
+  ],
+  "created_files": [
+    "docs/frontend_redesign_v3.md",
+    "frontend/scripts/export-learning-history.mjs",
+    "frontend/src/InteractionV3.test.jsx",
+    "frontend/src/components/Accordion.jsx",
+    "frontend/src/components/ImageViewport.jsx",
+    "frontend/src/components/LearningChart.jsx",
+    "frontend/src/data/learning-history.json"
+  ],
+  "protected_sha256": {
+    "frontend/src/api.js": {
+      "before": "84423160f8550b4124f9e3603aeb71b05e67da08c8e346aa3e18a77627fee92a",
+      "after": "84423160f8550b4124f9e3603aeb71b05e67da08c8e346aa3e18a77627fee92a",
+      "unchanged": true
+    },
+    "frontend/src/images.js": {
+      "before": "e1e5441ce706daf6e2ebcef04c0ec7c830786092227ee04e4dced831200e369c",
+      "after": "e1e5441ce706daf6e2ebcef04c0ec7c830786092227ee04e4dced831200e369c",
+      "unchanged": true
+    },
+    "frontend/src/components/DetectionPreview.jsx": {
+      "before": "f264b6fef86fa96cab4c8907f32e30958e0382754573ed75503a6469ac013011",
+      "after": "f264b6fef86fa96cab4c8907f32e30958e0382754573ed75503a6469ac013011",
+      "unchanged": true
+    },
+    "frontend/src/data/experiments.json": {
+      "before": "c922b357ea3c69086d4691b627ea0b4730c87429ce9cd3f543b9ee94e9b170d8",
+      "after": "c922b357ea3c69086d4691b627ea0b4730c87429ce9cd3f543b9ee94e9b170d8",
+      "unchanged": true
+    },
+    "frontend/public/brand/favicon.svg": {
+      "before": "03dc31ab1751e7fa70e56f41eb8c357239bbef61de3f44052c94b7811977407e",
+      "after": "03dc31ab1751e7fa70e56f41eb8c357239bbef61de3f44052c94b7811977407e",
+      "unchanged": true
+    },
+    "frontend/public/brand/logo-dark.svg": {
+      "before": "55a382a45ed8a85152ea09ab8dee435626071ea4e41fe418bf29e83b1258f032",
+      "after": "55a382a45ed8a85152ea09ab8dee435626071ea4e41fe418bf29e83b1258f032",
+      "unchanged": true
+    },
+    "frontend/public/brand/logo-light.svg": {
+      "before": "c58df08102bfbbe27a769196dc3f253a9abc25f781f890d0ac06f65b75a25daf",
+      "after": "c58df08102bfbbe27a769196dc3f253a9abc25f781f890d0ac06f65b75a25daf",
+      "unchanged": true
+    },
+    "frontend/public/brand/README.md": {
+      "before": "23f863a2fa75a23a33ff342b579e425fb81a2afd4a12dfb3158f98e69af4296d",
+      "after": "23f863a2fa75a23a33ff342b579e425fb81a2afd4a12dfb3158f98e69af4296d",
+      "unchanged": true
+    },
+    "frontend/public/brand/symbol-dark.svg": {
+      "before": "2fb65fe985e8843525c9f6ad987bbd28f39332f75d4be3b95a2cb84eba43f395",
+      "after": "2fb65fe985e8843525c9f6ad987bbd28f39332f75d4be3b95a2cb84eba43f395",
+      "unchanged": true
+    },
+    "frontend/public/brand/symbol-light.svg": {
+      "before": "89a24697c5c91648541021556d1b55db3404023c2422d2ca2a54de059b81172a",
+      "after": "89a24697c5c91648541021556d1b55db3404023c2422d2ca2a54de059b81172a",
+      "unchanged": true
+    },
+    "src/api/config.py": {
+      "before": "f34ba6bfbe6e22c19cc40d23461966959ce0054109bce4ed3c37c0fb2aa51d5d",
+      "after": "f34ba6bfbe6e22c19cc40d23461966959ce0054109bce4ed3c37c0fb2aa51d5d",
+      "unchanged": true
+    },
+    "src/api/inference.py": {
+      "before": "8c63bded813b39c354d36aa623823bd1e83e5bcaee6cf407a8a51d561e121c53",
+      "after": "8c63bded813b39c354d36aa623823bd1e83e5bcaee6cf407a8a51d561e121c53",
+      "unchanged": true
+    },
+    "src/api/main.py": {
+      "before": "cc8256809c4d66b8abe5a4edbf7755b6f7702e21f5a9b34ce88de3ffff7816e4",
+      "after": "cc8256809c4d66b8abe5a4edbf7755b6f7702e21f5a9b34ce88de3ffff7816e4",
+      "unchanged": true
+    },
+    "src/api/onnx_engine.py": {
+      "before": "a1ff529dbbbf8ecfd4512be8b7bedca65989d6d853d2e2552bc9786976cdd776",
+      "after": "a1ff529dbbbf8ecfd4512be8b7bedca65989d6d853d2e2552bc9786976cdd776",
+      "unchanged": true
+    },
+    "src/api/routes.py": {
+      "before": "4b589c30e922e23d92207be4d6a8dc46a70a92f16f7f6414375b93ea832ccc39",
+      "after": "4b589c30e922e23d92207be4d6a8dc46a70a92f16f7f6414375b93ea832ccc39",
+      "unchanged": true
+    },
+    "src/api/schemas.py": {
+      "before": "848842b9a1d0efffbef32a853867e125956711a025e8372a32b93ba9238a8049",
+      "after": "848842b9a1d0efffbef32a853867e125956711a025e8372a32b93ba9238a8049",
+      "unchanged": true
+    },
+    "src/api/verify_onnx.py": {
+      "before": "01bc0aa113b6c190298bad351ac1af8bf6f6ee0ccaacdcc7684abf61d009d182",
+      "after": "01bc0aa113b6c190298bad351ac1af8bf6f6ee0ccaacdcc7684abf61d009d182",
+      "unchanged": true
+    },
+    "src/api/__init__.py": {
+      "before": "91bb50b8acf98d6e4db6d44280e6f9b888d8da7c6ed98faab211fafab01cda61",
+      "after": "91bb50b8acf98d6e4db6d44280e6f9b888d8da7c6ed98faab211fafab01cda61",
+      "unchanged": true
+    },
+    "src/mlops/history.py": {
+      "before": "3af12d535a14861d35e110876d7ff3afe559007f0bba1261eeffb852bceec69c",
+      "after": "3af12d535a14861d35e110876d7ff3afe559007f0bba1261eeffb852bceec69c",
+      "unchanged": true
+    },
+    "src/mlops/tracking.py": {
+      "before": "fc71a6eed88f8b2884b39226b7b134ebdad0774b9750351800b2c8be8c1d26f2",
+      "after": "fc71a6eed88f8b2884b39226b7b134ebdad0774b9750351800b2c8be8c1d26f2",
+      "unchanged": true
+    },
+    "src/mlops/__init__.py": {
+      "before": "2b881520b3f1ac42d63d8851b73fb0cc26fb37a630c37e1784f54e964c7c34d5",
+      "after": "2b881520b3f1ac42d63d8851b73fb0cc26fb37a630c37e1784f54e964c7c34d5",
+      "unchanged": true
+    },
+    "src/mlops/__main__.py": {
+      "before": "1628541b55b0f21a118b215262260ffa8b13c2bca0fd1321def624efe374231e",
+      "after": "1628541b55b0f21a118b215262260ffa8b13c2bca0fd1321def624efe374231e",
+      "unchanged": true
+    },
+    "artifacts/roadguard_B2_onnx/B2_best.onnx": {
+      "before": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+      "after": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+      "unchanged": true
+    },
+    "artifacts/roadguard_B2_onnx/B2_ONNX_provenance.json": {
+      "before": "23723c26b8ad44430936804d072dffba37d744b4b6fcea7acd9df294966bd239",
+      "after": "23723c26b8ad44430936804d072dffba37d744b4b6fcea7acd9df294966bd239",
+      "unchanged": true
+    }
+  },
+  "historical_evidence": [
+    {
+      "run": "B0",
+      "csv": "artifacts/B0_5k_yolo11n_seed42/roadguard_B0_5k_artifacts/results.csv",
+      "sha256": "427dfc68ad9d23bd31125326c33910eec1f7705fbf3e2837427f0607ad937d98",
+      "observed_epochs": 50,
+      "all_exported_fields_match": true
+    },
+    {
+      "run": "B1",
+      "csv": "artifacts/roadguard_B1_5k_artifacts/results.csv",
+      "sha256": "d71d394382f5231ae9ec4e9afe27733496d6ef9afbc9901e280d1363fa6a2605",
+      "observed_epochs": 50,
+      "all_exported_fields_match": true
+    },
+    {
+      "run": "B2",
+      "csv": "artifacts/roadguard_B2_fulltrain_artifacts/results.csv",
+      "sha256": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+      "observed_epochs": 50,
+      "all_exported_fields_match": true
+    },
+    {
+      "run": "B3",
+      "csv": "artifacts/RoadGuard_B3_Final_Results/results.csv",
+      "sha256": "540a9e683f6388dbf39fe6957c778d68f963727376582d4a813c52f7319fb7ab",
+      "observed_epochs": 50,
+      "all_exported_fields_match": true
+    }
+  ],
+  "learning_data_sha256": "7b3650fc8884d8f691e40c52ae6f6a36f0852dee8e302336af3fde0f2eab4434",
+  "dependencies": {
+    "added": {
+      "lucide-react": "1.77.0"
+    },
+    "existing_motion": "14.14.0"
+  },
+  "tests": {
+    "frontend": {
+      "command": "npm.cmd test -- --run",
+      "passed": 60,
+      "failed": 0,
+      "files": 8,
+      "duration_seconds": 13.81,
+      "previous_scenarios_retained": 51,
+      "new_scenarios": 9,
+      "warnings": [
+        "3 jsdom Window.scrollTo not implemented warnings"
+      ]
+    },
+    "python_targeted": {
+      "command": ".venv/Scripts/python.exe -m unittest tests.test_api tests.test_onnx_engine tests.test_cors -v",
+      "passed": 45,
+      "failed": 0,
+      "duration_seconds": 3.174,
+      "full_scientific_suite": false
+    }
+  },
+  "build": {
+    "command": "npm.cmd run build",
+    "success": true,
+    "duration_seconds": 1.15,
+    "js_kB": 492.25,
+    "js_gzip_kB": 152.51,
+    "css_kB": 62.49,
+    "css_gzip_kB": 12.98,
+    "assets": [
+      {
+        "path": "frontend/dist/assets/index-DzkiB6tW.css",
+        "bytes": 62491,
+        "sha256": "2512903327af3a286d9136885dfe947ff0a3934cfb0f849dea4bc4c91f140d31"
+      },
+      {
+        "path": "frontend/dist/assets/index-xwv0sGag.js",
+        "bytes": 492251,
+        "sha256": "fc49353fd1ca46791106d6a23f012ae16b0639441d3d03c437c0b861e715ecb2"
+      }
+    ]
+  },
+  "integration": {
+    "report": "reports/application/redesign_v3/http_integration_with_png.json",
+    "real_onnx": true,
+    "normal_predict_posts": 1,
+    "normal_visualize_posts": 0,
+    "explicit_fallback_png_status": 200,
+    "model_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "image_unchanged": true
+  },
+  "responsive": {
+    "media_query_behaviour_tested_widths": [
+      375,
+      768,
+      1280,
+      1440
+    ],
+    "chart_label_resize_tested": true,
+    "native_pixel_layout_checked": false,
+    "native_overflow_checked": false
+  },
+  "visual_review": {
+    "accepted": false,
+    "screenshots": [],
+    "animations_browser_proof": false,
+    "blockers": [
+      "Browser access host unavailable",
+      "Computer Use app approval timed out"
+    ],
+    "attached_reference_images_present": false,
+    "native_access_bypassed": false
+  },
+  "remaining": [
+    "Human browser validation of all six views, animations, responsive overflow, EXIF and touch gestures",
+    "MLflow availability is checked on demand, not claimed from archived data",
+    "No per-class validation curves are available in the source CSV histories"
+  ]
+}

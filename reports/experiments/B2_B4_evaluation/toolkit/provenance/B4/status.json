@@ -1,0 +1,11 @@
+{
+  "batch": 16,
+  "best_checkpoint_sha256": "b3aabd54eeb8f3be46f5d69a3009a7d7657b6d82c72801d52a7a413ad7c2483a",
+  "checkpoint_bytes": 19180698,
+  "epoch": 50,
+  "experiment": "B4_yolo11s_ID_control_seed42",
+  "last_full_checkpoint": "weights/epoch49.pt",
+  "state": "completed",
+  "training_started": true,
+  "wall_seconds_including_backups": 7578.0179404499995
+}

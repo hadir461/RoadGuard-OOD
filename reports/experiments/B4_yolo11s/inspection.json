@@ -1,0 +1,175 @@
+{
+  "B2_local_checks": {
+    "assets_sha_verified": 28512,
+    "countries": {
+      "train_id": {
+        "India": 5718,
+        "Japan": 6955
+      },
+      "val_id": {
+        "India": 713,
+        "Japan": 870
+      }
+    },
+    "overlap_detected": false,
+    "splits": {
+      "train_id": {
+        "empty_labels": 3771,
+        "images": 12673,
+        "instances": {
+          "D00": 4535,
+          "D10": 3209,
+          "D20": 6579,
+          "D40": 4322
+        }
+      },
+      "val_id": {
+        "empty_labels": 472,
+        "images": 1583,
+        "instances": {
+          "D00": 529,
+          "D10": 428,
+          "D20": 825,
+          "D40": 571
+        }
+      }
+    }
+  },
+  "B3_ID_subset_checks": {
+    "assets_sha_verified": 28512,
+    "countries": {
+      "train_id": {
+        "India": 5718,
+        "Japan": 6955
+      },
+      "val_id": {
+        "India": 713,
+        "Japan": 870
+      }
+    },
+    "overlap_detected": false,
+    "splits": {
+      "train_id": {
+        "empty_labels": 3771,
+        "images": 12673,
+        "instances": {
+          "D00": 4535,
+          "D10": 3209,
+          "D20": 6579,
+          "D40": 4322
+        }
+      },
+      "val_id": {
+        "empty_labels": 472,
+        "images": 1583,
+        "instances": {
+          "D00": 529,
+          "D10": 428,
+          "D20": 825,
+          "D40": 571
+        }
+      }
+    }
+  },
+  "B3_archive": {
+    "CRC": "passed",
+    "entries": 32026,
+    "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\artifacts\\roadguard_B3_china\\roadguard_B3_china_train_val.zip",
+    "sha256": "d01bef4bf7f94684a481a9b2b96b9b8cb95ec994b1a0bb10640088a1a8b9885f"
+  },
+  "China_train_rows_excluded": 1754,
+  "Kaggle_credentials_available": false,
+  "Kaggle_session_verified": false,
+  "blockers_before_GPU": [
+    "Official yolo11s.pt bytes must be downloaded/attached and SHA verified on Kaggle",
+    "Inputs and GPU Tesla T4 availability must be verified in the actual Kaggle session",
+    "Distinct private backup dataset and authenticated upload/readback must succeed",
+    "Human validation before executing the final training cell"
+  ],
+  "dataset_paths": {
+    "B2": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\data\\processed\\roadguard_b2_fulltrain",
+    "B3_reusable": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\data\\processed\\roadguard_b3_china_no_repair_v1"
+  },
+  "experiment": "B4_yolo11s_ID_control_seed42",
+  "historical_B2": {
+    "best_logged_epoch": 49,
+    "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "last_elapsed_seconds": 5420.64,
+    "maximum_logged_map50_95": 0.21214
+  },
+  "inference_executed": false,
+  "limitations": [
+    "Original successful B3 backup notebook was not found locally; backup transport is newly prepared, not remotely tested",
+    "Original B2 initial yolo11n.pt binary identity was not independently archived",
+    "Same seed does not remove initialization/environment noise; no statistical significance from one run",
+    "No detected historical group/hash overlap is not proof of complete trajectory independence"
+  ],
+  "local_data_ready": true,
+  "pretrained": {
+    "binary_downloaded": false,
+    "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt",
+    "created_at": "2026-01-13T18:19:55Z",
+    "digest": "sha256:85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "id": 340060754,
+    "name": "yolo11s.pt",
+    "publisher": "glenn-jocher",
+    "release_tag": "v8.4.0",
+    "release_url": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+    "size": 19313732,
+    "updated_at": "2026-01-13T18:19:56Z"
+  },
+  "saved_B2_E4_revalidation": {
+    "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "metrics": {
+      "map50": 0.48073342774603456,
+      "map50_95": 0.2115190674152087,
+      "per_class_map50": {
+        "D00": 0.4104047905416994,
+        "D10": 0.39150385157322576,
+        "D20": 0.6774951962677016,
+        "D40": 0.44352987260151133
+      },
+      "per_class_map50_95": {
+        "D00": 0.1848115350426251,
+        "D10": 0.1408435087091758,
+        "D20": 0.33472989537771164,
+        "D40": 0.18569133053132256
+      },
+      "precision": 0.5311845192693536,
+      "recall": 0.47663775105745987
+    },
+    "speed_ms_per_image": {
+      "inference": 4.6057304144023465,
+      "loss": 0.0007405110529961809,
+      "postprocess": 0.9978736058121173,
+      "preprocess": 0.8201834579904186
+    },
+    "versions": {
+      "cuda": "13.0",
+      "cudnn": 92700,
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "ultralytics": "8.4.211"
+    }
+  },
+  "source_sha256": {
+    "artifacts/RoadGuard_B3_Final_Results/args.yaml": "6d19a34b3456b54d139495fb03913277c4fcbd78cae7d23e727be36488e8158c",
+    "artifacts/roadguard_B2_fulltrain_artifacts/args.yaml": "36ed2bcc87719f653d6cb4fb35c40adf2671eb894822353a532306665f10696c",
+    "artifacts/roadguard_B2_fulltrain_artifacts/results.csv": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+    "artifacts/roadguard_B2_fulltrain_artifacts/weights/best.pt": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "data/processed/roadguard_b2_fulltrain/data.yaml": "0c35056b76b47799c62262ddaf372a7a979d61654e0b458147326bea7d5a2ef4",
+    "data/processed/roadguard_b2_fulltrain/manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "data/processed/roadguard_b3_china_no_repair_v1/data.yaml": "0c35056b76b47799c62262ddaf372a7a979d61654e0b458147326bea7d5a2ef4",
+    "data/processed/roadguard_b3_china_no_repair_v1/manifest.csv": "299e133a03e87057ce5546064eca76728b27e5d7cbf7fb618937c2fc5d35b318",
+    "reports/data_preparation/test_id.csv": "f9dccfd39f2c032343fd58609968369068f38bc43e9060e0c2c07a25239acb44",
+    "reports/data_preparation/train_id.csv": "49f17d9fb124fdab2b2655556e1a103e5221b3d3db97e893e37ffbd62ac0f4e1",
+    "reports/data_preparation/val_id.csv": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7"
+  },
+  "toolkit": {
+    "bytes": 2103973,
+    "images_included": 0,
+    "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\reports\\experiments\\B4_yolo11s\\B4_yolo11s_toolkit.zip",
+    "sha256": "15ae30d0fc887abe5f638315da1165a53393a4cc64d4044150c1528899dfc70e"
+  },
+  "training_executed": false
+}

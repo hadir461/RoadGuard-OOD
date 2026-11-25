@@ -1,0 +1,161 @@
+{
+  "checked_at_utc": "2026-11-21T13:50:06.095612+00:00",
+  "frontend_tests": {
+    "passed": 43,
+    "previous_unchanged_tests": 33,
+    "new_cases": 10,
+    "seconds": 7.94,
+    "viewport_query_cases": [
+      375,
+      768,
+      1280,
+      1440
+    ],
+    "viewport_scope": "Simulated matchMedia navigation behaviour only; no native layout overflow test"
+  },
+  "python_tests": {
+    "passed": 45,
+    "seconds": 3.037,
+    "modules": [
+      "tests.test_api",
+      "tests.test_onnx_engine",
+      "tests.test_cors"
+    ]
+  },
+  "build": {
+    "success": true,
+    "files": {
+      "frontend\\dist\\index.html": {
+        "bytes": 682,
+        "gzip_level9_bytes": 421
+      },
+      "frontend\\dist\\assets\\index-BSdlffcU.css": {
+        "bytes": 49475,
+        "gzip_level9_bytes": 10395
+      },
+      "frontend\\dist\\assets\\index-C0dS-p68.js": {
+        "bytes": 266146,
+        "gzip_level9_bytes": 81754
+      },
+      "frontend\\dist\\brand\\favicon.svg": {
+        "bytes": 511,
+        "gzip_level9_bytes": 367
+      },
+      "frontend\\dist\\brand\\logo-dark.svg": {
+        "bytes": 875,
+        "gzip_level9_bytes": 491
+      },
+      "frontend\\dist\\brand\\logo-light.svg": {
+        "bytes": 875,
+        "gzip_level9_bytes": 490
+      },
+      "frontend\\dist\\brand\\README.md": {
+        "bytes": 1125,
+        "gzip_level9_bytes": 652
+      },
+      "frontend\\dist\\brand\\symbol-dark.svg": {
+        "bytes": 541,
+        "gzip_level9_bytes": 340
+      },
+      "frontend\\dist\\brand\\symbol-light.svg": {
+        "bytes": 541,
+        "gzip_level9_bytes": 339
+      }
+    }
+  },
+  "new_dependencies": [],
+  "unchanged_frontend_modules_and_tests": [
+    "frontend/src/api.js",
+    "frontend/src/images.js",
+    "frontend/src/components/DetectionPreview.jsx",
+    "frontend/src/components/Results.jsx",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/src/App.test.jsx",
+    "frontend/src/Console.test.jsx",
+    "frontend/src/api.test.js",
+    "frontend/src/images.test.js"
+  ],
+  "protected_hashes_unchanged": {
+    "src/api/config.py": true,
+    "src/api/inference.py": true,
+    "src/api/main.py": true,
+    "src/api/onnx_engine.py": true,
+    "src/api/routes.py": true,
+    "src/api/schemas.py": true,
+    "src/api/verify_onnx.py": true,
+    "src/api/__init__.py": true,
+    "src/mlops/history.py": true,
+    "src/mlops/tracking.py": true,
+    "src/mlops/__init__.py": true,
+    "src/mlops/__main__.py": true,
+    "artifacts/roadguard_B2_onnx/B2_best.onnx": true,
+    "artifacts/roadguard_B2_onnx/B2_ONNX_provenance.json": true
+  },
+  "changed_existing_frontend_files": [
+    "frontend/src/App.jsx",
+    "frontend/src/main.jsx",
+    "frontend/src/components/Icon.jsx",
+    "frontend/src/components/ModelPanel.jsx",
+    "frontend/index.html"
+  ],
+  "logo_assets": {
+    "favicon.svg": {
+      "sha256": "03dc31ab1751e7fa70e56f41eb8c357239bbef61de3f44052c94b7811977407e",
+      "HTTP_status": 200,
+      "viewBox": "0 0 48 48"
+    },
+    "logo-dark.svg": {
+      "sha256": "55a382a45ed8a85152ea09ab8dee435626071ea4e41fe418bf29e83b1258f032",
+      "HTTP_status": 200,
+      "viewBox": "0 0 236 48"
+    },
+    "logo-light.svg": {
+      "sha256": "c58df08102bfbbe27a769196dc3f253a9abc25f781f890d0ac06f65b75a25daf",
+      "HTTP_status": 200,
+      "viewBox": "0 0 236 48"
+    },
+    "symbol-dark.svg": {
+      "sha256": "2fb65fe985e8843525c9f6ad987bbd28f39332f75d4be3b95a2cb84eba43f395",
+      "HTTP_status": 200,
+      "viewBox": "0 0 48 48"
+    },
+    "symbol-light.svg": {
+      "sha256": "89a24697c5c91648541021556d1b55db3404023c2422d2ca2a54de059b81172a",
+      "HTTP_status": 200,
+      "viewBox": "0 0 48 48"
+    }
+  },
+  "historical_snapshot": {
+    "runs": [
+      "B0_5k_yolo11n_seed42",
+      "B1_5k_hsvv065_seed42",
+      "B2_fulltrain_yolo11n_seed42",
+      "B3_china_no_repair_yolo11n_seed42"
+    ],
+    "sources_rehashed": true,
+    "live_MLflow_requests": false
+  },
+  "real_HTTP": {
+    "evidence": "http_integration_with_png.json",
+    "normal_predict_POST_count": 1,
+    "normal_visualize_POST_count": 0,
+    "fallback_test": "separate explicit request",
+    "B2_model_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "source_image_unchanged": true
+  },
+  "browser_visual_review": {
+    "available": false,
+    "reason": "Browser access host unavailable; prior native Chrome denial not bypassed",
+    "screenshots": [],
+    "native_layout_widths_still_pending": [
+      375,
+      768,
+      1280,
+      1440
+    ]
+  },
+  "model_datasets_backend_MLflow_modified": false,
+  "git_commit": false,
+  "git_push": false
+}

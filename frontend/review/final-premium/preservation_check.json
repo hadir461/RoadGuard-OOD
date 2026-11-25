@@ -1,0 +1,71 @@
+{
+  "baseline_files": 84,
+  "changed": {
+    "frontend/src/App.jsx": {
+      "before": "1c769631dddde1aff88464c1467577e301b367b1f7e182072e9fa266b28e01d2",
+      "after": "a5331e73f4a641d09b8cfa715299c2f92de87056c5b39f8e79b9d8615b424d53"
+    },
+    "frontend/src/Console.test.jsx": {
+      "before": "948748d56c1f2dfd7e9b8a67f25d4a53d255701e3827b63ca5b57868679f606b",
+      "after": "0feada48271da6ece2bcee7e1b7455c08320e7960749a2e25d50c715af15876f"
+    },
+    "frontend/src/main.jsx": {
+      "before": "035fa9e54ffb674ac77b6c039286a7dc665e5643a7be766216bb0b2aadf3f4e9",
+      "after": "f6528ed64a20f6058095fc026d9af0951d025587a84f5b32fff51d6e9bb35d2d"
+    },
+    "frontend/src/PremiumMotion.test.jsx": {
+      "before": "0e391d8ad1e10acda3f963ea7b662297f29e2df366eaf872c97cb761f1cb6756",
+      "after": "efe529488b5d0b76476ad6f2f55b20af2c47357c453325066b6cf0333fbe4724"
+    },
+    "frontend/src/components/AnimatedLogo.jsx": {
+      "before": "9c09dc1a6841dafb745423d5ca69825d6388f44513389238c3b8b743eef29197",
+      "after": "e84f8d3d175132a01ba96d392a763cd98ea7a176704c8f8f768a695d6bcec533"
+    },
+    "frontend/src/components/charts.jsx": {
+      "before": "af00c5803c1dc9bf8b24b38ebabe25e9e8f94ff92b955601e7e6b0ca99fd6a25",
+      "after": "b07f157a0677b50814e638f15a6136a844a930222942bc167a8ed5a30de7506b"
+    },
+    "frontend/src/components/Results.jsx": {
+      "before": "8f1a24e422cfa45a12e7051b1f2ddbd1128eb80607a1c6dcb08d7a7e0ac37472",
+      "after": "bc13de6d237473f02b38fd4f15edf00af1ae1b1d387fc8d7083c3517455f02e3"
+    },
+    "frontend/src/components/Sidebar.jsx": {
+      "before": "4d8bbb9f577bd27f9cd4f13b8923c40c184acaa4d9fe3265c6e957445b0b4ab6",
+      "after": "ed6929e0c4ffc9e1354cf471768d48207bcf67229543c79fce19f8bc7923c0cb"
+    },
+    "frontend/src/pages/About.jsx": {
+      "before": "b84c3aa347203ba3ce083037d71a0378ff1f324021d01d13e8c0c42f6d9d0917",
+      "after": "7168fba5ac532f2c3da53dfc8662d4bad3eb8659d13d601e123d7b531fd8a810"
+    },
+    "frontend/src/pages/Dashboard.jsx": {
+      "before": "562d410dd2e6cec34ce6a9e45e0b6ae0f677024a0ca694d38efe7801acfe9545",
+      "after": "af0ae6d3e8da8ff579490d95b7e9677cd41a30cc1875448cdaccbe78cf80bec7"
+    },
+    "frontend/public/brand/favicon.svg": {
+      "before": "03dc31ab1751e7fa70e56f41eb8c357239bbef61de3f44052c94b7811977407e",
+      "after": "1b0da7ea11f2d72f2d18500c33c335546fb4f89324bf08276f7146f3e1c604f8"
+    },
+    "frontend/public/brand/logo-dark.svg": {
+      "before": "55a382a45ed8a85152ea09ab8dee435626071ea4e41fe418bf29e83b1258f032",
+      "after": "ec0ec8193a71e3002e6f76172bbc8de94b9c4c1d5c84e7188c1847b2938c3328"
+    },
+    "frontend/public/brand/logo-light.svg": {
+      "before": "c58df08102bfbbe27a769196dc3f253a9abc25f781f890d0ac06f65b75a25daf",
+      "after": "256f2f02907f85070241b4d74bc98b6694d6112980cdb39f0353f478a5cf9c94"
+    },
+    "frontend/public/brand/README.md": {
+      "before": "23f863a2fa75a23a33ff342b579e425fb81a2afd4a12dfb3158f98e69af4296d",
+      "after": "aface35cf8bf338f601acb244344ab86665922189c567011d079ad2bc75c0f86"
+    },
+    "frontend/public/brand/symbol-dark.svg": {
+      "before": "2fb65fe985e8843525c9f6ad987bbd28f39332f75d4be3b95a2cb84eba43f395",
+      "after": "7e2e59ec53c5c57ca5c68f640eae517b6077a319cb4142039d037df6ce3ef216"
+    },
+    "frontend/public/brand/symbol-light.svg": {
+      "before": "89a24697c5c91648541021556d1b55db3404023c2422d2ca2a54de059b81172a",
+      "after": "7e2e59ec53c5c57ca5c68f640eae517b6077a319cb4142039d037df6ce3ef216"
+    }
+  },
+  "protected_files_unchanged": true,
+  "dependencies_unchanged": true
+}

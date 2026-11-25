@@ -1,0 +1,45 @@
+{
+  "source": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\United_States.zip",
+  "historical_manifest": "reports\\data_preparation\\manifest.csv",
+  "historical_split_manifest": "reports\\data_preparation\\split_manifest.csv",
+  "historical_images_in_inventory": 21041,
+  "historical_images_in_splits": 18667,
+  "US": {
+    "D10": 3295,
+    "D00": 6750,
+    "images": 4805,
+    "empty_xml": 0,
+    "D20": 834,
+    "D40": 135,
+    "near_heldout_candidates": 0,
+    "exact_historical_matches": 0,
+    "internal_exact_duplicate_extra_images": 1,
+    "internal_duplicate_annotation_conflicts": 1
+  },
+  "size_distributions": {
+    "D10": {
+      "tiny_lt_1pct": 1443,
+      "medium_1_5pct": 1594,
+      "large_ge_5pct": 258
+    },
+    "D00": {
+      "tiny_lt_1pct": 2015,
+      "large_ge_5pct": 1266,
+      "medium_1_5pct": 3469
+    },
+    "D20": {
+      "large_ge_5pct": 509,
+      "medium_1_5pct": 290,
+      "tiny_lt_1pct": 35
+    },
+    "D40": {
+      "tiny_lt_1pct": 131,
+      "medium_1_5pct": 4
+    }
+  },
+  "exact_matching_rows": 0,
+  "near_heldout_candidate_pairs": 0,
+  "internal_us_exact_duplicate_extra_images": 1,
+  "internal_us_annotation_conflicts": 1,
+  "note": "Internal exact duplicates need deduplication review, and near candidates are not confirmed duplicates. No automatic deletion. Czech/Norway excluded from B5 training."
+}

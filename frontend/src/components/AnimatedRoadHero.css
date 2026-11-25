@@ -1,0 +1,139 @@
+/* Isolated illustration: no global selectors, assets, fonts or application tokens changed. */
+.road-hero {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  height: 252px;
+  margin: 0 0 24px;
+  overflow: hidden;
+  border: 1px solid #c5dce8;
+  border-radius: var(--radius, 18px);
+  background: #123d43;
+  color: #fff;
+  contain: layout paint;
+}
+
+.road-hero .road-hero__scene,
+.road-hero .road-hero__shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.road-hero .road-hero__shade {
+  background: linear-gradient(90deg, #092235fa 0%, #092235e8 24%, #092235a3 43%, #09223512 70%),
+    linear-gradient(0deg, #071c31ba, transparent 25%);
+}
+
+.road-hero .road-hero__copy {
+  position: relative;
+  max-width: 510px;
+  padding: 35px 34px 64px;
+}
+
+.road-hero .road-hero__eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #b1e1e4;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.road-hero .road-hero__copy h2 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: clamp(26px, 2.8vw, 36px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.road-hero .road-hero__copy h2 span { color: #6be1d3; }
+
+.road-hero .road-hero__copy p {
+  max-width: 365px;
+  margin: 0;
+  color: #e0ebf3;
+  font-size: 14px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.road-hero .road-hero__footer {
+  position: absolute;
+  inset: auto 20px 15px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.road-hero .road-hero__note {
+  color: #d0e2e9;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.road-hero .road-hero__control {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  min-width: 72px;
+  padding: 7px 12px;
+  border: 1px solid #9ddfd259;
+  border-radius: 9px;
+  background: #0b273ce8;
+  color: #eefbf8;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.road-hero .road-hero__control:hover { background: #174b58; }
+.road-hero .road-hero__control:focus-visible { outline: 2px solid #83f3df; outline-offset: 3px; }
+
+.road-hero .road-hero__travel {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transform: scale(var(--road-still, 1));
+  animation: rg-road-approach 9s cubic-bezier(.76, .03, .9, .5) infinite;
+}
+
+.road-hero[data-paused="true"] .road-hero__travel { animation-play-state: paused; }
+
+/* Each feature starts almost invisible at the vanishing point and exits BELOW the
+   SVG clip before restarting. Only transforms/opacity animate; the scenery is static. */
+@keyframes rg-road-approach {
+  0% { transform: scale(.025); opacity: 0; }
+  18% { opacity: .75; }
+  45% { opacity: 1; }
+  100% { transform: scale(5.2); opacity: 1; }
+}
+
+@media (max-width: 700px) {
+  .road-hero { height: 290px; }
+  .road-hero .road-hero__copy { max-width: 380px; padding: 25px 22px 76px; }
+  .road-hero .road-hero__copy p { max-width: 310px; font-size: 13px; }
+  .road-hero .road-hero__shade {
+    background: linear-gradient(100deg, #092235f0, #092235a3 50%, #09223512),
+      linear-gradient(0deg, #071c31dc, transparent 30%);
+  }
+  .road-hero .road-hero__footer { right: 16px; left: 22px; }
+}
+
+@media (max-width: 420px) {
+  .road-hero .road-hero__footer { align-items: flex-end; }
+  .road-hero .road-hero__note { max-width: 165px; font-size: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .road-hero .road-hero__travel { animation: none; opacity: 1; }
+  .road-hero .road-hero__control { display: none; }
+}

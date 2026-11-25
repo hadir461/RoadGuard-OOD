@@ -1,0 +1,24 @@
+{
+  "archive": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\reports\\experiments\\B4_yolo11s\\runtime_fix_v2\\B4_yolo11s_toolkit_v2.zip",
+  "archive_bytes": 2108902,
+  "archive_sha256": "7834aed7b9341f8b3d84e5ac1ceb5443465dfafbd8fc82edb45005aff9c77d83",
+  "historical_metadata_unchanged": true,
+  "old_archive_sha256": "15ae30d0fc887abe5f638315da1165a53393a4cc64d4044150c1528899dfc70e",
+  "protocol_sha256": "de6bd280fc03bb0a18c10e803d40d3518759337c801304fff64f6dd4b2bea8d2",
+  "remote_transport_test_executed_locally": false,
+  "scientific_args_equal_B2": true,
+  "toolkit_files_sha256": {
+    "b2_args.json": "5fb6c6923aca3a077155e84c197da8e897f970549d73cd192d232a3e7df273a2",
+    "b2_manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "b4_args_reference.json": "fbdc86794eb9a2fbd1330d44a9d7461869c5190ffc543e2a99dd3e6249159f62",
+    "b4_backup.py": "3a958e227bab4b926f3d0a4e5b1fbfe3bf562f250f845bd9604134b815246c8a",
+    "b4_runtime.py": "78b6e589a630c3f49e0814b32576beb0ec1bec3a1fd27d9cd08d92fd0792014e",
+    "e4_validate.py": "8091ba869dfa913f55daea4b76d4e8116f074f2f7f2154d8e6dbc9e0105d6a2b",
+    "kaggle_b3_inputs.py": "a6a0a6473773413793d911491cbc50015965cbfa184b2a6bed946ec0a8264190",
+    "kaggle_test_runtime.py": "e794a39b6b15cbbcffc625c9d75b6af7049d55be8fa9ec14003c64f6429fec38",
+    "pretrained.json": "c3f68d70268177449c08252df2e4e9267b91286497e4e7c5de356998691fde1a",
+    "protected_id.json": "040b39e46fa2ab9d280082926d6e04b5847af6851b1f3e9590b0b245b5bb5de3",
+    "protocol.json": "de6bd280fc03bb0a18c10e803d40d3518759337c801304fff64f6dd4b2bea8d2"
+  },
+  "training_executed": false
+}

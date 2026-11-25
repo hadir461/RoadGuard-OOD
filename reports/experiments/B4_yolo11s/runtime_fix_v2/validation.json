@@ -1,0 +1,30 @@
+{
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "environment": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\.venv\\Scripts\\python.exe",
+  "command": ".venv\\Scripts\\python.exe -m unittest discover -s tests -v",
+  "passed_tests": 259,
+  "failures": 0,
+  "errors": 0,
+  "source_sha256": {
+    "src/analysis/b4_runtime.py": "78b6e589a630c3f49e0814b32576beb0ec1bec3a1fd27d9cd08d92fd0792014e",
+    "src/analysis/b4_backup.py": "3a958e227bab4b926f3d0a4e5b1fbfe3bf562f250f845bd9604134b815246c8a",
+    "src/analysis/b4_prepare.py": "30cf5aebab0890710fe10f39a043082a176c0b208096d2fe47d6a371db63a350",
+    "tests/test_b4_yolo11s.py": "94daab5e6be74ad5bc17980f593886b727d8a587ca1244b3f161b9aa89172e47",
+    "tests/test_b4_runtime_fix.py": "003577e82cb958062987f8decb3924bfac0974aef7fa8e8e7d5e044631e1d4aa"
+  },
+  "Kaggle_test_executed": false,
+  "training_executed": false,
+  "dataset_rebuilt": false,
+  "toolkit_validation": {
+    "members": 11,
+    "CRC": "passed",
+    "per_member_SHA": "passed",
+    "standalone_import_without_torch_or_kaggle": "passed"
+  },
+  "protected_inventory": "preservation_check.json",
+  "remaining": [
+    "Real prepare_inputs and get_save_dir preflight in Kaggle",
+    "Real two-version opaque transport test",
+    "Human review before training"
+  ]
+}

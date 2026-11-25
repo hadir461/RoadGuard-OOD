@@ -1,0 +1,14 @@
+{
+  "upstream_cfg.py": {
+    "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.4.211/ultralytics/cfg/__init__.py",
+    "sha256": "5fbb68e11e7d687031df6005c4b7f3c9e5fa74dafe1364f9c916f7d5544ac94f"
+  },
+  "upstream_files.py": {
+    "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.4.211/ultralytics/utils/files.py",
+    "sha256": "c4f6d5967cface67ec0b0d143d03dd89f147139d6b15671dc376393c33edfc58"
+  },
+  "upstream_trainer.py": {
+    "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.4.211/ultralytics/engine/trainer.py",
+    "sha256": "192249bda23072d3b41805ffc6c44211365deffeea6e058751cc3b1c5e7e1c47"
+  }
+}

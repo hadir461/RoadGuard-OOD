@@ -1,0 +1,32 @@
+test_all_known_classes (test_audit.AuditTests.test_all_known_classes) ... ok
+test_cli_refreshes_existing_report (test_audit.AuditTests.test_cli_refreshes_existing_report) ... ok
+test_cli_rejects_output_inside_sources (test_audit.AuditTests.test_cli_rejects_output_inside_sources) ... ok
+test_cli_writes_json_and_preserves_sources (test_audit.AuditTests.test_cli_writes_json_and_preserves_sources) ... ok
+test_directory_without_dataset (test_audit.AuditTests.test_directory_without_dataset) ... ok
+test_invalid_boxes (test_audit.AuditTests.test_invalid_boxes) ... ok
+test_malformed_xml (test_audit.AuditTests.test_malformed_xml) ... ok
+test_missing_box (test_audit.AuditTests.test_missing_box) ... ok
+test_missing_directory (test_audit.AuditTests.test_missing_directory) ... ok
+test_multiple_instances_in_one_xml (test_audit.AuditTests.test_multiple_instances_in_one_xml) ... ok
+test_non_voc_xml (test_audit.AuditTests.test_non_voc_xml) ... ok
+test_one_pixel_box_at_boundary (test_audit.AuditTests.test_one_pixel_box_at_boundary) ... ok
+test_unknown_class (test_audit.AuditTests.test_unknown_class) ... ok
+test_unreadable_xml (test_audit.AuditTests.test_unreadable_xml) ... ok
+test_unsupported_xml_encoding (test_audit.AuditTests.test_unsupported_xml_encoding) ... ok
+test_valid_d00_and_recursive_image_counts (test_audit.AuditTests.test_valid_d00_and_recursive_image_counts) ... ok
+test_case_insensitive_pairing_and_overlapping_inputs (test_audit.RDD2022AuditTests.test_case_insensitive_pairing_and_overlapping_inputs) ... ok
+test_cli_csv_exports_and_source_preservation (test_audit.RDD2022AuditTests.test_cli_csv_exports_and_source_preservation) ... ok
+test_country_counts_metadata_statistics_and_empty_xml (test_audit.RDD2022AuditTests.test_country_counts_metadata_statistics_and_empty_xml) ... ok
+test_duplicate_stems_are_ambiguous (test_audit.RDD2022AuditTests.test_duplicate_stems_are_ambiguous) ... ok
+test_filename_mismatch (test_audit.RDD2022AuditTests.test_filename_mismatch) ... ok
+test_invalid_and_unknown_boxes_are_counted_but_statistics_are_filtered (test_audit.RDD2022AuditTests.test_invalid_and_unknown_boxes_are_counted_but_statistics_are_filtered) ... ok
+test_invalid_dimensions_without_objects (test_audit.RDD2022AuditTests.test_invalid_dimensions_without_objects) ... ok
+test_missing_associations_never_cross_countries_or_splits (test_audit.RDD2022AuditTests.test_missing_associations_never_cross_countries_or_splits) ... ok
+test_pillow_unavailable_is_explicit (test_audit.RDD2022AuditTests.test_pillow_unavailable_is_explicit) ... ok
+test_rdd_bounds_and_legacy_convention (test_audit.RDD2022AuditTests.test_rdd_bounds_and_legacy_convention) ... ok
+test_real_synthetic_decoding_corruption_and_size_mismatch (test_audit.RDD2022AuditTests.test_real_synthetic_decoding_corruption_and_size_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.401s
+
+OK

@@ -1,0 +1,33 @@
+{
+  "country": "Norway",
+  "origin_zip": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\Norway.zip",
+  "source_partition": "Norway/train",
+  "sample_scheme": "simple_random_without_replacement_over_all_annotated_train_images",
+  "random_seed": 20261123,
+  "sampled": 1600,
+  "total_source_images": 8161,
+  "internal_duplicate_groups": 0,
+  "excluded_if_policy_selected": 0,
+  "exact_historical_pairs": 0,
+  "exact_us_pairs": 0,
+  "near_historical_candidate_pairs": 0,
+  "country_counts_within_sample": {
+    "empty_xml": 1029,
+    "D00": 1749,
+    "D00_images": 491,
+    "D10": 369,
+    "D10_images": 201,
+    "D20": 86,
+    "D20_images": 59,
+    "D40": 103,
+    "D40_images": 50
+  },
+  "caution": "Norway is a DEVELOPMENT validation source. Do not report it as a blind final test. Czech is excluded from training/tuning; earlier evaluations explored Czech.",
+  "export": {
+    "images": 1600,
+    "objects": 2307,
+    "excluded_internal_duplicates": 0,
+    "root": "data\\processed\\roadguard_b5_norway_dev_v1",
+    "yaml": "data\\processed\\roadguard_b5_norway_dev_v1\\data_b5_norway_dev.yaml"
+  }
+}

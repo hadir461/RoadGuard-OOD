@@ -247,3 +247,12 @@ mlflow.db
 mlflow.db-*
 
 # DVC metadata (*.dvc, .dvc/ and dvc.lock) remain versionable.
+
+# React dependencies and generated output (keep package-lock.json versionable).
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Isolated local MLflow environment, SQLite database, artifacts and downloads.
+.venv-mlflow/
+.local/mlflow/

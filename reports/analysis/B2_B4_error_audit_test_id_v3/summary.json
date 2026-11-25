@@ -1,0 +1,412 @@
+{
+  "experiment": "RoadGuard_B2_B4_error_analysis_v1",
+  "split": "test_id",
+  "country_use_policy": "ID analysis for error hypotheses; no test-driven hyperparameter tuning",
+  "method": "score-descending greedy one-to-one, same-class IoU matching",
+  "confidence_threshold": 0.25,
+  "match_iou_threshold": 0.5,
+  "error_subtypes": "heuristiques de triage, PAS TIDE strict",
+  "metrics_warning": "Precision/recall de cette analyse @ conf=0.25, IoU=0.5 ne sont ni les valeurs Ultralytics de synthèse ni les AP/mAP",
+  "images": 1582,
+  "gt_objects": 2302,
+  "GT_by_class": {
+    "D00": 540,
+    "D10": 410,
+    "D20": 815,
+    "D40": 537
+  },
+  "negative_images_by_country": {
+    "India": 393,
+    "Japan": 79
+  },
+  "raw_pred_counts": {
+    "B2": 105954,
+    "B4": 89413
+  },
+  "excluded_degenerate_low_conf_predictions": {
+    "B2": {
+      "total": 4,
+      "width_non_positive": 2,
+      "height_non_positive": 2
+    },
+    "B4": {}
+  },
+  "exclusion_policy": "Uniquement boites width<=0 ou height<=0 avec score<0.25; comptees et exclues; rejet si score>=0.25",
+  "archive_sha256": "dcc60d3882570c3b1607b555fef353b24d82cbc3a1a08c66add9b0021b084498",
+  "manifest_sha256": "f9dccfd39f2c032343fd58609968369068f38bc43e9060e0c2c07a25239acb44",
+  "original_comparison": [
+    {
+      "B2": 0.5593087278030435,
+      "B4": 0.5512226904355452,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": -0.008086037367498355,
+      "delta_percentage_points": -0.8086037367498355,
+      "metric": "precision",
+      "relative_change_percent": -1.4457198619553446
+    },
+    {
+      "B2": 0.48358128452280047,
+      "B4": 0.5144009308633947,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.030819646340594198,
+      "delta_percentage_points": 3.08196463405942,
+      "metric": "recall",
+      "relative_change_percent": 6.373209081283433
+    },
+    {
+      "B2": 0.48825612837361987,
+      "B4": 0.509614098414221,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.021357970040601137,
+      "delta_percentage_points": 2.1357970040601137,
+      "metric": "map50",
+      "relative_change_percent": 4.374337319993195
+    },
+    {
+      "B2": 0.222287166346195,
+      "B4": 0.23312605363645486,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.010838887290259863,
+      "delta_percentage_points": 1.0838887290259862,
+      "metric": "map50_95",
+      "relative_change_percent": 4.8760742549478255
+    },
+    {
+      "B2": 0.45581154415959513,
+      "B4": 0.46403098193881687,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.008219437779221739,
+      "delta_percentage_points": 0.8219437779221739,
+      "metric": "D00_map50",
+      "relative_change_percent": 1.8032535341719722
+    },
+    {
+      "B2": 0.21248193911602525,
+      "B4": 0.21940446386031706,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.006922524744291808,
+      "delta_percentage_points": 0.6922524744291808,
+      "metric": "D00_map50_95",
+      "relative_change_percent": 3.2579356029463664
+    },
+    {
+      "B2": 0.39216451875029734,
+      "B4": 0.4193227350021526,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.02715821625185527,
+      "delta_percentage_points": 2.7158216251855274,
+      "metric": "D10_map50",
+      "relative_change_percent": 6.925209944642572
+    },
+    {
+      "B2": 0.14846791078846586,
+      "B4": 0.16328016461169548,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.01481225382322962,
+      "delta_percentage_points": 1.481225382322962,
+      "metric": "D10_map50_95",
+      "relative_change_percent": 9.976737562053948
+    },
+    {
+      "B2": 0.6570470527365163,
+      "B4": 0.6648876556822292,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.007840602945712871,
+      "delta_percentage_points": 0.7840602945712871,
+      "metric": "D20_map50",
+      "relative_change_percent": 1.1933092025993832
+    },
+    {
+      "B2": 0.343302234397345,
+      "B4": 0.343215724406006,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": -8.650999133896775e-05,
+      "delta_percentage_points": -0.008650999133896775,
+      "metric": "D20_map50_95",
+      "relative_change_percent": -0.025199367400224763
+    },
+    {
+      "B2": 0.4480013978480705,
+      "B4": 0.49021502103368525,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.042213623185614724,
+      "delta_percentage_points": 4.221362318561472,
+      "metric": "D40_map50",
+      "relative_change_percent": 9.42265434625508
+    },
+    {
+      "B2": 0.18489658108294393,
+      "B4": 0.20660386166780076,
+      "better_direction": "higher",
+      "delta_B4_minus_B2": 0.021707280584856825,
+      "delta_percentage_points": 2.1707280584856825,
+      "metric": "D40_map50_95",
+      "relative_change_percent": 11.740228217156172
+    },
+    {
+      "B2": 4.275811168139851,
+      "B4": 10.282492482932676,
+      "better_direction": "lower",
+      "delta_B4_minus_B2": 6.006681314792825,
+      "delta_percentage_points": null,
+      "metric": "inference_ms_per_image",
+      "relative_change_percent": 140.4805095124435
+    }
+  ],
+  "error_subtypes_count": [
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FN",
+      "subtype": "class_confusion_candidate",
+      "count": 14
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FN",
+      "subtype": "localization_or_duplicate_candidate",
+      "count": 73
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FN",
+      "subtype": "unmatched_or_low_confidence",
+      "count": 331
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FP",
+      "subtype": "class_confusion_candidate",
+      "count": 13
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FP",
+      "subtype": "duplicate_candidate",
+      "count": 19
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FP",
+      "subtype": "localization_candidate",
+      "count": 84
+    },
+    {
+      "model": "B2",
+      "country": "India",
+      "error": "FP",
+      "subtype": "unmatched_or_background",
+      "count": 56
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "class_confusion_candidate",
+      "count": 23
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "localization_or_duplicate_candidate",
+      "count": 161
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "unmatched_or_low_confidence",
+      "count": 624
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "class_confusion_candidate",
+      "count": 27
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "duplicate_candidate",
+      "count": 46
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "localization_candidate",
+      "count": 218
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "unmatched_or_background",
+      "count": 223
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FN",
+      "subtype": "class_confusion_candidate",
+      "count": 18
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FN",
+      "subtype": "localization_or_duplicate_candidate",
+      "count": 87
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FN",
+      "subtype": "unmatched_or_low_confidence",
+      "count": 284
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FP",
+      "subtype": "class_confusion_candidate",
+      "count": 17
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FP",
+      "subtype": "duplicate_candidate",
+      "count": 15
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FP",
+      "subtype": "localization_candidate",
+      "count": 118
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "error": "FP",
+      "subtype": "unmatched_or_background",
+      "count": 86
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "class_confusion_candidate",
+      "count": 33
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "localization_or_duplicate_candidate",
+      "count": 174
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FN",
+      "subtype": "unmatched_or_low_confidence",
+      "count": 506
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "class_confusion_candidate",
+      "count": 44
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "duplicate_candidate",
+      "count": 63
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "localization_candidate",
+      "count": 235
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "error": "FP",
+      "subtype": "unmatched_or_background",
+      "count": 301
+    }
+  ],
+  "fixed_threshold_summary": [
+    {
+      "model": "B2",
+      "country": "India",
+      "class": "all",
+      "GT": 677,
+      "TP": 259,
+      "FP": 172,
+      "FN": 418,
+      "precision_at_fixed_conf": 0.600928,
+      "recall_at_fixed_conf": 0.38257,
+      "f1_at_fixed_conf": 0.467509,
+      "negative_images": 393,
+      "negative_images_with_FP": 17
+    },
+    {
+      "model": "B2",
+      "country": "Japan",
+      "class": "all",
+      "GT": 1625,
+      "TP": 817,
+      "FP": 514,
+      "FN": 808,
+      "precision_at_fixed_conf": 0.613824,
+      "recall_at_fixed_conf": 0.502769,
+      "f1_at_fixed_conf": 0.552774,
+      "negative_images": 79,
+      "negative_images_with_FP": 14
+    },
+    {
+      "model": "B4",
+      "country": "India",
+      "class": "all",
+      "GT": 677,
+      "TP": 288,
+      "FP": 236,
+      "FN": 389,
+      "precision_at_fixed_conf": 0.549618,
+      "recall_at_fixed_conf": 0.425406,
+      "f1_at_fixed_conf": 0.4796,
+      "negative_images": 393,
+      "negative_images_with_FP": 25
+    },
+    {
+      "model": "B4",
+      "country": "Japan",
+      "class": "all",
+      "GT": 1625,
+      "TP": 912,
+      "FP": 643,
+      "FN": 713,
+      "precision_at_fixed_conf": 0.586495,
+      "recall_at_fixed_conf": 0.561231,
+      "f1_at_fixed_conf": 0.573585,
+      "negative_images": 79,
+      "negative_images_with_FP": 16
+    }
+  ]
+}

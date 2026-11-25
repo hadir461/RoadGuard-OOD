@@ -1,0 +1,13 @@
+{
+  "frontend/review/final-premium/before_sha256.json": "8f3031479cf76eb6c7f484d081be8ef9c0df63c2cd7b8fddd36ecc99a93c4c18",
+  "frontend/review/final-premium/build.txt": "391c8636ec59a9e202ac85c2b4644d35a8c7e7f7165787a7ed5e8af272030631",
+  "frontend/review/final-premium/build_final.txt": "a14ba0846a42414f82681cf6037e5a8b5ef60af1faab7eede188c0080234e64d",
+  "frontend/review/final-premium/preservation_check.json": "33b2f82c196f6a6f1bdb345e920252c53f2975ca5ce57281563eba338b881b01",
+  "frontend/review/final-premium/README.md": "4baab1600b9b5ce44a31cab82a3e2e268c85dd00f16833c72cc92b024bd3c497",
+  "frontend/review/final-premium/validation.json": "dc8cca23052e06486edd129739c4f9860127936d5ce16cdb743abd6570d22edb",
+  "frontend/review/final-premium/vitest.txt": "43683ca73d7bd6eba8bf05de029e379ef265a18c3eefcdeb5bba3109390cab16",
+  "frontend/review/final-premium/vitest_complete.txt": "b10a5bbeaae49721b66043f3b54963c81586f1877c1b1780e8bbee3c703a4434",
+  "frontend/review/final-premium/vitest_final.txt": "f801331ca0c8f7717501717c99f00dca28fc6373ed28546705961b187192273b",
+  "frontend/review/final-premium/vitest_pass.txt": "82fa683694d0b9bac9b7d2e4a1b1ebb1a520207da3a7fff9959c8fa30254750f",
+  "reports/application/final_premium/http_integration.json": "ee986b69e3bc463c68ead43e0784e3426484ed46d4d699761e1fc8849f6ccb72"
+}

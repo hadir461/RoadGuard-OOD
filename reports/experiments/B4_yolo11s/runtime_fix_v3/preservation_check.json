@@ -1,0 +1,23 @@
+{
+  "checked_files": 140,
+  "changed": {
+    "src/analysis/b4_backup.py": {
+      "before": "3a958e227bab4b926f3d0a4e5b1fbfe3bf562f250f845bd9604134b815246c8a",
+      "after": "a10938a4228b2b0e321134ac13c638be010eaa53fea7369ec5224710af1c1b79"
+    },
+    "src/analysis/b4_prepare.py": {
+      "before": "30cf5aebab0890710fe10f39a043082a176c0b208096d2fe47d6a371db63a350",
+      "after": "111cc5ff4e7a2762e1971d07e0584c57549026c4dd43d4da132ee0635656a26b"
+    },
+    "tests/test_b4_runtime_fix.py": {
+      "before": "003577e82cb958062987f8decb3924bfac0974aef7fa8e8e7d5e044631e1d4aa",
+      "after": "42379d2331b865fa555bc33dce6a1f4b10b59704b7d863a86be3cc4c05a738c2"
+    },
+    "tests/test_b4_yolo11s.py": {
+      "before": "94daab5e6be74ad5bc17980f593886b727d8a587ca1244b3f161b9aa89172e47",
+      "after": "e1e2b8572ee0fa724d0dbaac9a9fc672b74dd24427c1aa92e50e1bd6e4b9f699"
+    }
+  },
+  "V2_delivery_unchanged": true,
+  "scientific_runtime_unchanged": true
+}

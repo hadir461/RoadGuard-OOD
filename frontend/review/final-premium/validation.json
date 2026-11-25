@@ -1,0 +1,22 @@
+{
+  "React_tests": 72,
+  "test_files": 11,
+  "build": "passed",
+  "bundle_JS_bytes": 501442,
+  "new_dependencies": [],
+  "real_HTTP_status": "passed",
+  "real_backend": "B2 ONNX Runtime CPU",
+  "normal_predict_POSTs": 1,
+  "normal_visualize_POSTs": 0,
+  "explicit_PNG_test": true,
+  "browser_visual_review": "blocked: browser host unavailable and Chrome access not approved",
+  "screenshots": [],
+  "actual_native_layout_widths_verified": [],
+  "responsive_semantic_tests": "375,768,1280,1440px via existing jsdom media-query simulations; no pixel layout proof",
+  "limitations": [
+    "Browser EXIF/layout and visible animation playback require manual validation",
+    "Vite warns that the JS chunk exceeds 500 kB",
+    "Existing jsdom Window.scrollTo warnings"
+  ],
+  "source_preservation": "preservation_check.json"
+}

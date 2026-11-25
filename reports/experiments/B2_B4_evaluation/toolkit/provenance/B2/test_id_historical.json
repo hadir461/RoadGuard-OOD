@@ -1,0 +1,24 @@
+{
+  "model": "B2",
+  "split": "test_id",
+  "domain": "India_Japan",
+  "checkpoint": "B2_best.pt",
+  "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+  "ultralytics_version": "8.4.211",
+  "images_expected": 1582,
+  "instances_expected": 2302,
+  "imgsz": 640,
+  "batch": 16,
+  "conf": 0.001,
+  "iou_nms": 0.7,
+  "precision": 0.5593087278030435,
+  "recall": 0.48358128452280047,
+  "map50": 0.48825612837361987,
+  "map50_95": 0.222287166346195,
+  "per_class_map50_95": {
+    "D00": 0.21248193911602525,
+    "D10": 0.14846791078846586,
+    "D20": 0.343302234397345,
+    "D40": 0.18489658108294393
+  }
+}

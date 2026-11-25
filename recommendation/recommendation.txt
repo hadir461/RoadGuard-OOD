@@ -1,0 +1,12 @@
+Bonjour Nour, bonjour Hadir,
+Merci pour votre travail et pour le cadrage détaillé de votre projet.
+Je trouve la proposition très intéressante, aussi bien sur le plan du Deep Learning que sur celui de la robustesse des modèles. Le choix de RDD2022 et l'approche ID/OOD donnent une réelle dimension expérimentale au projet. Je valide donc le sujet et son orientation générale.
+Quelques recommandations pour la suite :
+Commencez par réaliser un véritable audit du dataset avant de figer les partitions, notamment concernant la répartition des classes et les éventuels déséquilibres entre pays.
+Veillez à bien maîtriser le protocole expérimental ID/OOD pour garantir une comparaison pertinente et éviter toute fuite de données.
+Pour la partie Deep Learning, privilégiez d'abord une baseline YOLO11n solide, puis comparez progressivement les variantes proposées.
+Gardez un bon équilibre entre les expérimentations Deep Learning et la partie MLOps. Attention à ne pas consacrer trop de temps à l'infrastructure au détriment de l'analyse des résultats.
+Le cadrage est globalement bien construit. Vous pouvez donc passer à la phase de réalisation en gardant un périmètre maîtrisé.
+Bon courage à vous deux !
+Bien cordialement,
+Haythem

@@ -1,0 +1,1002 @@
+{
+  "verification_date": "2026-11-10",
+  "timezone": "Africa/Lagos",
+  "evidence_kind": "Saved audit reports read and cross-checked, with a read-only file recount; full audit not rerun for writing",
+  "audit_execution_date": "Not stored in the original JSON; file modification time is not an execution timestamp",
+  "head_commit": "b31c10005c614aa31b498271e623f0cb2a5fc443",
+  "original_source_sha256": {
+    ".gitignore": "b5029643047c5ea6b0f493f7dedee36ae9819d97bb02200797067ceddec4eeb6",
+    "AGENTS.md": "3afbcd4a1485e740728ca8dee012df9a3f961ba60cb91f9f3708a76c1005633e",
+    "README.md": "ee5124a60bd2d3b3509087a654b370c249741e913cad8b3f6fb50e24148d6d52",
+    "requirements-data.txt": "050ca6e9a899db8c7f868683cb92af35383daed88b2c8cfe74c92ca2169325f3",
+    "src/__init__.py": "8b8e9cab8ec8cf2f253259eff94e8f65211ea2531ad1f0d218ba19acba8550ee",
+    "src/data/__init__.py": "ef258acfa332e5fba5be33b52a5d0b5c7cd01f18b2bb2e0dbf2c01b6d7939e49",
+    "src/data/audit.py": "6bd31bc057bf4a250b7bbf22f5a5acce4f83a30d2837b0d11df733e310dccd16",
+    "tests/test_audit.py": "487155cc833be919812977dfb2749c090688344c74b1a827cf3710eb2a198a40",
+    "reports/eda/summary.json": "4f327eb19aac531f11269efd256a9aae12dd6ee121f991dc05edacdf035599b6",
+    "reports/eda/country_summary.csv": "6e25e0d1fffb08107b071c7323b73fd1e176e0e55e71bbd520313abe0a217abe",
+    "reports/eda/class_counts.csv": "02a6ea996fdc477a365c8dfb72ba465e694fe5721d6b45408bfc2d92ee7ee058",
+    "reports/eda/dimension_statistics.csv": "95d5a3b610d2b146d7c0b432428611007ff207929594765d949aaa24cf43ff2d",
+    "reports/eda/anomalies.csv": "4814bc11dcd56edc51391f414bd0c20fbae9ed8ea90b438b19acf40b3d0ac75e",
+    "reports/eda/missing_associations.csv": "cf75d2918a078f17219ed61c29831520ceca0c1728d3f448d94dd230d8ac095f",
+    "recommendation/recommendation.txt.txt": "bd494b12aeadd7a2fcba8f555b396eeeb679e8f9ec87e4c099af61e4955ea7f9",
+    "recommendation/Guide_Projet_Deep_Learning_Avance.pdf": "fd0e4457f45c40990ae01ce2cd8fca414e6327ef228b8f1f989a4f08bc11e092",
+    "recommendation/RoadGuard_OOD_Cadrage_DeepLearning_MLOps_Nour_Ben_Hassine_Hadir_Felli-3.pdf": "749e717c34fd501de1927cc1296b618e7c78cfdf81747a81930c229b1ea426f7"
+  },
+  "audit_summary": {
+    "image_count": 21041,
+    "xml_count": 21041,
+    "parsed_xml_count": 21041,
+    "object_count": 34702,
+    "empty_xml_count": 6472,
+    "matched_pair_count": 21041,
+    "instances_per_class": {
+      "D00": 6592,
+      "D10": 4446,
+      "D20": 8381,
+      "D40": 5627
+    },
+    "valid_boxes_per_class": {
+      "D00": 6592,
+      "D10": 4446,
+      "D20": 8380,
+      "D40": 5627
+    },
+    "unknown_class_counts": {
+      "D44": 5057,
+      "D01": 179,
+      "D11": 45,
+      "D50": 3581,
+      "D43": 793,
+      "D0w0": 1
+    },
+    "anomaly_counts": {
+      "xml_errors": 0,
+      "unknown_classes": 9656,
+      "invalid_boxes": 1,
+      "scan_errors": 0,
+      "invalid_dimensions": 0,
+      "filename_errors": 0,
+      "image_decode_errors": 0,
+      "image_dimension_mismatches": 0,
+      "ambiguous_associations": 0,
+      "missing_associations": 0
+    },
+    "image_verification": {
+      "requested": true,
+      "pillow_available": true,
+      "status": "completed",
+      "attempted": 21041,
+      "succeeded": 21041,
+      "failed": 0,
+      "method": "Pillow Image.open followed by load(), no image writes"
+    },
+    "invalid_boxes": [
+      {
+        "path": "data/raw/RDD2022/Japan/train/annotations/xmls/Japan_001265.xml",
+        "country": "Japan",
+        "scope": "data/raw/RDD2022/Japan/train",
+        "split": "train",
+        "object_index": 4,
+        "class": "D20",
+        "coordinates": [
+          198,
+          474,
+          198,
+          475
+        ],
+        "error": "Coordinates violate RDD2022 bounds or have non-positive extent"
+      }
+    ],
+    "coordinate_evidence": {
+      "zero_min_boxes": 36,
+      "max_at_dimension_boxes": 5480,
+      "equal_edge_boxes": 1,
+      "examples": {
+        "zero_min_boxes": [
+          {
+            "path": "data/raw/RDD2022/Czech/train/annotations/xmls/Czech_000997.xml",
+            "country": "Czech",
+            "scope": "data/raw/RDD2022/Czech/train",
+            "split": "train",
+            "object_index": 1,
+            "class": "D00",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              0,
+              459,
+              80,
+              523
+            ]
+          },
+          {
+            "path": "data/raw/RDD2022/Czech/train/annotations/xmls/Czech_002830.xml",
+            "country": "Czech",
+            "scope": "data/raw/RDD2022/Czech/train",
+            "split": "train",
+            "object_index": 1,
+            "class": "D00",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              0,
+              418,
+              123,
+              497
+            ]
+          },
+          {
+            "path": "data/raw/RDD2022/India/train/annotations/xmls/India_005123.xml",
+            "country": "India",
+            "scope": "data/raw/RDD2022/India/train",
+            "split": "train",
+            "object_index": 1,
+            "class": "D00",
+            "size": [
+              720,
+              720
+            ],
+            "coordinates": [
+              0,
+              373,
+              226,
+              720
+            ]
+          }
+        ],
+        "max_at_dimension_boxes": [
+          {
+            "path": "data/raw/RDD2022/Czech/train/annotations/xmls/Czech_001593.xml",
+            "country": "Czech",
+            "scope": "data/raw/RDD2022/Czech/train",
+            "split": "train",
+            "object_index": 2,
+            "class": "D10",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              236,
+              488,
+              600,
+              517
+            ]
+          },
+          {
+            "path": "data/raw/RDD2022/Czech/train/annotations/xmls/Czech_002752.xml",
+            "country": "Czech",
+            "scope": "data/raw/RDD2022/Czech/train",
+            "split": "train",
+            "object_index": 2,
+            "class": "D40",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              511,
+              460,
+              600,
+              507
+            ]
+          },
+          {
+            "path": "data/raw/RDD2022/Czech/train/annotations/xmls/Czech_002752.xml",
+            "country": "Czech",
+            "scope": "data/raw/RDD2022/Czech/train",
+            "split": "train",
+            "object_index": 3,
+            "class": "D00",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              539,
+              415,
+              600,
+              559
+            ]
+          }
+        ],
+        "equal_edge_boxes": [
+          {
+            "path": "data/raw/RDD2022/Japan/train/annotations/xmls/Japan_001265.xml",
+            "country": "Japan",
+            "scope": "data/raw/RDD2022/Japan/train",
+            "split": "train",
+            "object_index": 4,
+            "class": "D20",
+            "size": [
+              600,
+              600
+            ],
+            "coordinates": [
+              198,
+              474,
+              198,
+              475
+            ]
+          }
+        ]
+      }
+    },
+    "countries": {
+      "Czech": {
+        "image_count": 2829,
+        "xml_count": 2829,
+        "parsed_xml_count": 2829,
+        "object_count": 1745,
+        "empty_xml_count": 1757,
+        "valid_box_count": 1745,
+        "invalid_box_count": 0,
+        "unknown_class_count": 0,
+        "matched_pair_count": 2829,
+        "missing_image_count": 0,
+        "missing_annotation_count": 0,
+        "ambiguous_association_count": 0,
+        "image_decode_attempted": 2829,
+        "image_decode_succeeded": 2829,
+        "image_decode_failed": 0,
+        "instances_per_class": {
+          "D00": 988,
+          "D10": 399,
+          "D20": 161,
+          "D40": 197
+        },
+        "valid_boxes_per_class": {
+          "D00": 988,
+          "D10": 399,
+          "D20": 161,
+          "D40": 197
+        },
+        "unknown_class_counts": {},
+        "dimension_statistics": {
+          "image_width": {
+            "count": 2829,
+            "min": 600,
+            "max": 600,
+            "mean": 600.0,
+            "median": 600
+          },
+          "image_height": {
+            "count": 2829,
+            "min": 600,
+            "max": 600,
+            "mean": 600.0,
+            "median": 600
+          },
+          "image_aspect_ratio": {
+            "count": 2829,
+            "min": 1.0,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0
+          },
+          "box_width": {
+            "count": 1745,
+            "min": 15,
+            "max": 550,
+            "mean": 93.22922636103152,
+            "median": 71
+          },
+          "box_height": {
+            "count": 1745,
+            "min": 9,
+            "max": 161,
+            "mean": 62.08538681948424,
+            "median": 60
+          },
+          "box_area": {
+            "count": 1745,
+            "min": 315,
+            "max": 55080,
+            "mean": 5689.2,
+            "median": 3876
+          },
+          "box_aspect_ratio": {
+            "count": 1745,
+            "min": 0.15328467153284672,
+            "max": 18.52173913043478,
+            "mean": 2.2358057365472535,
+            "median": 1.2545454545454546
+          },
+          "box_relative_area": {
+            "count": 1745,
+            "min": 0.000875,
+            "max": 0.153,
+            "mean": 0.015803333333333332,
+            "median": 0.010766666666666667
+          }
+        },
+        "box_statistics_per_class": {
+          "D00": {
+            "box_width": {
+              "count": 988,
+              "min": 15,
+              "max": 366,
+              "mean": 65.87854251012146,
+              "median": 55.0
+            },
+            "box_height": {
+              "count": 988,
+              "min": 16,
+              "max": 161,
+              "mean": 77.3410931174089,
+              "median": 76.0
+            },
+            "box_area": {
+              "count": 988,
+              "min": 391,
+              "max": 47214,
+              "mean": 5377.832995951417,
+              "median": 4029.0
+            },
+            "box_aspect_ratio": {
+              "count": 988,
+              "min": 0.15328467153284672,
+              "max": 7.25,
+              "mean": 0.928731842488276,
+              "median": 0.7675438596491229
+            },
+            "box_relative_area": {
+              "count": 988,
+              "min": 0.001086111111111111,
+              "max": 0.13115,
+              "mean": 0.014938424988753935,
+              "median": 0.011191666666666667
+            }
+          },
+          "D10": {
+            "box_width": {
+              "count": 399,
+              "min": 28,
+              "max": 550,
+              "mean": 154.7268170426065,
+              "median": 135
+            },
+            "box_height": {
+              "count": 399,
+              "min": 9,
+              "max": 126,
+              "mean": 28.764411027568922,
+              "median": 26
+            },
+            "box_area": {
+              "count": 399,
+              "min": 612,
+              "max": 31350,
+              "mean": 4766.318295739348,
+              "median": 3640
+            },
+            "box_aspect_ratio": {
+              "count": 399,
+              "min": 0.5735294117647058,
+              "max": 18.52173913043478,
+              "mean": 5.821705890676124,
+              "median": 5.333333333333333
+            },
+            "box_relative_area": {
+              "count": 399,
+              "min": 0.0017,
+              "max": 0.08708333333333333,
+              "mean": 0.01323977304372041,
+              "median": 0.01011111111111111
+            }
+          },
+          "D20": {
+            "box_width": {
+              "count": 161,
+              "min": 41,
+              "max": 436,
+              "mean": 154.3726708074534,
+              "median": 129
+            },
+            "box_height": {
+              "count": 161,
+              "min": 27,
+              "max": 141,
+              "mean": 86.24844720496894,
+              "median": 86
+            },
+            "box_area": {
+              "count": 161,
+              "min": 1271,
+              "max": 55080,
+              "mean": 14282.91304347826,
+              "median": 11766
+            },
+            "box_aspect_ratio": {
+              "count": 161,
+              "min": 0.6864406779661016,
+              "max": 6.316666666666666,
+              "mean": 1.8571807201164856,
+              "median": 1.6271186440677967
+            },
+            "box_relative_area": {
+              "count": 161,
+              "min": 0.0035305555555555554,
+              "max": 0.153,
+              "mean": 0.03967475845410628,
+              "median": 0.032683333333333335
+            }
+          },
+          "D40": {
+            "box_width": {
+              "count": 197,
+              "min": 15,
+              "max": 139,
+              "mean": 55.87309644670051,
+              "median": 52
+            },
+            "box_height": {
+              "count": 197,
+              "min": 14,
+              "max": 122,
+              "mean": 33.31472081218274,
+              "median": 28
+            },
+            "box_area": {
+              "count": 197,
+              "min": 315,
+              "max": 16714,
+              "mean": 2096.6751269035535,
+              "median": 1458
+            },
+            "box_aspect_ratio": {
+              "count": 197,
+              "min": 0.6288659793814433,
+              "max": 4.7272727272727275,
+              "mean": 1.8377015410051425,
+              "median": 1.68
+            },
+            "box_relative_area": {
+              "count": 197,
+              "min": 0.000875,
+              "max": 0.046427777777777776,
+              "mean": 0.005824097574732093,
+              "median": 0.00405
+            }
+          }
+        },
+        "anomaly_counts": {
+          "xml_errors": 0,
+          "unknown_classes": 0,
+          "invalid_boxes": 0,
+          "scan_errors": 0,
+          "invalid_dimensions": 0,
+          "filename_errors": 0,
+          "image_decode_errors": 0,
+          "image_dimension_mismatches": 0,
+          "ambiguous_associations": 0
+        }
+      },
+      "India": {
+        "image_count": 7706,
+        "xml_count": 7706,
+        "parsed_xml_count": 7706,
+        "object_count": 8203,
+        "empty_xml_count": 3921,
+        "valid_box_count": 8203,
+        "invalid_box_count": 0,
+        "unknown_class_count": 1372,
+        "matched_pair_count": 7706,
+        "missing_image_count": 0,
+        "missing_annotation_count": 0,
+        "ambiguous_association_count": 0,
+        "image_decode_attempted": 7706,
+        "image_decode_succeeded": 7706,
+        "image_decode_failed": 0,
+        "instances_per_class": {
+          "D00": 1555,
+          "D10": 68,
+          "D20": 2021,
+          "D40": 3187
+        },
+        "valid_boxes_per_class": {
+          "D00": 1555,
+          "D10": 68,
+          "D20": 2021,
+          "D40": 3187
+        },
+        "unknown_class_counts": {
+          "D44": 1062,
+          "D01": 179,
+          "D11": 45,
+          "D50": 28,
+          "D43": 57,
+          "D0w0": 1
+        },
+        "dimension_statistics": {
+          "image_width": {
+            "count": 7706,
+            "min": 720,
+            "max": 720,
+            "mean": 720.0,
+            "median": 720.0
+          },
+          "image_height": {
+            "count": 7706,
+            "min": 720,
+            "max": 720,
+            "mean": 720.0,
+            "median": 720.0
+          },
+          "image_aspect_ratio": {
+            "count": 7706,
+            "min": 1.0,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0
+          },
+          "box_width": {
+            "count": 8203,
+            "min": 15,
+            "max": 719,
+            "mean": 167.8505424844569,
+            "median": 111
+          },
+          "box_height": {
+            "count": 8203,
+            "min": 12,
+            "max": 535,
+            "mean": 108.58539558698037,
+            "median": 94
+          },
+          "box_area": {
+            "count": 8203,
+            "min": 304,
+            "max": 346368,
+            "mean": 24218.12166280629,
+            "median": 9856
+          },
+          "box_aspect_ratio": {
+            "count": 8203,
+            "min": 0.10256410256410256,
+            "max": 25.85,
+            "mean": 1.683069920806829,
+            "median": 1.4114583333333333
+          },
+          "box_relative_area": {
+            "count": 8203,
+            "min": 0.0005864197530864197,
+            "max": 0.6681481481481482,
+            "mean": 0.04671705567670967,
+            "median": 0.019012345679012346
+          }
+        },
+        "box_statistics_per_class": {
+          "D00": {
+            "box_width": {
+              "count": 1555,
+              "min": 15,
+              "max": 696,
+              "mean": 95.75176848874598,
+              "median": 79
+            },
+            "box_height": {
+              "count": 1555,
+              "min": 17,
+              "max": 500,
+              "mean": 131.68038585209004,
+              "median": 122
+            },
+            "box_area": {
+              "count": 1555,
+              "min": 432,
+              "max": 130790,
+              "mean": 14635.955627009645,
+              "median": 9000
+            },
+            "box_aspect_ratio": {
+              "count": 1555,
+              "min": 0.10256410256410256,
+              "max": 4.0701754385964914,
+              "mean": 0.800312004917367,
+              "median": 0.6936936936936937
+            },
+            "box_relative_area": {
+              "count": 1555,
+              "min": 0.0008333333333333334,
+              "max": 0.252295524691358,
+              "mean": 0.02823293909531182,
+              "median": 0.017361111111111112
+            }
+          },
+          "D10": {
+            "box_width": {
+              "count": 68,
+              "min": 29,
+              "max": 618,
+              "mean": 247.64705882352942,
+              "median": 237.5
+            },
+            "box_height": {
+              "count": 68,
+              "min": 14,
+              "max": 130,
+              "mean": 49.25,
+              "median": 45.5
+            },
+            "box_area": {
+              "count": 68,
+              "min": 928,
+              "max": 60564,
+              "mean": 13445.235294117647,
+              "median": 9233.5
+            },
+            "box_aspect_ratio": {
+              "count": 68,
+              "min": 0.6634615384615384,
+              "max": 11.137931034482758,
+              "mean": 5.524361866716763,
+              "median": 5.449166666666667
+            },
+            "box_relative_area": {
+              "count": 68,
+              "min": 0.0017901234567901235,
+              "max": 0.1168287037037037,
+              "mean": 0.025936024872912126,
+              "median": 0.017811535493827163
+            }
+          },
+          "D20": {
+            "box_width": {
+              "count": 2021,
+              "min": 41,
+              "max": 719,
+              "mean": 329.67986145472537,
+              "median": 291
+            },
+            "box_height": {
+              "count": 2021,
+              "min": 26,
+              "max": 535,
+              "mean": 165.32409698169224,
+              "median": 164
+            },
+            "box_area": {
+              "count": 2021,
+              "min": 1581,
+              "max": 346368,
+              "mean": 59260.81048985651,
+              "median": 49572
+            },
+            "box_aspect_ratio": {
+              "count": 2021,
+              "min": 0.31901840490797545,
+              "max": 7.145833333333333,
+              "mean": 2.0592152498572154,
+              "median": 1.8012422360248448
+            },
+            "box_relative_area": {
+              "count": 2021,
+              "min": 0.0030497685185185185,
+              "max": 0.6681481481481482,
+              "mean": 0.11431483504987752,
+              "median": 0.095625
+            }
+          },
+          "D40": {
+            "box_width": {
+              "count": 3187,
+              "min": 17,
+              "max": 718,
+              "mean": 120.15814245371823,
+              "median": 88
+            },
+            "box_height": {
+              "count": 3187,
+              "min": 12,
+              "max": 427,
+              "mean": 67.58550360840916,
+              "median": 50
+            },
+            "box_area": {
+              "count": 3187,
+              "min": 304,
+              "max": 200690,
+              "mean": 11868.787888296203,
+              "median": 4505
+            },
+            "box_aspect_ratio": {
+              "count": 3187,
+              "min": 0.36627906976744184,
+              "max": 7.642857142857143,
+              "mean": 1.9017597004455629,
+              "median": 1.7241379310344827
+            },
+            "box_relative_area": {
+              "count": 3187,
+              "min": 0.0005864197530864197,
+              "max": 0.387133487654321,
+              "mean": 0.022895038364768912,
+              "median": 0.00869020061728395
+            }
+          }
+        },
+        "anomaly_counts": {
+          "xml_errors": 0,
+          "unknown_classes": 1372,
+          "invalid_boxes": 0,
+          "scan_errors": 0,
+          "invalid_dimensions": 0,
+          "filename_errors": 0,
+          "image_decode_errors": 0,
+          "image_dimension_mismatches": 0,
+          "ambiguous_associations": 0
+        }
+      },
+      "Japan": {
+        "image_count": 10506,
+        "xml_count": 10506,
+        "parsed_xml_count": 10506,
+        "object_count": 24754,
+        "empty_xml_count": 794,
+        "valid_box_count": 24753,
+        "invalid_box_count": 1,
+        "unknown_class_count": 8284,
+        "matched_pair_count": 10506,
+        "missing_image_count": 0,
+        "missing_annotation_count": 0,
+        "ambiguous_association_count": 0,
+        "image_decode_attempted": 10506,
+        "image_decode_succeeded": 10506,
+        "image_decode_failed": 0,
+        "instances_per_class": {
+          "D00": 4049,
+          "D10": 3979,
+          "D20": 6199,
+          "D40": 2243
+        },
+        "valid_boxes_per_class": {
+          "D00": 4049,
+          "D10": 3979,
+          "D20": 6198,
+          "D40": 2243
+        },
+        "unknown_class_counts": {
+          "D44": 3995,
+          "D43": 736,
+          "D50": 3553
+        },
+        "dimension_statistics": {
+          "image_width": {
+            "count": 10506,
+            "min": 540,
+            "max": 1080,
+            "mean": 607.4174757281553,
+            "median": 600.0
+          },
+          "image_height": {
+            "count": 10506,
+            "min": 540,
+            "max": 1080,
+            "mean": 607.4174757281553,
+            "median": 600.0
+          },
+          "image_aspect_ratio": {
+            "count": 10506,
+            "min": 1.0,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0
+          },
+          "box_width": {
+            "count": 24753,
+            "min": 1,
+            "max": 1045,
+            "mean": 152.3604007595039,
+            "median": 112
+          },
+          "box_height": {
+            "count": 24753,
+            "min": 1,
+            "max": 1017,
+            "mean": 100.18385650224215,
+            "median": 69
+          },
+          "box_area": {
+            "count": 24753,
+            "min": 1,
+            "max": 834667,
+            "mean": 21624.404395426816,
+            "median": 7035
+          },
+          "box_aspect_ratio": {
+            "count": 24753,
+            "min": 0.056074766355140186,
+            "max": 34.94117647058823,
+            "mean": 2.380983045761798,
+            "median": 1.6083333333333334
+          },
+          "box_relative_area": {
+            "count": 24753,
+            "min": 2.777777777777778e-06,
+            "max": 0.9408470507544582,
+            "mean": 0.05916894568099788,
+            "median": 0.019066666666666666
+          }
+        },
+        "box_statistics_per_class": {
+          "D00": {
+            "box_width": {
+              "count": 4049,
+              "min": 8,
+              "max": 530,
+              "mean": 71.9288713262534,
+              "median": 59
+            },
+            "box_height": {
+              "count": 4049,
+              "min": 11,
+              "max": 417,
+              "mean": 99.07878488515684,
+              "median": 85
+            },
+            "box_area": {
+              "count": 4049,
+              "min": 143,
+              "max": 130515,
+              "mean": 8794.092121511485,
+              "median": 5130
+            },
+            "box_aspect_ratio": {
+              "count": 4049,
+              "min": 0.056074766355140186,
+              "max": 11.709677419354838,
+              "mean": 0.839255003017398,
+              "median": 0.6985294117647058
+            },
+            "box_relative_area": {
+              "count": 4049,
+              "min": 0.0003972222222222222,
+              "max": 0.36254166666666665,
+              "mean": 0.02433210104042501,
+              "median": 0.014183333333333333
+            }
+          },
+          "D10": {
+            "box_width": {
+              "count": 3979,
+              "min": 18,
+              "max": 594,
+              "mean": 150.2246795677306,
+              "median": 127
+            },
+            "box_height": {
+              "count": 3979,
+              "min": 4,
+              "max": 238,
+              "mean": 28.699170645890927,
+              "median": 25
+            },
+            "box_area": {
+              "count": 3979,
+              "min": 140,
+              "max": 57456,
+              "mean": 5018.504398089973,
+              "median": 3216
+            },
+            "box_aspect_ratio": {
+              "count": 3979,
+              "min": 0.24096385542168675,
+              "max": 22.77777777777778,
+              "mean": 5.497021714466763,
+              "median": 5.066666666666666
+            },
+            "box_relative_area": {
+              "count": 3979,
+              "min": 0.00038888888888888887,
+              "max": 0.1596,
+              "mean": 0.01394399000100321,
+              "median": 0.008933333333333333
+            }
+          },
+          "D20": {
+            "box_width": {
+              "count": 6198,
+              "min": 19,
+              "max": 1045,
+              "mean": 237.05598580187157,
+              "median": 199.0
+            },
+            "box_height": {
+              "count": 6198,
+              "min": 16,
+              "max": 1017,
+              "mean": 165.28315585672797,
+              "median": 158.0
+            },
+            "box_area": {
+              "count": 6198,
+              "min": 486,
+              "max": 834667,
+              "mean": 46449.71652145853,
+              "median": 31477.5
+            },
+            "box_aspect_ratio": {
+              "count": 6198,
+              "min": 0.2509433962264151,
+              "max": 12.74468085106383,
+              "mean": 1.6067390031416984,
+              "median": 1.3529411764705883
+            },
+            "box_relative_area": {
+              "count": 6198,
+              "min": 0.00135,
+              "max": 0.9408470507544582,
+              "mean": 0.12763532158260454,
+              "median": 0.08731527777777778
+            }
+          },
+          "D40": {
+            "box_width": {
+              "count": 2243,
+              "min": 10,
+              "max": 802,
+              "mean": 71.70396790013375,
+              "median": 53
+            },
+            "box_height": {
+              "count": 2243,
+              "min": 7,
+              "max": 460,
+              "mean": 45.82032991529202,
+              "median": 33
+            },
+            "box_area": {
+              "count": 2243,
+              "min": 88,
+              "max": 361702,
+              "mean": 5559.699509585376,
+              "median": 1748
+            },
+            "box_aspect_ratio": {
+              "count": 2243,
+              "min": 0.36231884057971014,
+              "max": 6.878787878787879,
+              "mean": 1.7173211462845517,
+              "median": 1.6206896551724137
+            },
+            "box_relative_area": {
+              "count": 2243,
+              "min": 0.00024444444444444443,
+              "max": 0.34494590759277344,
+              "mean": 0.00931724470851854,
+              "median": 0.004666666666666667
+            }
+          }
+        },
+        "anomaly_counts": {
+          "xml_errors": 0,
+          "unknown_classes": 8284,
+          "invalid_boxes": 1,
+          "scan_errors": 0,
+          "invalid_dimensions": 0,
+          "filename_errors": 0,
+          "image_decode_errors": 0,
+          "image_dimension_mismatches": 0,
+          "ambiguous_associations": 0
+        }
+      }
+    }
+  },
+  "tests": {
+    "verification_date": "2026-11-10",
+    "timezone": "Africa/Lagos",
+    "command": ".venv/Scripts/python.exe -m unittest discover -s tests -v",
+    "python_version": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "pillow_version": "13.0.0",
+    "exit_code": 0,
+    "tests_defined": 27,
+    "tests_run": 27,
+    "output_file": "tests_unittest.txt"
+  }
+}

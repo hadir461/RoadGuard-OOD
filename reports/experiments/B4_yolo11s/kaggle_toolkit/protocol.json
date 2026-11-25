@@ -1,0 +1,64 @@
+{
+  "allowed_dataset_manifests": [
+    "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "299e133a03e87057ce5546064eca76728b27e5d7cbf7fb618937c2fc5d35b318"
+  ],
+  "architecture": "YOLO11s",
+  "backup_dataset": "hadirfelli/roadguard-b4-yolo11s-backups-seed42",
+  "experiment": "B4_yolo11s_ID_control_seed42",
+  "frozen_validation_manifest_sha256": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7",
+  "historical_B2_maximum": {
+    "epoch": 49,
+    "map50": 0.48208,
+    "map50_95": 0.21214
+  },
+  "kaggle": "2.2.5",
+  "operational_changes": {
+    "data": {
+      "B2": "/kaggle/working/roadguard_b2_local.yaml",
+      "B4": "runtime_verified.yaml"
+    },
+    "model": {
+      "B2": "yolo11n.pt",
+      "B4": "yolo11s.pt"
+    },
+    "name": {
+      "B2": "B2_fulltrain_yolo11n_seed42",
+      "B4": "B4_yolo11s_ID_control_seed42"
+    },
+    "project": {
+      "B2": "/kaggle/working/roadguard_runs",
+      "B4": "roadguard_runs"
+    },
+    "save_dir": {
+      "B2": "/kaggle/working/roadguard_runs/B2_fulltrain_yolo11n_seed42",
+      "B4": null
+    },
+    "save_period": {
+      "B2": 5,
+      "B4": 1
+    }
+  },
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "promotion": {
+    "automatic_registry_promotion": false,
+    "global_map50_95_gain": 0.01,
+    "per_class_major_drop": "human threshold not yet specified",
+    "target_CPU_latency": "human acceptance threshold and measurement required"
+  },
+  "scientific_change": "YOLO11n to YOLO11s official COCO pretrained",
+  "test_ood_selection": false,
+  "toolkit_sha256": {
+    "b2_args.json": "5fb6c6923aca3a077155e84c197da8e897f970549d73cd192d232a3e7df273a2",
+    "b2_manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "b4_args_reference.json": "9ef05a0e4d8d5812d40a80b6e7f14a9a78e729a26e867d3cfc69c4397450b71b",
+    "b4_runtime.py": "203527b4266229eb428b58151334d3063bf0d45d4e728a5f1b5b4404e1a0f54d",
+    "e4_validate.py": "8091ba869dfa913f55daea4b76d4e8116f074f2f7f2154d8e6dbc9e0105d6a2b",
+    "kaggle_b3_inputs.py": "a6a0a6473773413793d911491cbc50015965cbfa184b2a6bed946ec0a8264190",
+    "kaggle_test_runtime.py": "e794a39b6b15cbbcffc625c9d75b6af7049d55be8fa9ec14003c64f6429fec38",
+    "pretrained.json": "c3f68d70268177449c08252df2e4e9267b91286497e4e7c5de356998691fde1a",
+    "protected_id.json": "040b39e46fa2ab9d280082926d6e04b5847af6851b1f3e9590b0b245b5bb5de3"
+  },
+  "ultralytics": "8.4.211",
+  "validation_selection_only": true
+}

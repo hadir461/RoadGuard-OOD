@@ -1,0 +1,15 @@
+{
+  "python": "3.13.13",
+  "Pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "scripts_sha256": {
+    "audit_b4.py": "04dd322f182dffac10c9c4b07e2f7ea0d928f2b0d14a356ff5dc6d986aaff2f6",
+    "complete_audit.py": "16a3631430d8a3be16ac389423d733207812052522d2772f7062f7bcc411e3c6",
+    "test_audit_b4.py": "c020816831abea1cac39f0ed4a484740b02b947749ef9ec0a9ba31494cff6034"
+  },
+  "Norway_content_reads": 0,
+  "Czech_in_selection_or_similarity_index": false,
+  "test_or_OOD_model_score_reads": false,
+  "dataset_exports_or_splits_created": false,
+  "existing_sources_unchanged": true
+}

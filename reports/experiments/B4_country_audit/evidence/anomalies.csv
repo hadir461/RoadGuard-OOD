@@ -1,0 +1,2 @@
+country,image,reason,class,xyxy,detail
+Japan,Japan/train/images/Japan_001265.jpg,invalid_box,D20,"(198, 474, 198, 475)",Coordinates violate RDD2022 bounds or have non-positive extent

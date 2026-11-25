@@ -1,0 +1,63 @@
+{
+  "A": {
+    "scenario": "A",
+    "feasible_with_complete_combined_components": true,
+    "forced_country_image_counts": {
+      "India": 5718,
+      "Japan": 6955,
+      "United_States": 14
+    },
+    "India_target": 5718,
+    "US_target": 1754,
+    "optional_India_negative_group_count": 0,
+    "optional_US_group_count": 4760,
+    "additional_India_needed": 0,
+    "additional_US_needed": 1740,
+    "independent_remaining_quotas_attainable": {
+      "India": true,
+      "United_States": true
+    },
+    "proof_type": "sufficient cardinality proof, no selected member list generated"
+  },
+  "B": {
+    "scenario": "B",
+    "feasible_with_complete_combined_components": true,
+    "forced_country_image_counts": {
+      "Japan": 6955,
+      "United_States": 14,
+      "China_MotorBike": 1754
+    },
+    "India_target": 0,
+    "US_target": 1754,
+    "optional_India_negative_group_count": 0,
+    "optional_US_group_count": 4760,
+    "additional_India_needed": 0,
+    "additional_US_needed": 1740,
+    "independent_remaining_quotas_attainable": {
+      "India": true,
+      "United_States": true
+    },
+    "proof_type": "sufficient cardinality proof, no selected member list generated"
+  },
+  "C": {
+    "scenario": "C",
+    "feasible_with_complete_combined_components": true,
+    "forced_country_image_counts": {
+      "India": 2703,
+      "Japan": 6955,
+      "United_States": 14,
+      "China_MotorBike": 1754
+    },
+    "India_target": 3964,
+    "US_target": 1754,
+    "optional_India_negative_group_count": 2936,
+    "optional_US_group_count": 4760,
+    "additional_India_needed": 1261,
+    "additional_US_needed": 1740,
+    "independent_remaining_quotas_attainable": {
+      "India": true,
+      "United_States": true
+    },
+    "proof_type": "sufficient cardinality proof, no selected member list generated"
+  }
+}

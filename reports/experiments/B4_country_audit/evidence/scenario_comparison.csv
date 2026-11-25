@@ -1,0 +1,13 @@
+scenario,images,class,instance_lower_bound_relaxing_groups,instance_upper_bound_relaxing_groups,joint_quota_feasible
+A,14427,D00,5391,9025,True
+A,14427,D10,3209,5916,True
+A,14427,D20,6579,7413,True
+A,14427,D40,4322,4457,True
+B,10463,D00,6539,10173,True
+B,10463,D10,4091,6798,True
+B,10463,D20,5449,6283,True
+B,10463,D40,1877,2012,True
+C,14427,D00,7785,11419,True
+C,14427,D10,4143,6850,True
+C,14427,D20,7067,7901,True
+C,14427,D40,4429,4564,True

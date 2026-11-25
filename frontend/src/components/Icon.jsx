@@ -1,0 +1,58 @@
+import {
+  LayoutDashboard,
+  ScanLine,
+  FlaskConical,
+  Layers,
+  Info,
+  Menu,
+  PanelLeftClose,
+  Route,
+  Upload,
+  Image,
+  ArrowRight,
+  RefreshCw,
+  Check,
+  ShieldCheck,
+  ChevronRight,
+  Crosshair,
+  Clock,
+  X,
+  FileImage,
+  ZoomIn,
+  ZoomOut,
+  Move,
+  RotateCcw,
+  ArrowLeftRight,
+} from "lucide-react";
+const icons = {
+  overview: LayoutDashboard,
+  scan: ScanLine,
+  chart: FlaskConical,
+  layers: Layers,
+  info: Info,
+  menu: Menu,
+  collapse: PanelLeftClose,
+  road: Route,
+  upload: Upload,
+  image: Image,
+  arrow: ArrowRight,
+  refresh: RefreshCw,
+  check: Check,
+  shield: ShieldCheck,
+  chevron: ChevronRight,
+  target: Crosshair,
+  clock: Clock,
+  close: X,
+  file: FileImage,
+  zoomIn: ZoomIn,
+  zoomOut: ZoomOut,
+  move: Move,
+  reset: RotateCcw,
+  compare: ArrowLeftRight,
+};
+export function Icon({ name, size = 20, ...props }) {
+  const Component = icons[name] || Info;
+  return (
+    <Component size={size} strokeWidth={1.7} aria-hidden="true" {...props} />
+  );
+}

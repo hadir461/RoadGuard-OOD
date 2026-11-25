@@ -1,0 +1,68 @@
+{
+  "checked_baseline_files": 87,
+  "changed": {
+    "frontend/src/App.jsx": {
+      "before": "a5331e73f4a641d09b8cfa715299c2f92de87056c5b39f8e79b9d8615b424d53",
+      "after": "b32e2930a5aa5e585bd4ec428437e270389712f24b42af3eeccdb300b1a5358b"
+    },
+    "frontend/src/premium.css": {
+      "before": "d23ca573d662c5e6c12002c079ff62acff8d3fca1786cb39a67172f11508aee3",
+      "after": "7ed4257c553b5a7b55a676ba6e5641cd6728eee7b37993250ae86fff60986cee"
+    },
+    "frontend/src/presentation.js": {
+      "before": "d7473fae421281cb72d6d52de39e37d24d0f3cd4e15c88f7def477d0831a3b61",
+      "after": "dc573dbe119d145f84e88d5f14ac7969bf035c8f69d3b12eaadb7aaf68c1bd94"
+    },
+    "frontend/src/components/AnimatedLogo.jsx": {
+      "before": "e84f8d3d175132a01ba96d392a763cd98ea7a176704c8f8f768a695d6bcec533",
+      "after": "3e82dbc9b2b8759520e8d60a2926752167ef5b510f1631d3e43e8f6611c22c41"
+    },
+    "frontend/src/components/charts.jsx": {
+      "before": "b07f157a0677b50814e638f15a6136a844a930222942bc167a8ed5a30de7506b",
+      "after": "41e42d24afa4209bdeae7b7c8d4e90801dfff00995cae7d92aadadea338cba84"
+    },
+    "frontend/src/components/Icon.jsx": {
+      "before": "24b7b57b56476bc6fed36b70e8928b1c7ffbe4eff1ac20728e862212b3831469",
+      "after": "e20c015a6daec0e669797082125005641126c91e77a7e125999aad6511d4a763"
+    },
+    "frontend/src/components/ImageViewport.jsx": {
+      "before": "6f711e237f22dab8322631c72c509032c2d916f88d2dd61395a2f898eeeaf54f",
+      "after": "e7ce4b1705917a6035ca176dc527400d91555674cb57ae6b464c9d1fa666c1b5"
+    },
+    "frontend/src/components/LearningChart.jsx": {
+      "before": "541bf77f8b9b39791b9b6d2f0fe28e92839581b0c7c86cf2e8b13de4a6af2ed1",
+      "after": "ab8c8959374b03576ccb15cf32dfa11d845570f2c6040e55db923fed3dede93a"
+    },
+    "frontend/src/components/Sidebar.jsx": {
+      "before": "ed6929e0c4ffc9e1354cf471768d48207bcf67229543c79fce19f8bc7923c0cb",
+      "after": "293563b24ea0a09ce0a7ea1e2fa33de6e0beb4afbbd7a6e125a0f1e7391403f9"
+    },
+    "frontend/src/pages/Experiments.jsx": {
+      "before": "99b70476e3f3ce12c1a1574489531771bba73f6e02fc16aec71184ff8da0862d",
+      "after": "08aface20030242147192f896ce36bfb337aef362e06841d2317ce6308158aeb"
+    },
+    "frontend/public/brand/README.md": {
+      "before": "aface35cf8bf338f601acb244344ab86665922189c567011d079ad2bc75c0f86",
+      "after": "77b3d86a8acfd26e3298727b1ecf8807bf33ce34da61c66521e8176f0e46dac8"
+    }
+  },
+  "protected_unchanged": [
+    "frontend/src/api.js",
+    "frontend/src/images.js",
+    "frontend/src/components/DetectionPreview.jsx",
+    "frontend/src/data/experiments.json",
+    "frontend/src/data/learning-history.json",
+    "frontend/src/pages/Dashboard.jsx",
+    "frontend/src/pages/Model.jsx",
+    "frontend/src/pages/Help.jsx",
+    "frontend/src/pages/About.jsx",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/public/brand/favicon.svg",
+    "frontend/public/brand/logo-dark.svg",
+    "frontend/public/brand/logo-light.svg",
+    "frontend/public/brand/symbol-dark.svg",
+    "frontend/public/brand/symbol-light.svg"
+  ],
+  "backend_models_B4_and_MLflow_code_unchanged": true
+}

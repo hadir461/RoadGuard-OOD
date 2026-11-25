@@ -1,0 +1,17 @@
+﻿split,country,class,images,presence,instances,empty_xml
+train_id,India,D00,5718,887,1246,3135
+train_id,India,D10,5718,48,52,3135
+train_id,India,D20,5718,1405,1618,3135
+train_id,India,D40,5718,1224,2552,3135
+train_id,Japan,D00,6955,2237,3289,636
+train_id,Japan,D10,6955,1792,3157,636
+train_id,Japan,D20,6955,3771,4961,636
+train_id,Japan,D40,6955,1112,1770,636
+val_id,India,D00,713,111,149,393
+val_id,India,D10,713,6,10,393
+val_id,India,D20,713,176,197,393
+val_id,India,D40,713,153,330,393
+val_id,Japan,D00,870,280,380,79
+val_id,Japan,D10,870,224,418,79
+val_id,Japan,D20,870,471,628,79
+val_id,Japan,D40,870,139,241,79

@@ -1,0 +1,74 @@
+{
+  "experiment": "B4_yolo11s_ID_control_seed42",
+  "training_B4_executed": false,
+  "inference_B4_executed": false,
+  "Kaggle_access_confirmed": false,
+  "full_tests": {
+    "command": ".venv/Scripts/python.exe -m unittest discover -s tests -v",
+    "passed": 243,
+    "failed": 0,
+    "seconds": 123.763
+  },
+  "final_B4_targeted_tests": {
+    "command": ".venv/Scripts/python.exe -m unittest tests.test_b4_yolo11s -v",
+    "passed": 12,
+    "failed": 0,
+    "seconds": 0.26
+  },
+  "syntax_checked": true,
+  "frozen_Kaggle_cell_protocol_sha256": "5923d827ec923f0e7a2b0902f27e5b530917da2ec9ade0ce8573068679e9dd67",
+  "toolkit_sha256": "15ae30d0fc887abe5f638315da1165a53393a4cc64d4044150c1528899dfc70e",
+  "toolkit_bytes": 2103973,
+  "protected_source_files_unchanged": 97,
+  "verified_file_SHA_checks": 57024,
+  "source_dataset_checks": {
+    "assets_sha_verified": 28512,
+    "countries": {
+      "train_id": {
+        "India": 5718,
+        "Japan": 6955
+      },
+      "val_id": {
+        "India": 713,
+        "Japan": 870
+      }
+    },
+    "overlap_detected": false,
+    "splits": {
+      "train_id": {
+        "empty_labels": 3771,
+        "images": 12673,
+        "instances": {
+          "D00": 4535,
+          "D10": 3209,
+          "D20": 6579,
+          "D40": 4322
+        }
+      },
+      "val_id": {
+        "empty_labels": 472,
+        "images": 1583,
+        "instances": {
+          "D00": 529,
+          "D10": 428,
+          "D20": 825,
+          "D40": 571
+        }
+      }
+    }
+  },
+  "new_dependencies_installed": [],
+  "notes": [
+    "First restricted test attempt lacked Windows Temp permissions; approved rerun passed",
+    "Full-suite historical B2 ONNX checks ran on ID validation; no B4 inference/training occurred",
+    "Remote backup tests are synthetic only; actual private roundtrip remains mandatory before GPU",
+    "No private Kaggle dataset creation/upload or notebook execution occurred"
+  ],
+  "created_source_files": [
+    "src/analysis/b4_runtime.py",
+    "src/analysis/b4_prepare.py",
+    "tests/test_b4_yolo11s.py"
+  ],
+  "report_directory": "reports/experiments/B4_yolo11s",
+  "existing_source_modifications": []
+}

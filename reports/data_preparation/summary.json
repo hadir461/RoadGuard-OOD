@@ -1,0 +1,131 @@
+{
+  "class_ids": {
+    "D00": 0,
+    "D10": 1,
+    "D20": 2,
+    "D40": 3
+  },
+  "countries": {
+    "Czech": {
+      "categories": {
+        "empty_xml": 1757,
+        "mixed": 0,
+        "non_target_only": 0,
+        "target_only": 1072,
+        "unusable_annotation": 0
+      },
+      "image_count": 2829,
+      "instances_per_class": {
+        "D00": 988,
+        "D10": 399,
+        "D20": 161,
+        "D40": 197
+      },
+      "non_target_count": 0,
+      "object_count": 1745,
+      "target_count": 1745,
+      "valid_target_count": 1745
+    },
+    "India": {
+      "categories": {
+        "empty_xml": 3921,
+        "mixed": 494,
+        "non_target_only": 562,
+        "target_only": 2729,
+        "unusable_annotation": 0
+      },
+      "image_count": 7706,
+      "instances_per_class": {
+        "D00": 1555,
+        "D10": 68,
+        "D20": 2021,
+        "D40": 3187
+      },
+      "non_target_count": 1372,
+      "object_count": 8203,
+      "target_count": 6831,
+      "valid_target_count": 6831
+    },
+    "Japan": {
+      "categories": {
+        "empty_xml": 794,
+        "mixed": 3767,
+        "non_target_only": 1812,
+        "target_only": 4133,
+        "unusable_annotation": 0
+      },
+      "image_count": 10506,
+      "instances_per_class": {
+        "D00": 4049,
+        "D10": 3979,
+        "D20": 6199,
+        "D40": 2243
+      },
+      "non_target_count": 8284,
+      "object_count": 24754,
+      "target_count": 16470,
+      "valid_target_count": 16469
+    }
+  },
+  "dataset_root": ".",
+  "exact_duplicates": {
+    "cross_id_ood_groups": 0,
+    "cross_id_ood_pairs": 0,
+    "group_count": 0,
+    "member_images": 0,
+    "pair_count": 0,
+    "redundant_images": 0
+  },
+  "image_count": 21041,
+  "issue_counts": {
+    "invalid_box": 1
+  },
+  "near_duplicates": {
+    "algorithm": "dhash64-horizontal-LANCZOS-9x8-no-exif-transpose-v1",
+    "bands": 5,
+    "candidate_pairs": 984,
+    "cross_country_pairs": 5,
+    "cross_id_ood_pairs": 0,
+    "exhaustive_unique_hash_pairs": 221035825,
+    "full_hamming_comparisons": 1544560,
+    "images_in_candidates": 888,
+    "largest_equal_hash_group": 3,
+    "pairs_by_country_pair": {
+      "Czech|Czech": 55,
+      "India|India": 833,
+      "India|Japan": 5,
+      "Japan|Japan": 91
+    },
+    "threshold": 4,
+    "unique_hashes": 21026
+  },
+  "output_sha256": {
+    "data_policy.md": "906e8384e80ac14ae9039f076bdda2f3ff01097b3a762f3a678ba3aad5d08e41",
+    "exact_duplicates.csv": "081079578fa648a5de2109a476562f52bdb2237bf236681f879df7c234b60102",
+    "manifest.csv": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+    "near_duplicate_candidates.csv": "94038b872aed8026d13d17a53fd3a063a1eb26d7f51f347b0a239b3e2353d812"
+  },
+  "paths": "POSIX, relative to the dataset root passed as --input",
+  "pillow_version": "13.0.0",
+  "python_version": "3.13.13",
+  "scan_errors": [],
+  "schema_version": 1,
+  "sequence_metadata": {
+    "exif_context_fields_image_counts": {
+      "DateTime": 6018
+    },
+    "limitation": "No groups inferred from filenames or numeric suffixes. Explicit metadata, if present, still requires semantic validation; timestamps/GPS alone are not validated trip identifiers.",
+    "sidecar_files_to_review": [],
+    "validated_route_or_sequence_groups": false,
+    "xml_context_fields_image_counts": {},
+    "xml_top_level_tag_counts": {
+      "filename": 21041,
+      "folder": 21041,
+      "object": 14569,
+      "segmented": 14354,
+      "size": 21041
+    }
+  },
+  "unpaired_xml_paths": [],
+  "xml_count": 21041
+}

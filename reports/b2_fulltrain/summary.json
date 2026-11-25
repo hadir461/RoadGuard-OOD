@@ -1,0 +1,117 @@
+{
+  "artifact_sha256": {
+    "KAGGLE.md": "3f9c068cd9d90e2f989344aae330c7befb7b946644269403a46f17b4e39a467e",
+    "b0_reference_args.yaml": "20ef55893a2473c9e924e5df6b3e70686588ac006c1c428f0a2ee5d99901f3ff",
+    "b2_train_args.json": "238481d1cde0261f51a47c808e24725413a32d47ac604f366eae59a58c9cf23d",
+    "class_statistics.csv": "7c259de205324976c17a3ab520b0d17fae873a8702b1f98465a78083523da52e",
+    "data.yaml": "0c35056b76b47799c62262ddaf372a7a979d61654e0b458147326bea7d5a2ef4",
+    "manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025"
+  },
+  "configuration_changes": {
+    "data": {
+      "b0": "/kaggle/working/roadguard_b0_local.yaml",
+      "b2": "data.yaml"
+    },
+    "name": {
+      "b0": "B0_5k_yolo11n_seed42",
+      "b2": "B2_fulltrain_yolo11n_seed42"
+    },
+    "project": {
+      "b0": "/kaggle/working/roadguard_runs",
+      "b2": "roadguard_runs"
+    },
+    "save_dir": {
+      "b0": "/kaggle/working/roadguard_runs/B0_5k_yolo11n_seed42",
+      "b2": null
+    }
+  },
+  "experiment": "B2 Full Train",
+  "input_sha256": {
+    "b0_args": "20ef55893a2473c9e924e5df6b3e70686588ac006c1c428f0a2ee5d99901f3ff",
+    "b0_summary": "824aa4f0bf75d98afd51da1fb3ec4c795581d70c52f601d6000fcbba8f2314b7",
+    "train_id.csv": "49f17d9fb124fdab2b2655556e1a103e5221b3d3db97e893e37ffbd62ac0f4e1",
+    "val_id.csv": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7"
+  },
+  "integrity": {
+    "pillow_decoded_images": 14256,
+    "source_train_val_pairs": 14256,
+    "test_assets_or_results_used": false,
+    "training_executed": false,
+    "ultralytics_runtime_tested": false
+  },
+  "required_training_args": {
+    "batch": 16,
+    "epochs": 50,
+    "hsv_v": 0.4,
+    "imgsz": 640,
+    "lr0": 0.001,
+    "model": "yolo11n.pt",
+    "optimizer": "AdamW",
+    "patience": 10,
+    "pretrained": true,
+    "resume": false,
+    "seed": 42
+  },
+  "schema_version": 1,
+  "scientific_context": "Czech test was consulted before B2; B2 is a subsequent experiment, not a fresh blind test",
+  "selection": "all frozen train_id and val_id rows; no split or sampling",
+  "splits": {
+    "train_id": {
+      "categories": {
+        "empty_xml": 3771,
+        "mixed": 3387,
+        "target_only": 5515
+      },
+      "countries": {
+        "India": 5718,
+        "Japan": 6955
+      },
+      "empty_labels": 3771,
+      "groups": 12249,
+      "images": 12673,
+      "instances": {
+        "D00": 4535,
+        "D10": 3209,
+        "D20": 6579,
+        "D40": 4322
+      },
+      "largest_group": 134,
+      "non_singleton_groups": 170,
+      "presence": {
+        "D00": 3124,
+        "D10": 1840,
+        "D20": 5176,
+        "D40": 2336
+      }
+    },
+    "val_id": {
+      "categories": {
+        "empty_xml": 472,
+        "mixed": 423,
+        "target_only": 688
+      },
+      "countries": {
+        "India": 713,
+        "Japan": 870
+      },
+      "empty_labels": 472,
+      "groups": 1532,
+      "images": 1583,
+      "instances": {
+        "D00": 529,
+        "D10": 428,
+        "D20": 825,
+        "D40": 571
+      },
+      "largest_group": 12,
+      "non_singleton_groups": 24,
+      "presence": {
+        "D00": 391,
+        "D10": 230,
+        "D20": 647,
+        "D40": 292
+      }
+    }
+  },
+  "ultralytics_version": "8.4.211"
+}

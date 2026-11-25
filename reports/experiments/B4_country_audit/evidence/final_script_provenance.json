@@ -1,0 +1,11 @@
+{
+  "scripts_sha256": {
+    "audit_b4.py": "04dd322f182dffac10c9c4b07e2f7ea0d928f2b0d14a356ff5dc6d986aaff2f6",
+    "complete_audit.py": "a8ef6968daa4d59c3ea234c5490b76ac1e20c79c20107c319693279fa285ef6a",
+    "test_audit_b4.py": "c020816831abea1cac39f0ed4a484740b02b947749ef9ec0a9ba31494cff6034"
+  },
+  "note": "Final scripts; initial audit_environment.json retains its earlier execution snapshot. Numeric archive evidence is preserved.",
+  "python": "3.13.13",
+  "Pillow": "13.0.0",
+  "numpy": "2.5.5"
+}

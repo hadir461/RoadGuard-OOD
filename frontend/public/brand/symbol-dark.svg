@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" role="img" aria-labelledby="title"><title id="title">RoadGuard-OOD — route fissurée et loupe d’inspection</title><g class="rg-logo-symbol">
+  <g class="rg-logo-frame" fill="none" stroke="#16c7bd" stroke-width="2.4" stroke-linecap="round"><path d="M10 22V11h12"/><path d="M74 11h10v11"/><path d="M10 67v13h12"/><path d="M74 80h10V67"/></g>
+  <path class="rg-logo-road" d="M35 11h19l22 65H11Z" fill="#132f4b" stroke="#7299b9" stroke-width="1.5"/>
+  <path class="rg-logo-centerline" d="M44 17v8m0 8v7m0 21v8" fill="none" stroke="#f5fbff" stroke-width="3"/>
+  <path class="rg-logo-crack" pathLength="1" d="m19 62 13-11-3-8 13-8m-10 16 12 4 7-6m-9-14 5-6" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="rg-logo-loupe" fill="none" stroke="#2475ff" stroke-width="4.5" stroke-linecap="round"><circle cx="64" cy="49" r="18.5" fill="#0d233c"/><path d="m78 63 12 14"/><g class="rg-logo-alert" stroke="#54b7ff" stroke-width="2.5"><path d="m64 38 11 20H53Z" stroke-linejoin="round"/><path d="M64 44v6"/><circle cx="64" cy="54" r="1" fill="#54b7ff" stroke="none"/></g></g>
+</g></svg>

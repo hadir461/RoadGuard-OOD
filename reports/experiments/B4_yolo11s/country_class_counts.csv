@@ -1,0 +1,5 @@
+split,country,images,D00,D10,D20,D40
+train_id,India,5718,1246,52,1618,2552
+train_id,Japan,6955,3289,3157,4961,1770
+val_id,India,713,149,10,197,330
+val_id,Japan,870,380,418,628,241

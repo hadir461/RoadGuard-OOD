@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "splits": {
+    "test_id": {
+      "images": 1582,
+      "labels": 1582,
+      "empty_labels": 472,
+      "countries": {
+        "India": 713,
+        "Japan": 869
+      },
+      "instances": {
+        "D00": 540,
+        "D10": 410,
+        "D20": 815,
+        "D40": 537
+      }
+    },
+    "test_ood": {
+      "images": 2829,
+      "labels": 2829,
+      "empty_labels": 1757,
+      "countries": {
+        "Czech": 2829
+      },
+      "instances": {
+        "D00": 988,
+        "D10": 399,
+        "D20": 161,
+        "D40": 197
+      }
+    }
+  },
+  "images": 4411,
+  "labels": 4411,
+  "normalized_boxes": 4047,
+  "train_val_files": 0,
+  "ultralytics_runtime_tested": false
+}

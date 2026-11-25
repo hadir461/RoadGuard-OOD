@@ -1,0 +1,187 @@
+{
+  "best_epoch_map50": 49,
+  "best_epoch_map50_95": 49,
+  "checkpoint_sha256": {
+    "artifacts/roadguard_B2_fulltrain_artifacts/weights/best.pt": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "artifacts/roadguard_B2_visual_review/B2_best.pt": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731"
+  },
+  "dataset_copied": false,
+  "historical_curve_points": [
+    {
+      "epoch": 1,
+      "metrics/mAP50(B)": 0.07005,
+      "metrics/mAP50-95(B)": 0.02449,
+      "train/box_loss": 2.17721,
+      "train/cls_loss": 3.09278,
+      "train/dfl_loss": 2.01127,
+      "val/box_loss": 2.48173,
+      "val/cls_loss": 3.7335,
+      "val/dfl_loss": 2.44584
+    },
+    {
+      "epoch": 10,
+      "metrics/mAP50(B)": 0.31208,
+      "metrics/mAP50-95(B)": 0.13077,
+      "train/box_loss": 1.88051,
+      "train/cls_loss": 2.25389,
+      "train/dfl_loss": 1.73464,
+      "val/box_loss": 1.97627,
+      "val/cls_loss": 2.24119,
+      "val/dfl_loss": 1.86925
+    },
+    {
+      "epoch": 25,
+      "metrics/mAP50(B)": 0.42029,
+      "metrics/mAP50-95(B)": 0.18387,
+      "train/box_loss": 1.75458,
+      "train/cls_loss": 1.97207,
+      "train/dfl_loss": 1.62609,
+      "val/box_loss": 1.86879,
+      "val/cls_loss": 1.95147,
+      "val/dfl_loss": 1.75084
+    },
+    {
+      "epoch": 40,
+      "metrics/mAP50(B)": 0.46867,
+      "metrics/mAP50-95(B)": 0.20707,
+      "train/box_loss": 1.6843,
+      "train/cls_loss": 1.77921,
+      "train/dfl_loss": 1.55627,
+      "val/box_loss": 1.85125,
+      "val/cls_loss": 1.82322,
+      "val/dfl_loss": 1.71298
+    },
+    {
+      "epoch": 41,
+      "metrics/mAP50(B)": 0.46944,
+      "metrics/mAP50-95(B)": 0.20652,
+      "train/box_loss": 1.71905,
+      "train/cls_loss": 1.74146,
+      "train/dfl_loss": 1.62987,
+      "val/box_loss": 1.84505,
+      "val/cls_loss": 1.8129,
+      "val/dfl_loss": 1.70921
+    },
+    {
+      "epoch": 49,
+      "metrics/mAP50(B)": 0.48208,
+      "metrics/mAP50-95(B)": 0.21214,
+      "train/box_loss": 1.65656,
+      "train/cls_loss": 1.62483,
+      "train/dfl_loss": 1.58443,
+      "val/box_loss": 1.8476,
+      "val/cls_loss": 1.77547,
+      "val/dfl_loss": 1.71399
+    },
+    {
+      "epoch": 50,
+      "metrics/mAP50(B)": 0.48026,
+      "metrics/mAP50-95(B)": 0.21161,
+      "train/box_loss": 1.64655,
+      "train/cls_loss": 1.61421,
+      "train/dfl_loss": 1.5823,
+      "val/box_loss": 1.84441,
+      "val/cls_loss": 1.77448,
+      "val/dfl_loss": 1.71065
+    }
+  ],
+  "historical_validation": {
+    "epoch": 49,
+    "map50": 0.48208,
+    "map50_95": 0.21214,
+    "results_csv_sha256": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88"
+  },
+  "kaggle_runtime_tested": false,
+  "protected_inputs_sha256": {
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/BoxF1_curve.png": "7a551290427e0618bec1b4a14f38f312dae89eb7e6eeedbf5692e2e071c84c86",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/BoxPR_curve.png": "60ec5383ba095305ca3003646ce3770da9f405524bb870b815c28ca1923c3ac5",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/BoxP_curve.png": "9efab0d131eb574b1ba619a92e23f843270eb64a930b8f6a56bd281d74acbce7",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/BoxR_curve.png": "2f3dd3ea70cc55852f8446a97f6a1c27a250a337f3a40a398b8daacadb33a2e0",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/confusion_matrix.png": "d428d4a4046743d53678706669f8b47831d01f6adf792e73f86a6c99747371cb",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/confusion_matrix_normalized.png": "6964d029f182b8db12067304943acd8ebf60d59b4894cdadd1c093ec4f1d2d50",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/metrics_summary.json": "a997381920ccaec76a042dbee949c92723139b4e43186b30aace75f82cca6772",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch0_labels.jpg": "1e0de7e34c43e62540689037afd5dc235e63eeb212dde291c173dab8a5eedc05",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch0_pred.jpg": "efe21c8e29491678ea58a722a18872f667dd0f4c7c4706294e50eba48a8cc14e",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch1_labels.jpg": "3da799c5d4119ffc499f0d5def4b64801d554460372f95e12a86ce6b1ea0a50a",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch1_pred.jpg": "e9a52f2d48f989fb68b5def8e22ebcf5a4b2563ec08c8adb73ec8b90bad27aa7",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch2_labels.jpg": "ffa54f85931065cabfa639da56029a4ffdbf753b9d21b0783978d25e59978501",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_id/val_batch2_pred.jpg": "06e7fc3a1c7e211ed3a2a712dfd59b1a435cb0c928885171657d119245fd8e56",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/BoxF1_curve.png": "095fdbeae3b698b44c9a3b95139b1d06ab2b48d9098e1c84e09e35dc8d2a3f06",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/BoxPR_curve.png": "362578bfeb95cb916d3a19a8d66c4232d0945a06c5b70282aaaa4f9a2514ca02",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/BoxP_curve.png": "a808295bd0d30cfee93ca4d3057c1bdbcff49b9c347729052b28d8da3634da5e",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/BoxR_curve.png": "1383522a32bd87f6d5fb4c2867da21051fe2e5e4e44f1caf894c9a80eeb260d2",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/confusion_matrix.png": "4e0a654efeedeb5b7576f7c21ae13f5ae1417ca9c7a1a8081f491217c89bb15e",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/confusion_matrix_normalized.png": "ef57cd2404612a85848f45235e13b4492316b169758aeae1ed1ae7665dbe3f26",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/metrics_summary.json": "858cb0565fc7661aebc2c2fa61178724cefe4214e29d6f448894ca0894c39460",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch0_labels.jpg": "f7616b3c35dce5b6effe555968b4170160c3817e3be025a677cfe8f1a8e2ce5a",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch0_pred.jpg": "57817eaecbc623a5dbae9a85ba439fa366513b920e2e4abb7dbdda15a75367c0",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch1_labels.jpg": "0627d19c62cef8baa3f058b7f12e70a4558e9db772416003915c6476f1e25151",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch1_pred.jpg": "2440409f1868c561a9dd49e93782e9dc9cf9f541c87b310b18def9ac9e01e3b1",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch2_labels.jpg": "1d0b90f6b9e6664acd6305bea25ece94fdfbff251ab5b99907e13f8cafcbeb0d",
+    "artifacts/roadguard_B2_final_evaluations/B2_test_ood/val_batch2_pred.jpg": "f89c8c79738618d3a1fbf47aa4e188f0476482935692643f3c68b1f5e82b54c6",
+    "artifacts/roadguard_B2_fulltrain_artifacts/args.yaml": "36ed2bcc87719f653d6cb4fb35c40adf2671eb894822353a532306665f10696c",
+    "artifacts/roadguard_B2_fulltrain_artifacts/confusion_matrix.png": "6be94cd064ed77c29c1ef1770ba009458751087711b60ca47551c4283a511d2a",
+    "artifacts/roadguard_B2_fulltrain_artifacts/confusion_matrix_normalized.png": "0c71c14fdbe0c1a8511c524ce99bf24115a6f19b800d30379cbaac2b1bef99fa",
+    "artifacts/roadguard_B2_fulltrain_artifacts/labels.jpg": "91c60c6b6c538f5f7a463bca935ebe9e0dfb0bf2b2306f9856cf0751cbda9cb7",
+    "artifacts/roadguard_B2_fulltrain_artifacts/results.csv": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+    "artifacts/roadguard_B2_fulltrain_artifacts/results.png": "a29d0985d9b759025584aa6b4e095df5f6e75dda6e4bfa57aadb69d608338218",
+    "artifacts/roadguard_B2_fulltrain_artifacts/weights/best.pt": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "artifacts/roadguard_B2_fulltrain_artifacts/weights/last.pt": "6ce208d49dcc66eaf335ab8386a4114a0427d386813d77b6cbc1fd028d612931",
+    "reports/b2_fulltrain/KAGGLE.md": "3f9c068cd9d90e2f989344aae330c7befb7b946644269403a46f17b4e39a467e",
+    "reports/b2_fulltrain/b2_train_args.json": "238481d1cde0261f51a47c808e24725413a32d47ac604f366eae59a58c9cf23d",
+    "reports/b2_fulltrain/class_statistics.csv": "7c259de205324976c17a3ab520b0d17fae873a8702b1f98465a78083523da52e",
+    "reports/b2_fulltrain/manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "reports/b2_fulltrain/summary.json": "7b5e3342cd8538bf51d6cd103d3eaf67e36f8b33b73b09c9ebd846668903cc2e",
+    "reports/b2_fulltrain/zip_receipt.json": "3436b0565925883a2f3156a6b3bdb58d9f8dd11c87192556316a569759629765",
+    "reports/data_preparation/val_id.csv": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7",
+    "reports/domain_shift/class_gap.csv": "8737a9fc94ca15f81a5eefbdab65239c70ab5ff79b0dbfae6061259fd1e72d43",
+    "reports/domain_shift/country_comparison.csv": "45dd4a14aabf935fa94d0ac35ca5db25fa73ce42e2d15dc5b6740fff6fd8d798",
+    "reports/domain_shift/decision_modele_final.md": "546b3db2cc948968bcf8d20c5f70f5a64c11d5b5719fea83d8005da694b24e00",
+    "reports/domain_shift/diagnostic_2_7A.md": "3533435933bbd4b5ac4e6b7c0a69ba45043192143bf99b324c14f1cc1908fef5",
+    "reports/domain_shift/diagnostic_final_2_7C.md": "8a31e6ea5e8fa13c073137a1d7383bc58c24cd73f0b6b00725a8f449e846601c",
+    "reports/domain_shift/missing_evidence.md": "ac74b98e8fe8b9626e804eeb2f892b8a382d979739742f70e9091e1030343187",
+    "reports/domain_shift/visual_review/inference_protocol_2_7B2.md": "cec7181def9486d00a827b9b63951f71311085f920e55b1b1ee1ccb36c51b724",
+    "reports/domain_shift/visual_review/sample_manifest.csv": "078a54173909b1bbc7f7ca1803087b537db92843348cf6fd3a3525191cf61a89",
+    "reports/domain_shift/visual_review/visual_review_2_7B1.md": "7af6cfd2ff09b9e9964c5cc762c97782cd05af878727bc4f664fca036115eb79",
+    "reports/domain_shift/visual_review/visual_review_Czech.png": "da8681792d717c8c0b712ea5961d42b4f336f37bc2d6d66bd9af597fe2d044a2",
+    "reports/domain_shift/visual_review/visual_review_ID.png": "c45de29af55f557246690966e7a559e88e5aa7abd9243b99e84a5d0a72a74bc4"
+  },
+  "scripts_sha256": {
+    "e4_compare.py": "23d75ddafa4d3186525aae5eecca52e1956dfcf6aa4a3a013473e8728c71f15b",
+    "e4_validate.py": "8091ba869dfa913f55daea4b76d4e8116f074f2f7f2154d8e6dbc9e0105d6a2b",
+    "kaggle_test_runtime.py": "e794a39b6b15cbbcffc625c9d75b6af7049d55be8fa9ec14003c64f6429fec38"
+  },
+  "toolkit_zip_bytes": 235039,
+  "toolkit_zip_sha256": "bc067861da5791415d8dc5d7fe0814d1c09dd61653348e46e6f020127e479879",
+  "validation_executed": false,
+  "verified_validation_roots": {
+    "data/processed/roadguard_b2_fulltrain": {
+      "countries": {
+        "India": 713,
+        "Japan": 870
+      },
+      "empty_labels": 472,
+      "images": 1583,
+      "instances": {
+        "D00": 529,
+        "D10": 428,
+        "D20": 825,
+        "D40": 571
+      }
+    },
+    "data/processed/roadguard_v1": {
+      "countries": {
+        "India": 713,
+        "Japan": 870
+      },
+      "empty_labels": 472,
+      "images": 1583,
+      "instances": {
+        "D00": 529,
+        "D10": 428,
+        "D20": 825,
+        "D40": 571
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "B4_epoch_conflict": true,
+  "Czech": "separate post-hoc diagnostic after complete paired ID; never selection",
+  "automatic_promotion": false,
+  "checkpoints": {
+    "B2": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "B4": "b3aabd54eeb8f3be46f5d69a3009a7d7657b6d82c72801d52a7a413ad7c2483a"
+  },
+  "expected": {
+    "test_id": {
+      "countries": {
+        "India": 713,
+        "Japan": 869
+      },
+      "empty_labels": 472,
+      "images": 1582,
+      "instances": {
+        "D00": 540,
+        "D10": 410,
+        "D20": 815,
+        "D40": 537
+      }
+    },
+    "test_ood": {
+      "countries": {
+        "Czech": 2829
+      },
+      "empty_labels": 1757,
+      "images": 2829,
+      "instances": {
+        "D00": 988,
+        "D10": 399,
+        "D20": 161,
+        "D40": 197
+      }
+    }
+  },
+  "files_sha256": {
+    "compare_b2_b4.py": "aae6106eac463ecd48ee76b4cd74d09d6209ce3bf6cb5a7519f4b5e06174b153",
+    "e4_validate.py": "8091ba869dfa913f55daea4b76d4e8116f074f2f7f2154d8e6dbc9e0105d6a2b",
+    "kaggle_test_runtime.py": "e794a39b6b15cbbcffc625c9d75b6af7049d55be8fa9ec14003c64f6429fec38",
+    "provenance/B2/args.yaml": "36ed2bcc87719f653d6cb4fb35c40adf2671eb894822353a532306665f10696c",
+    "provenance/B2/results.csv": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+    "provenance/B2/test_id_historical.json": "a997381920ccaec76a042dbee949c92723139b4e43186b30aace75f82cca6772",
+    "provenance/B2/test_ood_historical.json": "858cb0565fc7661aebc2c2fa61178724cefe4214e29d6f448894ca0894c39460",
+    "provenance/B4/archive_manifest.json": "7d9f1df37088127086bda9af49155cacd817f4d54904ad5c3d76f9d650eb0415",
+    "provenance/B4/args.yaml": "8bb2a18e18ff2aa57ab6ef5d7df0988b1f4645c7da0c7af595f5b9b52fdee422",
+    "provenance/B4/environment.json": "1007eac23f3dbd3974d92ce311826232efdec1f4500f5126828fbcedbc21f5fc",
+    "provenance/B4/pretrained_provenance.json": "c3f68d70268177449c08252df2e4e9267b91286497e4e7c5de356998691fde1a",
+    "provenance/B4/results.csv": "4f17752280b4588288ff25d16ea9248b2c2698d5e46e11997ee6cc1c8d8600cf",
+    "provenance/B4/scientific_protocol.json": "c5dd6dca265b1f038d1e0dbab6004ed5640d54c9a733fa551597c84d06e3bcdb",
+    "provenance/B4/status.json": "d0b50ba5ab98ac1a2b7c532cc41dcf80c47cbf5ba453e4aec7a7139f3077ba67",
+    "test_id.csv": "f9dccfd39f2c032343fd58609968369068f38bc43e9060e0c2c07a25239acb44",
+    "test_ood.csv": "72e99b9752bee1cb0465255e4e6871cc9c930d5b2593ad9068ab6c7b4e58de90",
+    "weights/B2_best.pt": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+    "weights/B4_best.pt": "b3aabd54eeb8f3be46f5d69a3009a7d7657b6d82c72801d52a7a413ad7c2483a"
+  },
+  "fixed": {
+    "agnostic_nms": false,
+    "augment": false,
+    "batch": 16,
+    "cache": false,
+    "classes": null,
+    "compile": false,
+    "conf": 0.001,
+    "deterministic": true,
+    "device": 0,
+    "fraction": 1.0,
+    "imgsz": 640,
+    "iou": 0.7,
+    "max_det": 300,
+    "plots": true,
+    "quantize": 32,
+    "rect": true,
+    "save": true,
+    "save_conf": true,
+    "save_json": true,
+    "save_txt": true,
+    "seed": 42,
+    "single_cls": false,
+    "split": "test",
+    "tile": false,
+    "verbose": true,
+    "workers": 2
+  },
+  "historical_B2": {
+    "test_id": {
+      "batch": 16,
+      "checkpoint": "B2_best.pt",
+      "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+      "conf": 0.001,
+      "domain": "India_Japan",
+      "images_expected": 1582,
+      "imgsz": 640,
+      "instances_expected": 2302,
+      "iou_nms": 0.7,
+      "map50": 0.48825612837361987,
+      "map50_95": 0.222287166346195,
+      "model": "B2",
+      "per_class_map50_95": {
+        "D00": 0.21248193911602525,
+        "D10": 0.14846791078846586,
+        "D20": 0.343302234397345,
+        "D40": 0.18489658108294393
+      },
+      "precision": 0.5593087278030435,
+      "recall": 0.48358128452280047,
+      "split": "test_id",
+      "ultralytics_version": "8.4.211"
+    },
+    "test_ood": {
+      "batch": 16,
+      "checkpoint": "B2_best.pt",
+      "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+      "conf": 0.001,
+      "domain": "Czech",
+      "evaluation_type": "ood_diagnostic",
+      "images_expected": 2829,
+      "imgsz": 640,
+      "instances_expected": 1745,
+      "iou_nms": 0.7,
+      "map50": 0.1486559296185448,
+      "map50_95": 0.05251620377498791,
+      "model": "B2",
+      "per_class_map50_95": {
+        "D00": 0.08662282074889772,
+        "D10": 0.05828448864751763,
+        "D20": 0.05256302090749713,
+        "D40": 0.012594484796039146
+      },
+      "precision": 0.23251186099800047,
+      "recall": 0.25107570868498513,
+      "split": "test_ood",
+      "ultralytics_version": "8.4.211"
+    }
+  },
+  "manifests": {
+    "test_id": "f9dccfd39f2c032343fd58609968369068f38bc43e9060e0c2c07a25239acb44",
+    "test_ood": "72e99b9752bee1cb0465255e4e6871cc9c930d5b2593ad9068ab6c7b4e58de90"
+  },
+  "model_order": [
+    "B2",
+    "B4"
+  ],
+  "schema": "roadguard_B2_B4_test_pair_v1",
+  "ultralytics": "8.4.211",
+  "validation_maxima": {
+    "B2": 0.21214,
+    "B4": 0.22894
+  }
+}

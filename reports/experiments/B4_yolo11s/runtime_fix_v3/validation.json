@@ -1,0 +1,21 @@
+{
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "environment": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\.venv\\Scripts\\python.exe",
+  "tests_passed": 273,
+  "failures": 0,
+  "errors": 0,
+  "B4_targeted_tests_passed": 42,
+  "standalone_toolkit_tests_passed": 14,
+  "source_sha256": {
+    "src/analysis/b4_backup.py": "a10938a4228b2b0e321134ac13c638be010eaa53fea7369ec5224710af1c1b79",
+    "src/analysis/b4_prepare.py": "111cc5ff4e7a2762e1971d07e0584c57549026c4dd43d4da132ee0635656a26b",
+    "tests/test_b4_yolo11s.py": "e1e2b8572ee0fa724d0dbaac9a9fc672b74dd24427c1aa92e50e1bd6e4b9f699",
+    "tests/test_b4_runtime_fix.py": "42379d2331b865fa555bc33dce6a1f4b10b59704b7d863a86be3cc4c05a738c2",
+    "tests/test_b4_kaggle_v3.py": "2aa40e9d15196029cab4f18db7f7b89d67401dc75da73477aecc33cbd09ac786"
+  },
+  "Kaggle_remote_calls_executed": false,
+  "training_executed": false,
+  "ZIP_CRC_member_SHA_unique_paths": "passed",
+  "scientific_runtime_identical_to_V2": true,
+  "toolkit_archive_sha256": "2130fa1782b837fd32978b84faa76c3b0c1f69b787fcc9150120deb27103f17c"
+}

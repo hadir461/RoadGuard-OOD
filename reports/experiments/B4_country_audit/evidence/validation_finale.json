@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-11-20T21:44:11.252674+00:00",
+  "tests": {
+    "existing_tests_directory": {
+      "passed": 231,
+      "seconds": 123.727
+    },
+    "B4_synthetic_tests": {
+      "passed": 10,
+      "seconds": 0.034
+    },
+    "failures": 0
+  },
+  "source_metadata_sha_rechecked_after_report": true,
+  "archives_before_after_equal": true,
+  "sample_images": 64,
+  "gallery_links": {
+    "gallery.html": {
+      "local_references": 128,
+      "all_exist": true
+    },
+    "similarity_review.html": {
+      "local_references": 24,
+      "all_exist": true
+    }
+  },
+  "scenario_quotas_feasible_after_prospective_quarantine": true,
+  "dataset_or_splits_created": false,
+  "recommendation": "NO-GO training B4 now; B2 remains champion",
+  "source_code_changes_outside_new_report_directory": false,
+  "report_sha256": "157629b57bab955d951cdc2a830b429310ba6365e4f5c97fa2f131dcd2031222"
+}

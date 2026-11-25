@@ -1,0 +1,12 @@
+{
+  "frontend/review/premium-v4/before_sha256.json": "560b5fa5845facf2e749dc076d423361c1fce46042e24d543bef321b6bfa7128",
+  "frontend/review/premium-v4/build.txt": "f78100b6577e727fa111e9d007527197fb3b15953cf5161e002cc3460c61a45f",
+  "frontend/review/premium-v4/build_final.txt": "ef828e5b2aad7a8c7dfe58ea091246be31471150e99f38f18bb6f7d20b9d1a0b",
+  "frontend/review/premium-v4/preservation_check.json": "478bddbeba33d24e6677aad290bb0144407011c7de2390e2cc36b2cff144c6ad",
+  "frontend/review/premium-v4/README.md": "ba5aab653c165e908c76cd540a7df5bf5c395c95aabaa702bc6284cea6809501",
+  "frontend/review/premium-v4/validation.json": "24aaeb463f41910e7004453fa8ee2f4c047130b37e23d183a33fd5d6d2cc8018",
+  "frontend/review/premium-v4/vitest_complete.txt": "832e2b07c84955922d14c3933cb19d72e12d76294d97c3befcfbe87d4419fc25",
+  "frontend/review/premium-v4/vitest_final.txt": "8e6e9c349192154625c967c0ba16477baf4097461fadd2d6e12fc5929f665e71",
+  "frontend/review/premium-v4/vitest_initial.txt": "52bfd036d07ddfc07730f956aaa8f8ea35cf93cc8febf88c406277d7fddee287",
+  "reports/application/premium_v4/http_integration.json": "e3a2e532e006fb4f1044c32dc741674ab97a6ba01e3bb001ac52065073eb084f"
+}

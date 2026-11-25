@@ -1,0 +1,82 @@
+{
+  "timestamp_UTC": "2026-11-20T11:46:54.241661+00:00",
+  "model_version": "B2",
+  "model_path": "artifacts\\roadguard_B2_onnx\\B2_best.onnx",
+  "model_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+  "provenance_sha256": "23723c26b8ad44430936804d072dffba37d744b4b6fcea7acd9df294966bd239",
+  "image_path": "data\\processed\\roadguard_v1\\images\\val\\India__India_007789__8c35d4f88528.jpg",
+  "image_sha256": "25f7931ade8e600ca6c6063552e147b674a4a8c8e5a4ac836c84a5df394e4add",
+  "image_and_model_unchanged": true,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "versions": {
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.5"
+  },
+  "intra_op_threads": 1,
+  "actual_input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "actual_output_shape": [
+    1,
+    8,
+    8400
+  ],
+  "actual_output_dtype": "float32",
+  "letterbox": {
+    "resized_width": 640,
+    "resized_height": 640,
+    "left": 0,
+    "top": 0,
+    "gain_x": 0.8888888888888888,
+    "gain_y": 0.8888888888888888
+  },
+  "thresholds": {
+    "confidence": 0.25,
+    "NMS_IoU": 0.7,
+    "max_detections": 300
+  },
+  "status_codes": {
+    "GET /health": 200,
+    "GET /model/metadata": 200,
+    "POST /predict": 200,
+    "POST /predict/visualize": 200
+  },
+  "first_raw_session_run_ms": 93.95660000154749,
+  "prediction": {
+    "schema_version": "1.0",
+    "model_version": "B2",
+    "backend": "onnxruntime",
+    "coordinate_system": "xyxy_pixels_oriented_image",
+    "confidence_threshold": 0.25,
+    "image": {
+      "width": 720,
+      "height": 720,
+      "original_width": 720,
+      "original_height": 720,
+      "exif_transposed": false
+    },
+    "detections": [
+      {
+        "class_id": 3,
+        "class_name": "D40",
+        "confidence": 0.5542525053024292,
+        "bbox": {
+          "x_min": 413.5635681152344,
+          "y_min": 483.4368209838867,
+          "x_max": 450.77947998046875,
+          "y_max": 507.19248962402344
+        }
+      }
+    ],
+    "inference_ms": 199.3648000061512
+  },
+  "visualization_sha256": "e3c24510fdc4170acc39d1bc675ad173fbd0d061bc2bed2d21ebb713c6498ff5",
+  "parity_test": "not_performed",
+  "accuracy_estimate": null,
+  "notes": "One ID validation image. Three real forward passes (raw tensor, JSON, PNG); timings are observations, not a CPU benchmark."
+}

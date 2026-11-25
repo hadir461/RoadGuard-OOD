@@ -1,0 +1,844 @@
+{
+  "seed": 42,
+  "archives": {
+    "India": {
+      "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\India.zip",
+      "present": true,
+      "labels_used_for_B4": true,
+      "size_bytes": 526709145,
+      "sha256_before": "28eab0aa85638855e1907e63b175be2305a0accd018c54603037d3fb8cab963a",
+      "train_images": 7706,
+      "train_xml": 7706,
+      "file_members": 17371,
+      "annotation_read_scope": "train_xml_only",
+      "test_images": 1959,
+      "full_archive_crc_test": false,
+      "full_image_decode": false,
+      "missing_xml": 0,
+      "missing_image": 0,
+      "ambiguous_associations": 0,
+      "xml_read_crc_verified": 7706,
+      "sha256_after": "28eab0aa85638855e1907e63b175be2305a0accd018c54603037d3fb8cab963a"
+    },
+    "Japan": {
+      "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\Japan.zip",
+      "present": true,
+      "labels_used_for_B4": true,
+      "size_bytes": 1072598857,
+      "sha256_before": "76efe7acb4642da283891611670dac7e8866a1b1dd145b8a1540fd440b1328f7",
+      "train_images": 10506,
+      "train_xml": 10506,
+      "file_members": 23639,
+      "annotation_read_scope": "train_xml_only",
+      "test_images": 2627,
+      "full_archive_crc_test": false,
+      "full_image_decode": false,
+      "missing_xml": 0,
+      "missing_image": 0,
+      "ambiguous_associations": 0,
+      "xml_read_crc_verified": 10506,
+      "sha256_after": "76efe7acb4642da283891611670dac7e8866a1b1dd145b8a1540fd440b1328f7"
+    },
+    "China_MotorBike": {
+      "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\China_MotorBike.zip",
+      "present": true,
+      "labels_used_for_B4": true,
+      "size_bytes": 192030116,
+      "sha256_before": "2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274",
+      "train_images": 1977,
+      "train_xml": 1977,
+      "file_members": 4454,
+      "annotation_read_scope": "train_xml_only",
+      "test_images": 500,
+      "full_archive_crc_test": false,
+      "full_image_decode": false,
+      "missing_xml": 0,
+      "missing_image": 0,
+      "ambiguous_associations": 0,
+      "xml_read_crc_verified": 1977,
+      "sha256_after": "2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274"
+    },
+    "United_States": {
+      "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\United_States.zip",
+      "present": true,
+      "labels_used_for_B4": true,
+      "size_bytes": 444335958,
+      "sha256_before": "597e8bcf1ffbe80d6c8295fbf99ebab5651c9e4efe961f9d38a9ed4ad10b957e",
+      "train_images": 4805,
+      "train_xml": 4805,
+      "file_members": 10810,
+      "annotation_read_scope": "train_xml_only",
+      "test_images": 1200,
+      "full_archive_crc_test": false,
+      "full_image_decode": true,
+      "missing_xml": 0,
+      "missing_image": 0,
+      "ambiguous_associations": 0,
+      "xml_read_crc_verified": 4805,
+      "sha256_after": "597e8bcf1ffbe80d6c8295fbf99ebab5651c9e4efe961f9d38a9ed4ad10b957e"
+    },
+    "Norway": {
+      "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\Norway.zip",
+      "present": true,
+      "labels_used_for_B4": false,
+      "size_bytes": 10611186814,
+      "train_images": 8161,
+      "train_xml": 8161,
+      "file_members": 18362,
+      "annotation_read_scope": "none",
+      "test_images": 2040,
+      "full_archive_crc_test": false,
+      "full_image_decode": false
+    }
+  },
+  "raw_annotated_archive_scope": {
+    "India": {
+      "images": 7706,
+      "instances": {
+        "D00": 1555,
+        "D10": 68,
+        "D20": 2021,
+        "D40": 3187
+      },
+      "objects_including_non_target_and_invalid": 8203,
+      "declared_target_objects_including_invalid": 6831,
+      "presence": {
+        "D00": 1109,
+        "D10": 60,
+        "D20": 1758,
+        "D40": 1530
+      },
+      "categories": {
+        "empty_xml": 3921,
+        "target_only": 2729,
+        "non_target_only": 562,
+        "mixed": 494
+      },
+      "without_valid_target": 4483,
+      "true_empty_xml": 3921,
+      "invalid_boxes": 0,
+      "unknown_instances": {
+        "D44": 1062,
+        "D01": 179,
+        "D11": 45,
+        "D50": 28,
+        "D43": 57,
+        "D0w0": 1
+      },
+      "resolutions_xml": {
+        "720x720": 7706
+      },
+      "class_combinations": {
+        "none": 4483,
+        "D40": 778,
+        "D00": 452,
+        "D20": 929,
+        "D20+D40": 380,
+        "D00+D20+D40": 163,
+        "D00+D20": 274,
+        "D00+D40": 187,
+        "D10+D40": 8,
+        "D00+D10": 17,
+        "D10": 15,
+        "D00+D10+D40": 8,
+        "D10+D20": 3,
+        "D00+D10+D20": 3,
+        "D00+D10+D20+D40": 5,
+        "D10+D20+D40": 1
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 33,
+        "D00+D20": 445,
+        "D00+D40": 363,
+        "D10+D20": 12,
+        "D10+D40": 22,
+        "D20+D40": 549
+      }
+    },
+    "Japan": {
+      "images": 10506,
+      "instances": {
+        "D00": 4049,
+        "D10": 3979,
+        "D20": 6198,
+        "D40": 2243
+      },
+      "objects_including_non_target_and_invalid": 24754,
+      "declared_target_objects_including_invalid": 16470,
+      "presence": {
+        "D00": 2797,
+        "D10": 2240,
+        "D20": 4714,
+        "D40": 1390
+      },
+      "categories": {
+        "target_only": 4133,
+        "mixed": 3767,
+        "non_target_only": 1812,
+        "empty_xml": 794
+      },
+      "without_valid_target": 2606,
+      "true_empty_xml": 794,
+      "invalid_boxes": 1,
+      "unknown_instances": {
+        "D44": 3995,
+        "D43": 736,
+        "D50": 3553
+      },
+      "resolutions_xml": {
+        "600x600": 10187,
+        "1080x1080": 48,
+        "1024x1024": 147,
+        "540x540": 124
+      },
+      "class_combinations": {
+        "D00+D10+D20+D40": 21,
+        "D10": 613,
+        "none": 2606,
+        "D20": 2608,
+        "D00+D10+D20": 268,
+        "D00+D20": 385,
+        "D20+D40": 654,
+        "D00": 1439,
+        "D10+D20": 635,
+        "D40": 472,
+        "D00+D10": 562,
+        "D10+D20+D40": 83,
+        "D00+D20+D40": 60,
+        "D00+D10+D40": 20,
+        "D00+D40": 42,
+        "D10+D40": 38
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 871,
+        "D00+D20": 734,
+        "D00+D40": 143,
+        "D10+D20": 1007,
+        "D10+D40": 162,
+        "D20+D40": 818
+      }
+    },
+    "China_MotorBike": {
+      "images": 1977,
+      "instances": {
+        "D00": 2678,
+        "D10": 1096,
+        "D20": 641,
+        "D40": 235
+      },
+      "objects_including_non_target_and_invalid": 4927,
+      "declared_target_objects_including_invalid": 4650,
+      "presence": {
+        "D00": 1419,
+        "D10": 738,
+        "D20": 486,
+        "D40": 164
+      },
+      "categories": {
+        "mixed": 180,
+        "target_only": 1754,
+        "non_target_only": 43
+      },
+      "without_valid_target": 43,
+      "true_empty_xml": 0,
+      "invalid_boxes": 0,
+      "unknown_instances": {
+        "Repair": 277
+      },
+      "resolutions_xml": {
+        "512x512": 1977
+      },
+      "class_combinations": {
+        "D00+D20": 178,
+        "D40": 84,
+        "D00": 723,
+        "D10": 230,
+        "D00+D10": 387,
+        "D00+D20+D40": 30,
+        "D10+D20": 27,
+        "none": 43,
+        "D00+D10+D20+D40": 23,
+        "D20": 170,
+        "D00+D10+D20": 55,
+        "D00+D10+D40": 13,
+        "D00+D40": 10,
+        "D20+D40": 1,
+        "D10+D20+D40": 2,
+        "D10+D40": 1
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 478,
+        "D00+D20": 286,
+        "D00+D40": 76,
+        "D10+D20": 107,
+        "D10+D40": 39,
+        "D20+D40": 56
+      }
+    },
+    "United_States": {
+      "images": 4805,
+      "instances": {
+        "D00": 6750,
+        "D10": 3295,
+        "D20": 834,
+        "D40": 135
+      },
+      "objects_including_non_target_and_invalid": 11014,
+      "declared_target_objects_including_invalid": 11014,
+      "presence": {
+        "D00": 3907,
+        "D10": 2342,
+        "D20": 739,
+        "D40": 116
+      },
+      "categories": {
+        "target_only": 4805
+      },
+      "without_valid_target": 0,
+      "true_empty_xml": 0,
+      "invalid_boxes": 0,
+      "unknown_instances": {},
+      "resolutions_xml": {
+        "640x640": 4805
+      },
+      "class_combinations": {
+        "D00+D10": 1554,
+        "D00": 1935,
+        "D20": 253,
+        "D10": 490,
+        "D00+D10+D20": 144,
+        "D00+D20": 204,
+        "D00+D10+D40": 29,
+        "D10+D20": 109,
+        "D00+D10+D20+D40": 7,
+        "D40": 24,
+        "D10+D40": 6,
+        "D00+D40": 28,
+        "D00+D20+D40": 6,
+        "D20+D40": 13,
+        "D10+D20+D40": 3
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 1734,
+        "D00+D20": 361,
+        "D00+D40": 70,
+        "D10+D20": 263,
+        "D10+D40": 45,
+        "D20+D40": 29
+      }
+    }
+  },
+  "candidate_pool_scope": {
+    "India": {
+      "images": 5718,
+      "instances": {
+        "D00": 1246,
+        "D10": 52,
+        "D20": 1618,
+        "D40": 2552
+      },
+      "objects_including_non_target_and_invalid": 5957,
+      "declared_target_objects_including_invalid": 5468,
+      "presence": {
+        "D00": 887,
+        "D10": 48,
+        "D20": 1405,
+        "D40": 1224
+      },
+      "categories": {
+        "empty_xml": 3135,
+        "target_only": 2181,
+        "mixed": 402
+      },
+      "without_valid_target": 3135,
+      "true_empty_xml": 3135,
+      "invalid_boxes": 0,
+      "unknown_instances": {
+        "D44": 410,
+        "D01": 37,
+        "D11": 11,
+        "D50": 9,
+        "D43": 22
+      },
+      "resolutions_xml": {
+        "720x720": 5718
+      },
+      "class_combinations": {
+        "none": 3135,
+        "D00": 364,
+        "D20": 750,
+        "D40": 625,
+        "D20+D40": 300,
+        "D00+D20+D40": 133,
+        "D00+D20": 214,
+        "D00+D40": 149,
+        "D10+D40": 6,
+        "D10": 12,
+        "D00+D10+D40": 7,
+        "D10+D20": 2,
+        "D00+D10": 15,
+        "D00+D10+D20": 2,
+        "D00+D10+D20+D40": 3,
+        "D10+D20+D40": 1
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 27,
+        "D00+D20": 352,
+        "D00+D40": 292,
+        "D10+D20": 8,
+        "D10+D40": 17,
+        "D20+D40": 437
+      }
+    },
+    "Japan": {
+      "images": 6955,
+      "instances": {
+        "D00": 3289,
+        "D10": 3157,
+        "D20": 4961,
+        "D40": 1770
+      },
+      "objects_including_non_target_and_invalid": 17538,
+      "declared_target_objects_including_invalid": 13178,
+      "presence": {
+        "D00": 2237,
+        "D10": 1792,
+        "D20": 3771,
+        "D40": 1112
+      },
+      "categories": {
+        "target_only": 3334,
+        "mixed": 2985,
+        "empty_xml": 636
+      },
+      "without_valid_target": 636,
+      "true_empty_xml": 636,
+      "invalid_boxes": 1,
+      "unknown_instances": {
+        "D44": 2113,
+        "D50": 2030,
+        "D43": 217
+      },
+      "resolutions_xml": {
+        "600x600": 6698,
+        "1080x1080": 39,
+        "1024x1024": 120,
+        "540x540": 98
+      },
+      "class_combinations": {
+        "D00+D10+D20+D40": 17,
+        "D10": 492,
+        "D20": 2088,
+        "D00+D10+D20": 214,
+        "none": 636,
+        "D20+D40": 524,
+        "D00": 1150,
+        "D10+D20": 506,
+        "D40": 376,
+        "D00+D20": 307,
+        "D00+D10": 450,
+        "D10+D20+D40": 67,
+        "D00+D20+D40": 48,
+        "D00+D10+D40": 17,
+        "D10+D40": 29,
+        "D00+D40": 34
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 698,
+        "D00+D20": 586,
+        "D00+D40": 116,
+        "D10+D20": 804,
+        "D10+D40": 130,
+        "D20+D40": 656
+      }
+    },
+    "China_MotorBike": {
+      "images": 1754,
+      "instances": {
+        "D00": 2394,
+        "D10": 934,
+        "D20": 488,
+        "D40": 107
+      },
+      "objects_including_non_target_and_invalid": 3923,
+      "declared_target_objects_including_invalid": 3923,
+      "presence": {
+        "D00": 1270,
+        "D10": 661,
+        "D20": 393,
+        "D40": 77
+      },
+      "categories": {
+        "target_only": 1754
+      },
+      "without_valid_target": 0,
+      "true_empty_xml": 0,
+      "invalid_boxes": 0,
+      "unknown_instances": {},
+      "resolutions_xml": {
+        "512x512": 1754
+      },
+      "class_combinations": {
+        "D40": 61,
+        "D00": 707,
+        "D10": 230,
+        "D00+D10": 354,
+        "D00+D20": 144,
+        "D10+D20": 27,
+        "D00+D10+D20+D40": 1,
+        "D00+D10+D20": 49,
+        "D20": 166,
+        "D00+D20+D40": 6,
+        "D00+D40": 9
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 404,
+        "D00+D20": 200,
+        "D00+D40": 16,
+        "D10+D20": 77,
+        "D10+D40": 1,
+        "D20+D40": 7
+      }
+    },
+    "United_States": {
+      "images": 4805,
+      "instances": {
+        "D00": 6750,
+        "D10": 3295,
+        "D20": 834,
+        "D40": 135
+      },
+      "objects_including_non_target_and_invalid": 11014,
+      "declared_target_objects_including_invalid": 11014,
+      "presence": {
+        "D00": 3907,
+        "D10": 2342,
+        "D20": 739,
+        "D40": 116
+      },
+      "categories": {
+        "target_only": 4805
+      },
+      "without_valid_target": 0,
+      "true_empty_xml": 0,
+      "invalid_boxes": 0,
+      "unknown_instances": {},
+      "resolutions_xml": {
+        "640x640": 4805
+      },
+      "class_combinations": {
+        "D00+D10": 1554,
+        "D00": 1935,
+        "D20": 253,
+        "D10": 490,
+        "D00+D10+D20": 144,
+        "D00+D20": 204,
+        "D00+D10+D40": 29,
+        "D10+D20": 109,
+        "D00+D10+D20+D40": 7,
+        "D40": 24,
+        "D10+D40": 6,
+        "D00+D40": 28,
+        "D00+D20+D40": 6,
+        "D20+D40": 13,
+        "D10+D20+D40": 3
+      },
+      "cooccurrence_image_counts": {
+        "D00+D10": 1734,
+        "D00+D20": 361,
+        "D00+D40": 70,
+        "D10+D20": 263,
+        "D10+D40": 45,
+        "D20+D40": 29
+      }
+    }
+  },
+  "india_3964_feasibility": {
+    "quota": 3964,
+    "positive_images": 2583,
+    "minimum_backbone_images": 2703,
+    "backbone_negative_images": 120,
+    "optional_negative_groups": 2936,
+    "additional_negative_images_needed": 1261,
+    "all_positive_instances_preservable_by_original_groups": true,
+    "negative_images_at_quota_if_all_positives_kept": 1381,
+    "negatives_removed": 1754,
+    "counts_if_all_positive_images_kept": {
+      "D00": 1246,
+      "D10": 52,
+      "D20": 1618,
+      "D40": 2552
+    },
+    "no_subset_or_split_created": true
+  },
+  "US_quota": 1754,
+  "US_class_instance_bounds_relaxing_groups": {
+    "D00": [
+      856,
+      4490
+    ],
+    "D10": [
+      0,
+      2707
+    ],
+    "D20": [
+      0,
+      834
+    ],
+    "D40": [
+      0,
+      135
+    ]
+  },
+  "scenarios": {
+    "A": {
+      "images_if_quota_attainable": 14427,
+      "US_quota": 1754,
+      "US_quota_attainable_by_full_components": true,
+      "fixed_instances": {
+        "D00": 4535,
+        "D10": 3209,
+        "D20": 6579,
+        "D40": 4322
+      },
+      "total_instances_conservative_bounds": {
+        "D00": [
+          5391,
+          9025
+        ],
+        "D10": [
+          3209,
+          5916
+        ],
+        "D20": [
+          6579,
+          7413
+        ],
+        "D40": [
+          4322,
+          4457
+        ]
+      },
+      "C_condition": "not_applicable",
+      "estimated_50_epochs_seconds_from_B2": 6170.880871143377,
+      "estimated_50_epochs_seconds_from_B3": 6209.28,
+      "measured_B4_GPU_seconds": null
+    },
+    "B": {
+      "images_if_quota_attainable": 10463,
+      "US_quota": 1754,
+      "US_quota_attainable_by_full_components": true,
+      "fixed_instances": {
+        "D00": 5683,
+        "D10": 4091,
+        "D20": 5449,
+        "D40": 1877
+      },
+      "total_instances_conservative_bounds": {
+        "D00": [
+          6539,
+          10173
+        ],
+        "D10": [
+          4091,
+          6798
+        ],
+        "D20": [
+          5449,
+          6283
+        ],
+        "D40": [
+          1877,
+          2012
+        ]
+      },
+      "C_condition": "not_applicable",
+      "estimated_50_epochs_seconds_from_B2": 4475.353611615245,
+      "estimated_50_epochs_seconds_from_B3": 4503.202096069869,
+      "measured_B4_GPU_seconds": null
+    },
+    "C": {
+      "images_if_quota_attainable": 14427,
+      "US_quota": 1754,
+      "US_quota_attainable_by_full_components": true,
+      "fixed_instances": {
+        "D00": 6929,
+        "D10": 4143,
+        "D20": 7067,
+        "D40": 4429
+      },
+      "total_instances_conservative_bounds": {
+        "D00": [
+          7785,
+          11419
+        ],
+        "D10": [
+          4143,
+          6850
+        ],
+        "D20": [
+          7067,
+          7901
+        ],
+        "D40": [
+          4429,
+          4564
+        ]
+      },
+      "C_condition": "keep all Indian positive images, complete original groups, remove 1754 empty-XML images",
+      "estimated_50_epochs_seconds_from_B2": 6170.880871143377,
+      "estimated_50_epochs_seconds_from_B3": 6209.28,
+      "measured_B4_GPU_seconds": null
+    }
+  },
+  "leakage": {
+    "threshold": 4,
+    "index": {
+      "unique_hashes": 24964,
+      "full_hamming_comparisons": 2033940,
+      "exhaustive_unique_hash_pairs": 311588166,
+      "largest_equal_hash_group": 4
+    },
+    "pairs_by_country": {
+      "India/India": 833,
+      "India/Japan": 5,
+      "China_MotorBike/China_MotorBike": 481,
+      "United_States/United_States": 44,
+      "Japan/Japan": 91,
+      "India/United_States": 12
+    },
+    "exact_duplicate_groups": 1,
+    "protected_ID_images": 3165,
+    "US_images_in_protected_ID_components": 0,
+    "US_usable_groups": 4761,
+    "US_largest_usable_group": 14,
+    "US_quota_group_feasibility_only_not_selection": true,
+    "US_cross_country_candidates": 12,
+    "Czech_and_Norway_in_index": false
+  },
+  "visual_sample": {
+    "India": {
+      "images": 16,
+      "laplacian_variance_640": {
+        "p10": 47.19385528564453,
+        "median": 122.50032043457031,
+        "p90": 218.17125701904297
+      },
+      "local_contrast_16px_640": {
+        "p10": 4.859952926635742,
+        "median": 7.7991650104522705,
+        "p90": 8.948809146881104
+      },
+      "luminance_mean_640": {
+        "p10": 129.00696563720703,
+        "median": 145.96363830566406,
+        "p90": 158.29820251464844
+      },
+      "intensity_entropy_bits_640": {
+        "p10": 6.573189549597578,
+        "median": 7.29365554547632,
+        "p90": 7.522952003156337
+      }
+    },
+    "Japan": {
+      "images": 16,
+      "laplacian_variance_640": {
+        "p10": 1003.8480224609375,
+        "median": 1501.1008911132812,
+        "p90": 1859.1882934570312
+      },
+      "local_contrast_16px_640": {
+        "p10": 20.014391899108887,
+        "median": 23.772608757019043,
+        "p90": 27.14049530029297
+      },
+      "luminance_mean_640": {
+        "p10": 95.597900390625,
+        "median": 113.28545761108398,
+        "p90": 127.00846862792969
+      },
+      "intensity_entropy_bits_640": {
+        "p10": 7.037445927520184,
+        "median": 7.469493276879916,
+        "p90": 7.625413950077995
+      }
+    },
+    "China_MotorBike": {
+      "images": 16,
+      "laplacian_variance_640": {
+        "p10": 748.1774597167969,
+        "median": 1112.8997802734375,
+        "p90": 2049.4766235351562
+      },
+      "local_contrast_16px_640": {
+        "p10": 13.138914108276367,
+        "median": 15.785221576690674,
+        "p90": 17.527599334716797
+      },
+      "luminance_mean_640": {
+        "p10": 143.32325744628906,
+        "median": 151.60811614990234,
+        "p90": 157.44763946533203
+      },
+      "intensity_entropy_bits_640": {
+        "p10": 6.396047215522691,
+        "median": 6.642530563081671,
+        "p90": 6.784636138400103
+      }
+    },
+    "United_States": {
+      "images": 16,
+      "laplacian_variance_640": {
+        "p10": 2099.1690063476562,
+        "median": 2644.565673828125,
+        "p90": 3665.276611328125
+      },
+      "local_contrast_16px_640": {
+        "p10": 13.109110355377197,
+        "median": 15.091053485870361,
+        "p90": 17.00306987762451
+      },
+      "luminance_mean_640": {
+        "p10": 142.87548828125,
+        "median": 162.61415100097656,
+        "p90": 174.08004760742188
+      },
+      "intensity_entropy_bits_640": {
+        "p10": 6.986217928699375,
+        "median": 7.236880985512042,
+        "p90": 7.502531378208847
+      }
+    }
+  },
+  "historical_sources_sha256_before": {
+    "reports/data_preparation/manifest.csv": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+    "reports/data_preparation/split_manifest.csv": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d",
+    "reports/b2_fulltrain/manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "reports/b2_fulltrain/summary.json": "7b5e3342cd8538bf51d6cd103d3eaf67e36f8b33b73b09c9ebd846668903cc2e",
+    "reports/experiments/B3_multisource/manifest_B3.csv": "299e133a03e87057ce5546064eca76728b27e5d7cbf7fb618937c2fc5d35b318",
+    "reports/experiments/B3_multisource/dataset_summary_B3.json": "160d04b2d8a0308fa68ffb673a9114eb25d8f294447f4b1b2da3710a7973fb1f",
+    "reports/experiments/B3_multisource/excluded_Repair_B3.csv": "07bb7736cfa9b0a9c02035662584bab464fb5f5ec3bf07762a01413c3200531d",
+    "reports/experiments/B3_multisource/groups_China_B3.csv": "a086b51b2926fad9679f50e102202116913fcd3ace5455e9b73f28d4392395f7",
+    "tmp/china_motorbike_audit_01/manifest_China_MotorBike.csv": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "artifacts/roadguard_B2_fulltrain_artifacts/results.csv": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+    "artifacts/RoadGuard_B3_Final_Results/results.csv": "540a9e683f6388dbf39fe6957c778d68f963727376582d4a813c52f7319fb7ab"
+  },
+  "historical_sources_sha256_after": {
+    "reports/data_preparation/manifest.csv": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+    "reports/data_preparation/split_manifest.csv": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d",
+    "reports/b2_fulltrain/manifest.csv": "bd03fb8c49a786d60f78fc15d52eac9514d18df2cc04972d6c92acfbccd1d025",
+    "reports/b2_fulltrain/summary.json": "7b5e3342cd8538bf51d6cd103d3eaf67e36f8b33b73b09c9ebd846668903cc2e",
+    "reports/experiments/B3_multisource/manifest_B3.csv": "299e133a03e87057ce5546064eca76728b27e5d7cbf7fb618937c2fc5d35b318",
+    "reports/experiments/B3_multisource/dataset_summary_B3.json": "160d04b2d8a0308fa68ffb673a9114eb25d8f294447f4b1b2da3710a7973fb1f",
+    "reports/experiments/B3_multisource/excluded_Repair_B3.csv": "07bb7736cfa9b0a9c02035662584bab464fb5f5ec3bf07762a01413c3200531d",
+    "reports/experiments/B3_multisource/groups_China_B3.csv": "a086b51b2926fad9679f50e102202116913fcd3ace5455e9b73f28d4392395f7",
+    "tmp/china_motorbike_audit_01/manifest_China_MotorBike.csv": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "artifacts/roadguard_B2_fulltrain_artifacts/results.csv": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88",
+    "artifacts/RoadGuard_B3_Final_Results/results.csv": "540a9e683f6388dbf39fe6957c778d68f963727376582d4a813c52f7319fb7ab"
+  },
+  "source_files_unchanged": true,
+  "new_dataset_or_split_created": false,
+  "Norway_annotation_contents_read": false,
+  "test_or_OOD_model_metrics_read": false,
+  "image_validation_scope": "US entire annotated train decoded now; ID/China reuse historic hashes and decode sample only; no global ZIP CRC test"
+}

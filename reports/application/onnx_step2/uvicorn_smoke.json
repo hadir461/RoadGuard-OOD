@@ -1,0 +1,89 @@
+{
+  "real_loopback_Uvicorn_HTTP": true,
+  "health": {
+    "status": "ok",
+    "model_ready": true,
+    "model_version": "B2",
+    "backend": "onnxruntime"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "model_version": "B2",
+    "backend": "onnxruntime",
+    "ready": true,
+    "unavailable_reason": null,
+    "artifact_name": "B2_best.onnx",
+    "artifact_present": true,
+    "artifact_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "classes": [
+      {
+        "id": 0,
+        "name": "D00"
+      },
+      {
+        "id": 1,
+        "name": "D10"
+      },
+      {
+        "id": 2,
+        "name": "D20"
+      },
+      {
+        "id": 3,
+        "name": "D40"
+      }
+    ],
+    "coordinate_system": "xyxy_pixels_oriented_image",
+    "confidence_threshold": 0.25,
+    "supported_content_types": [
+      "image/jpeg",
+      "image/png"
+    ],
+    "max_upload_bytes": 10485760,
+    "max_image_pixels": 20000000
+  },
+  "responses": {
+    "/predict": {
+      "status": 200,
+      "wall_ms": 189.9066000187304,
+      "content_type": "application/json",
+      "prediction": {
+        "schema_version": "1.0",
+        "model_version": "B2",
+        "backend": "onnxruntime",
+        "coordinate_system": "xyxy_pixels_oriented_image",
+        "confidence_threshold": 0.25,
+        "image": {
+          "width": 720,
+          "height": 720,
+          "original_width": 720,
+          "original_height": 720,
+          "exif_transposed": false
+        },
+        "detections": [
+          {
+            "class_id": 3,
+            "class_name": "D40",
+            "confidence": 0.5542525053024292,
+            "bbox": {
+              "x_min": 413.5635681152344,
+              "y_min": 483.4368209838867,
+              "x_max": 450.77947998046875,
+              "y_max": 507.19248962402344
+            }
+          }
+        ],
+        "inference_ms": 156.1980999831576
+      }
+    },
+    "/predict/visualize": {
+      "status": 200,
+      "wall_ms": 244.66349999420345,
+      "content_type": "image/png",
+      "png_sha256": "e3c24510fdc4170acc39d1bc675ad173fbd0d061bc2bed2d21ebb713c6498ff5"
+    }
+  },
+  "source_image_sha256": "25f7931ade8e600ca6c6063552e147b674a4a8c8e5a4ac836c84a5df394e4add",
+  "source_image_unchanged": true,
+  "parity_test": "not_performed"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "extracted_saved_notebook_output_not_a_new_training_run",
+  "verification": "Notebook bytes and printed version banners inspected locally on 2026-11-20; full notebooks not copied. Recheck SHA against original Downloads file to reproduce extraction.",
+  "experiments": {
+    "B0": {
+      "source_filename": "roadguard-ood-b0.ipynb",
+      "source_location": "user Downloads directory",
+      "source_sha256": "e3dfddaddbc7619b45244203043616842d893996f22626b591f48c74a883a68e",
+      "training_ultralytics": "8.4.211",
+      "training_python": "3.13.16",
+      "training_torch": "2.11.0+cu130"
+    },
+    "B2": {
+      "source_filename": "roadguard-ood-b2.ipynb",
+      "source_location": "user Downloads directory",
+      "source_sha256": "7136da9fa7277045d28132d3c3b138d716cf07588858a4e37c9addd3d6dc3284",
+      "training_ultralytics": "8.4.211",
+      "training_python": "3.13.16",
+      "training_torch": "2.11.0+cu130"
+    }
+  },
+  "missing": ["B1 training Python/Torch/version banner", "B3 training Python/Torch/version banner"]
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": {
+    "confidence": 0.25,
+    "iou_match": 0.5,
+    "nms_iou": 0.7,
+    "selection": "purposeful; not representative"
+  },
+  "images_total": 1600,
+  "images_selected": 24,
+  "categories": {
+    "b5_gains_tp": 4,
+    "b5_loses_tp": 4,
+    "new_fp_on_empty": 4,
+    "both_miss": 4,
+    "d40_missed": 4,
+    "small_cracks_missed": 4
+  },
+  "interpretation_warning": "FP/FN sont des mesures au seuil fixe, pas AP; causes des erreurs non prouvees"
+}

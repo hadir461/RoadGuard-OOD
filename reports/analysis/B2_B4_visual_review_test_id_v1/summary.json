@@ -1,0 +1,83 @@
+{
+  "analysis": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\reports\\analysis\\B2_B4_error_audit_test_id_v3",
+  "dataset": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\data\\processed\\roadguard_tests_v1",
+  "total_audited_images": 1582,
+  "total_illustrated_images": 44,
+  "max_examples_per_case_per_country": 4,
+  "totals": {
+    "GT": 2302,
+    "B2_TP": 1076,
+    "B4_TP": 1200,
+    "GT_recovered_by_B4": 228,
+    "GT_lost_by_B4": 104
+  },
+  "cases": {
+    "b4_only": {
+      "India": {
+        "matching_images": 24,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 60,
+        "illustrated_images": 4
+      }
+    },
+    "b2_only": {
+      "India": {
+        "matching_images": 14,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 22,
+        "illustrated_images": 4
+      }
+    },
+    "same_gt": {
+      "India": {
+        "matching_images": 181,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 558,
+        "illustrated_images": 4
+      }
+    },
+    "neither": {
+      "India": {
+        "matching_images": 99,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 141,
+        "illustrated_images": 4
+      }
+    },
+    "tradeoff": {
+      "India": {
+        "matching_images": 4,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 19,
+        "illustrated_images": 4
+      }
+    },
+    "more_fp": {
+      "India": {
+        "matching_images": 85,
+        "illustrated_images": 4
+      },
+      "Japan": {
+        "matching_images": 211,
+        "illustrated_images": 4
+      }
+    }
+  },
+  "limitations": [
+    "Illustrative cases selected deterministically, not a representative random sample",
+    "TP boxes are absent from input CSVs and are not drawn",
+    "Only FP/FN errors with valid pixel coordinates are drawn",
+    "Heuristic error subtype is not a confirmed root cause",
+    "No new inference, no training, no OOD evaluation"
+  ]
+}

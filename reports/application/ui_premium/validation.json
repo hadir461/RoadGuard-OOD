@@ -1,0 +1,110 @@
+{
+  "checked_at_utc": "2026-11-20T22:27:18.559844+00:00",
+  "frontend_tests": {
+    "passed": 33,
+    "existing_unchanged": 27,
+    "new": 6,
+    "seconds": 5.76
+  },
+  "targeted_python_tests": {
+    "modules": [
+      "tests.test_api",
+      "tests.test_onnx_engine",
+      "tests.test_cors"
+    ],
+    "passed": 45,
+    "seconds": 2.597
+  },
+  "vite_build": {
+    "success": true,
+    "milliseconds": 188,
+    "files": {
+      "frontend\\dist\\index.html": {
+        "bytes": 621,
+        "gzip_bytes": 396
+      },
+      "frontend\\dist\\assets\\index-DcMspHaF.js": {
+        "bytes": 248219,
+        "gzip_bytes": 76706
+      },
+      "frontend\\dist\\assets\\index-Pqu9c7vx.css": {
+        "bytes": 36114,
+        "gzip_bytes": 8068
+      }
+    }
+  },
+  "new_dependencies": [],
+  "dependency_files_unchanged": true,
+  "protected_source_hashes_unchanged": {
+    "src/api/config.py": true,
+    "src/api/inference.py": true,
+    "src/api/main.py": true,
+    "src/api/onnx_engine.py": true,
+    "src/api/routes.py": true,
+    "src/api/schemas.py": true,
+    "src/api/verify_onnx.py": true,
+    "src/api/__init__.py": true,
+    "src/mlops/history.py": true,
+    "src/mlops/tracking.py": true,
+    "src/mlops/__init__.py": true,
+    "src/mlops/__main__.py": true,
+    "artifacts/roadguard_B2_onnx/B2_best.onnx": true,
+    "artifacts/roadguard_B2_onnx/B2_ONNX_provenance.json": true
+  },
+  "unchanged_frontend_contract_modules_and_existing_tests": [
+    "frontend/src/api.js",
+    "frontend/src/images.js",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/src/App.test.jsx",
+    "frontend/src/api.test.js",
+    "frontend/src/images.test.js"
+  ],
+  "changed_frontend_files": [
+    "frontend/src/App.jsx",
+    "frontend/src/main.jsx",
+    "frontend/src/components/DetectionPreview.jsx",
+    "frontend/src/components/Icon.jsx",
+    "frontend/src/components/ModelPanel.jsx",
+    "frontend/src/components/Results.jsx",
+    "frontend/index.html"
+  ],
+  "new_source_and_documentation": [
+    "frontend/src/console.css",
+    "frontend/src/presentation.js",
+    "frontend/src/Console.test.jsx",
+    "docs/ui_premium.md"
+  ],
+  "additional_changes": [
+    "frontend/scripts/check-integration.mjs: neutral browser-verification wording",
+    "README.md: appended console documentation link"
+  ],
+  "http_evidence": "http_integration_with_png.json",
+  "normal_prediction_POST_count": 1,
+  "normal_visualization_POST_count": 0,
+  "fallback_test": "separate explicit request",
+  "real_model_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+  "palette_contrast_ratios": {
+    "#102f32 on #f4f7f5": 13.2,
+    "#5b7070 on #f4f7f5": 4.87,
+    "#ffffff on #187963": 5.31,
+    "#c2d5cd on #102f32": 9.29
+  },
+  "contrast_scope": "four key text/background token pairs only, not a rendered WCAG audit",
+  "browser_review": {
+    "performed": false,
+    "browser_host": "unavailable",
+    "Chrome": "Computer Use was not approved to use Google Chrome",
+    "screenshots": [],
+    "target_widths_not_visually_validated": [
+      1440,
+      1280,
+      768,
+      375
+    ]
+  },
+  "source_image_unchanged": true,
+  "model_datasets_backend_mlflow_modified": false,
+  "commit": false,
+  "push": false
+}

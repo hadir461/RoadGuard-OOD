@@ -1,0 +1,50 @@
+{
+  "checked_at_utc": "2026-11-20T20:28:53.111073+00:00",
+  "verified": true,
+  "mlflow_version": "3.18.0",
+  "tracking_uri": "http://127.0.0.1:5000",
+  "runs": {
+    "B0": "63adb5f9dbe14ab5940822375791a1ad",
+    "B1": "ec8ec59292bd4811872dd64983f7ef1d",
+    "B2": "35512ce34e7e47c9b997f623549c65c6",
+    "B3": "44110bdd30a1482fad588ea194db75e9"
+  },
+  "epochs_per_run": {
+    "B0": 50,
+    "B1": 50,
+    "B2": 50,
+    "B3": 50
+  },
+  "all_source_artifact_sha256_verified": true,
+  "all_metrics_and_histories_verified": true,
+  "registry": {
+    "name": "RoadGuard-OOD-Detector",
+    "champion_version": "1",
+    "champion": "B2",
+    "run_id": "35512ce34e7e47c9b997f623549c65c6",
+    "onnx_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "download_verified": true,
+    "native_flavor": "onnx",
+    "versions": 1
+  },
+  "comparison": {
+    "basis": "maximum_logged_validation_ID_map50_95_not_checkpoint_reevaluation",
+    "common_archived_validation": true,
+    "B3_minus_B2": 0.003040000000000015,
+    "predeclared_threshold": 0.01,
+    "threshold_met": false,
+    "champion": "B2",
+    "Czech_used_for_selection": false
+  },
+  "limitations": [
+    "Historical import times are not original training timestamps.",
+    "Original training Git commits are not established by the archived results.",
+    "B0/B1/B2 initialization binary SHA is not independently archived; yolo11n.pt is configured.",
+    "Training Python/Torch versions for B1/B3 are unavailable in the inspected final bundles.",
+    "B0/B1 per-class test ID metrics and all B3 test ID/OOD metrics are absent.",
+    "Common validation is verified from archived manifests, not historical Kaggle mount bytes.",
+    "Czech was consulted before B2; it is post hoc diagnostic evidence, not a blind selection set.",
+    "ONNX export provenance records PT/ONNX numerical parity as not yet performed.",
+    "B3 final args.yaml save_period=1 differs from packaged b3_train_args.json save_period=5; actual args.yaml is authoritative."
+  ]
+}

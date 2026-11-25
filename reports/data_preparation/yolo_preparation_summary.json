@@ -1,0 +1,149 @@
+{
+  "components": {
+    "all": 20428,
+    "candidate_edges_reviewed_structurally": 984,
+    "cross_country_components": 3,
+    "largest": 141,
+    "non_singleton": 275
+  },
+  "exclusions": {
+    "ignored_non_target_boxes_in_retained_images": 6084,
+    "images": 2374,
+    "invalid_target_boxes": 1,
+    "objects_in_excluded_images": 3572
+  },
+  "input_sha256": {
+    "manifest.csv": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+    "near_duplicate_candidates.csv": "94038b872aed8026d13d17a53fd3a063a1eb26d7f51f347b0a239b3e2353d812",
+    "summary.json": "e1d5fdfcf6687b0dd32ed199dc409b17ef3c66de7cda055ee42dcd5848120a98"
+  },
+  "negative_exif_orientations": [
+    {
+      "orientation": 8,
+      "policy": "bit_exact_copy_of_empty_xml_negative_no_box_to_transform",
+      "source_image": "India/train/images/India_000430.jpg"
+    },
+    {
+      "orientation": 6,
+      "policy": "bit_exact_copy_of_empty_xml_negative_no_box_to_transform",
+      "source_image": "India/train/images/India_004810.jpg"
+    }
+  ],
+  "schema_version": 1,
+  "seed": 42,
+  "sequence_metadata": {
+    "exif_context_fields_image_counts": {
+      "DateTime": 6018
+    },
+    "limitation": "No groups inferred from filenames or numeric suffixes. Explicit metadata, if present, still requires semantic validation; timestamps/GPS alone are not validated trip identifiers.",
+    "sidecar_files_to_review": [],
+    "validated_route_or_sequence_groups": false,
+    "xml_context_fields_image_counts": {},
+    "xml_top_level_tag_counts": {
+      "filename": 21041,
+      "folder": 21041,
+      "object": 14569,
+      "segmented": 14354,
+      "size": 21041
+    }
+  },
+  "splits": {
+    "test_id": {
+      "categories": {
+        "empty_xml": 472,
+        "mixed": 451,
+        "target_only": 659
+      },
+      "countries": {
+        "India": 713,
+        "Japan": 869
+      },
+      "empty_labels_from_invalid_targets": 0,
+      "images": 1582,
+      "instances": {
+        "D00": 540,
+        "D10": 410,
+        "D20": 815,
+        "D40": 537
+      },
+      "negative_images": 472
+    },
+    "test_ood": {
+      "categories": {
+        "empty_xml": 1757,
+        "target_only": 1072
+      },
+      "countries": {
+        "Czech": 2829
+      },
+      "empty_labels_from_invalid_targets": 0,
+      "images": 2829,
+      "instances": {
+        "D00": 988,
+        "D10": 399,
+        "D20": 161,
+        "D40": 197
+      },
+      "negative_images": 1757
+    },
+    "train_id": {
+      "categories": {
+        "empty_xml": 3771,
+        "mixed": 3387,
+        "target_only": 5515
+      },
+      "countries": {
+        "India": 5718,
+        "Japan": 6955
+      },
+      "empty_labels_from_invalid_targets": 0,
+      "images": 12673,
+      "instances": {
+        "D00": 4535,
+        "D10": 3209,
+        "D20": 6579,
+        "D40": 4322
+      },
+      "negative_images": 3771
+    },
+    "val_id": {
+      "categories": {
+        "empty_xml": 472,
+        "mixed": 423,
+        "target_only": 688
+      },
+      "countries": {
+        "India": 713,
+        "Japan": 870
+      },
+      "empty_labels_from_invalid_targets": 0,
+      "images": 1583,
+      "instances": {
+        "D00": 529,
+        "D10": 428,
+        "D20": 825,
+        "D40": 571
+      },
+      "negative_images": 472
+    }
+  },
+  "stratification_warnings": [],
+  "target_id_ratios": {
+    "test_id": 0.1,
+    "train_id": 0.8,
+    "val_id": 0.1
+  },
+  "validation": {
+    "copied_images_verified": 18667,
+    "cross_split_components": 0,
+    "cross_split_exact_hashes": 0,
+    "czech_in_id": 0,
+    "label_files_verified": 18667,
+    "normalized_boxes_verified": 25045,
+    "ok": true,
+    "raw_images_verified": 21041,
+    "raw_xml_verified": 21041,
+    "ultralytics_runtime_tested": false
+  },
+  "yaml_portability": "YAML 1.2 JSON subset, omit path, resolve relative entries against absolute YAML parent"
+}

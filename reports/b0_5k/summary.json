@@ -1,0 +1,126 @@
+{
+  "coverage_warnings": [],
+  "full_train": {
+    "categories": {
+      "empty_xml": 3771,
+      "mixed": 3387,
+      "target_only": 5515
+    },
+    "countries": {
+      "India": 5718,
+      "Japan": 6955
+    },
+    "empty_labels": 3771,
+    "groups": 12249,
+    "images": 12673,
+    "instances": {
+      "D00": 4535,
+      "D10": 3209,
+      "D20": 6579,
+      "D40": 4322
+    },
+    "largest_group": 134,
+    "non_singleton_groups": 170,
+    "presence": {
+      "D00": 3124,
+      "D10": 1840,
+      "D20": 5176,
+      "D40": 2336
+    }
+  },
+  "input_report_sha256": {
+    "cross_country_review.jpg": "1c5d865343017cf6afd7075af8d5623f4e9dca138669a8d739642e27bedfc050",
+    "data_policy.md": "906e8384e80ac14ae9039f076bdda2f3ff01097b3a762f3a678ba3aad5d08e41",
+    "exact_duplicates.csv": "081079578fa648a5de2109a476562f52bdb2237bf236681f879df7c234b60102",
+    "manifest.csv": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+    "near_duplicate_candidates.csv": "94038b872aed8026d13d17a53fd3a063a1eb26d7f51f347b0a239b3e2353d812",
+    "similarity_group_summary.csv": "8c333da84b88ecce8aeae87faabcf0ce085dd335c33c1d9de601d65edcabb7ae",
+    "similarity_groups.csv": "59cee7a81a44781e59b42f44e62799b00dcdb646bfe6b1dc5f6646bd08a143ab",
+    "similarity_review.html": "04973fa666dda7d6a09846e7ea82bb2dcbc7548665ac223cf112b948491ced67",
+    "similarity_visual_review.md": "152cc9c7b1e19e560799d504e9fe4f249eac3929ff5694b7621e0f48c9b72abb",
+    "split_manifest.csv": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d",
+    "split_policy.md": "ecfd3021b202cf49293abd13a909e0fc94cbe79952651937b99fe5151d9884e6",
+    "split_statistics.csv": "e9646db63f184cc05538c022ba3e5bf8707ed4e0e5147ffaca3c26243ab4a015",
+    "stratification.csv": "35fef7890c92ef7dc19074309285a0c176ecf72c65bdf9403720a0e7d01f271b",
+    "summary.json": "e1d5fdfcf6687b0dd32ed199dc409b17ef3c66de7cda055ee42dcd5848120a98",
+    "test_id.csv": "f9dccfd39f2c032343fd58609968369068f38bc43e9060e0c2c07a25239acb44",
+    "test_ood.csv": "72e99b9752bee1cb0465255e4e6871cc9c930d5b2593ad9068ab6c7b4e58de90",
+    "train_id.csv": "49f17d9fb124fdab2b2655556e1a103e5221b3d3db97e893e37ffbd62ac0f4e1",
+    "val_id.csv": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7",
+    "yolo_exclusions.csv": "39ee2976475f97d4e5c91ceded0c7173d0d35cf5805a5ec20558c351ef4a9378",
+    "yolo_preparation_summary.json": "c67cf054b591810a53e7fb5913c058aee08753161fc22e4ae59480d764c91d36"
+  },
+  "max_abs_image_share_delta_pp": 0.130184,
+  "method": "seeded greedy group balancing with suffix subset-sum feasibility",
+  "requested_train_images": 5000,
+  "schema_version": 1,
+  "seed": 42,
+  "selected_train": {
+    "categories": {
+      "empty_xml": 1484,
+      "mixed": 1336,
+      "target_only": 2180
+    },
+    "countries": {
+      "India": 2257,
+      "Japan": 2743
+    },
+    "empty_labels": 1484,
+    "groups": 4833,
+    "images": 5000,
+    "instances": {
+      "D00": 1786,
+      "D10": 1265,
+      "D20": 2590,
+      "D40": 1699
+    },
+    "largest_group": 55,
+    "non_singleton_groups": 71,
+    "presence": {
+      "D00": 1232,
+      "D10": 727,
+      "D20": 2040,
+      "D40": 919
+    }
+  },
+  "size_delta": 0,
+  "validation_id": {
+    "categories": {
+      "empty_xml": 472,
+      "mixed": 423,
+      "target_only": 688
+    },
+    "countries": {
+      "India": 713,
+      "Japan": 870
+    },
+    "empty_labels": 472,
+    "groups": 1532,
+    "images": 1583,
+    "instances": {
+      "D00": 529,
+      "D10": 428,
+      "D20": 825,
+      "D40": 571
+    },
+    "largest_group": 12,
+    "non_singleton_groups": 24,
+    "presence": {
+      "D00": 391,
+      "D10": 230,
+      "D20": 647,
+      "D40": 292
+    }
+  },
+  "verification": {
+    "boxes": 9693,
+    "full_train_val_sources_verified_before_after": 14256,
+    "groups_split_by_selection": 0,
+    "images": 6583,
+    "labels": 6583,
+    "ok": true,
+    "previous_reports_unchanged": true,
+    "test_images_in_package": 0,
+    "ultralytics_runtime_tested": false
+  }
+}

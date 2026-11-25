@@ -1,0 +1,4 @@
+﻿country,image_count,xml_count,parsed_xml_count,object_count,empty_xml_count,valid_box_count,invalid_box_count,unknown_class_count,matched_pair_count,missing_image_count,missing_annotation_count,ambiguous_association_count,image_decode_attempted,image_decode_succeeded,image_decode_failed
+Czech,2829,2829,2829,1745,1757,1745,0,0,2829,0,0,0,2829,2829,0
+India,7706,7706,7706,8203,3921,8203,0,1372,7706,0,0,0,7706,7706,0
+Japan,10506,10506,10506,24754,794,24753,1,8284,10506,0,0,0,10506,10506,0

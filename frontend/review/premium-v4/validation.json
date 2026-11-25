@@ -1,0 +1,23 @@
+{
+  "React_tests_passed": 76,
+  "test_files": 12,
+  "build_passed": true,
+  "JS_bytes": 503700,
+  "CSS_bytes": 84829,
+  "dependencies_added": [],
+  "real_HTTP_B2_ONNX": "passed",
+  "normal_predict_POSTs": 1,
+  "automatic_visualize_POSTs": 0,
+  "explicit_PNG_fallback": "passed",
+  "native_browser_review": "not performed: browser access host unavailable",
+  "screenshots": [],
+  "actual_pixel_layout_verified": false,
+  "actual_CSS_motion_playback_observed": false,
+  "responsive_semantic_tests": "existing 375/768/1280/1440 media-query tests; not layout proof",
+  "warnings": [
+    "Vite JS bundle > 500 kB",
+    "Existing jsdom Window.scrollTo warning"
+  ],
+  "scientific_sources_and_static_SVGs_unchanged": true,
+  "training_or_Kaggle_actions_executed": false
+}

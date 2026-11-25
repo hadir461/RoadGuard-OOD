@@ -1,0 +1,26 @@
+{
+  "experiment": "B4_yolo11s_ID_control_seed42",
+  "architecture": "YOLO11s",
+  "epochs_completed": 50,
+  "best_epoch": 49,
+  "best_validation_map50_95": 0.22894,
+  "b2_validation_map50_95": 0.21214,
+  "backup_dataset_version": 59,
+  "backup_full_last_sha256": "b90c2b2fd6e60c6474d38e14d937f19ace89a0da30792b8b8135a737fd4c7055",
+  "files_sha256": {
+    "weights/best.pt": "b3aabd54eeb8f3be46f5d69a3009a7d7657b6d82c72801d52a7a413ad7c2483a",
+    "weights/last.pt": "a4b266fcdde3bf480a7bf8d61b6b4ced86ead03920cf21738449fd765e230a1c",
+    "results.csv": "4f17752280b4588288ff25d16ea9248b2c2698d5e46e11997ee6cc1c8d8600cf",
+    "args.yaml": "8bb2a18e18ff2aa57ab6ef5d7df0988b1f4645c7da0c7af595f5b9b52fdee422",
+    "status.json": "d0b50ba5ab98ac1a2b7c532cc41dcf80c47cbf5ba453e4aec7a7139f3077ba67",
+    "environment.json": "1007eac23f3dbd3974d92ce311826232efdec1f4500f5126828fbcedbc21f5fc",
+    "scientific_protocol.json": "c5dd6dca265b1f038d1e0dbab6004ed5640d54c9a733fa551597c84d06e3bcdb",
+    "pretrained_provenance.json": "c3f68d70268177449c08252df2e4e9267b91286497e4e7c5de356998691fde1a",
+    "input_provenance/b2_args.json": "5fb6c6923aca3a077155e84c197da8e897f970549d73cd192d232a3e7df273a2",
+    "input_provenance/b4_args.json": "595dabdd65948501e200ffc837eca8a049a35c57bba1ba30e24311d860a0d55e",
+    "input_provenance/preflight.json": "b69e6378531caad31a5a631f864a2451d2b81390d7d1c1d65ae1f993ba534f22",
+    "input_provenance/data.yaml": "01d611fb3f97dafe22e1387388d7b6c983257701fbb61c9e0ac6d3793dcd2f4a",
+    "input_provenance/train_id.txt": "bd5a6b6d4051503910d8fd5597c078e4ec8ce9aaeeeeba43541b9a17c5b7ec1d",
+    "input_provenance/val_id.txt": "ed7a4a213dfc774fb8c36e1c47d2aee178b05a54674d697c64fc5ee4537990bf"
+  }
+}

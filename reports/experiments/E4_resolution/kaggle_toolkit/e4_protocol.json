@@ -1,0 +1,78 @@
+{
+  "baseline_absolute_tolerances": {
+    "map50": 0.01,
+    "map50_95": 0.005
+  },
+  "checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+  "classes": [
+    "D00",
+    "D10",
+    "D20",
+    "D40"
+  ],
+  "criteria": {
+    "D20_or_D40_map50_95_gain": 0.01,
+    "global_map50_95_gain": 0.015,
+    "max_class_map50_95_drop": 0.01,
+    "max_target_cpu_latency_ratio": 2.0
+  },
+  "default_batch": 16,
+  "expected_validation": {
+    "countries": {
+      "India": 713,
+      "Japan": 870
+    },
+    "empty_labels": 472,
+    "images": 1583,
+    "instances": {
+      "D00": 529,
+      "D10": 428,
+      "D20": 825,
+      "D40": 571
+    }
+  },
+  "fixed_options": {
+    "agnostic_nms": false,
+    "augment": false,
+    "cache": false,
+    "classes": null,
+    "compile": false,
+    "conf": 0.001,
+    "deterministic": true,
+    "device": 0,
+    "fraction": 1.0,
+    "iou": 0.7,
+    "max_det": 300,
+    "plots": true,
+    "quantize": 32,
+    "rect": true,
+    "save": true,
+    "save_conf": true,
+    "save_json": true,
+    "save_txt": true,
+    "seed": 42,
+    "single_cls": false,
+    "split": "val",
+    "tile": false,
+    "verbose": true,
+    "workers": 2
+  },
+  "historical_validation": {
+    "epoch": 49,
+    "map50": 0.48208,
+    "map50_95": 0.21214,
+    "results_csv_sha256": "3da3e7edb50552f8ba63e05f028a2d614095b65ee5da24bb0aa3232868bf2c88"
+  },
+  "manifest_sha256": "d01701c526d1277ccbfaccf70c83186d762ce5539d2b6e6430572c0dd87655e7",
+  "resolutions": [
+    640,
+    896
+  ],
+  "schema": "roadguard_E4_v1",
+  "scripts_sha256": {
+    "e4_compare.py": "23d75ddafa4d3186525aae5eecca52e1956dfcf6aa4a3a013473e8728c71f15b",
+    "e4_validate.py": "8091ba869dfa913f55daea4b76d4e8116f074f2f7f2154d8e6dbc9e0105d6a2b",
+    "kaggle_test_runtime.py": "e794a39b6b15cbbcffc625c9d75b6af7049d55be8fa9ec14003c64f6429fec38"
+  },
+  "ultralytics_version": "8.4.211"
+}

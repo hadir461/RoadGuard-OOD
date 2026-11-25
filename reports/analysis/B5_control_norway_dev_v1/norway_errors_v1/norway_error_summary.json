@@ -1,0 +1,84 @@
+[
+  {
+    "model": "B4",
+    "images": 1600,
+    "gt": 2307,
+    "tp": 225,
+    "fp": 300,
+    "fn": 2082,
+    "small_gt": 1816,
+    "small_tp": 89,
+    "background_images": 1029,
+    "fp_background": 67,
+    "background_images_with_fp": 57,
+    "precision_fixed": 0.42857142857142855,
+    "recall_fixed": 0.09752925877763328,
+    "per_class": {
+      "D0": {
+        "gt": 1749,
+        "fn": 1559,
+        "fp": 176,
+        "tp": 190
+      },
+      "D1": {
+        "gt": 369,
+        "fn": 355,
+        "tp": 14,
+        "fp": 33
+      },
+      "D2": {
+        "gt": 86,
+        "tp": 20,
+        "fn": 66,
+        "fp": 51
+      },
+      "D3": {
+        "gt": 103,
+        "fn": 102,
+        "fp": 40,
+        "tp": 1
+      }
+    }
+  },
+  {
+    "model": "B5_Control",
+    "images": 1600,
+    "gt": 2307,
+    "tp": 295,
+    "fp": 368,
+    "fn": 2012,
+    "small_gt": 1816,
+    "small_tp": 123,
+    "background_images": 1029,
+    "fp_background": 91,
+    "background_images_with_fp": 81,
+    "precision_fixed": 0.444947209653092,
+    "recall_fixed": 0.12787169484178587,
+    "per_class": {
+      "D0": {
+        "gt": 1749,
+        "fn": 1518,
+        "fp": 195,
+        "tp": 231
+      },
+      "D1": {
+        "gt": 369,
+        "fp": 83,
+        "fn": 327,
+        "tp": 42
+      },
+      "D2": {
+        "gt": 86,
+        "tp": 20,
+        "fn": 66,
+        "fp": 63
+      },
+      "D3": {
+        "gt": 103,
+        "fn": 101,
+        "fp": 27,
+        "tp": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,5 @@
+domain,model,new_map50,new_map50_95,new_precision,new_recall,status
+test_id,B2,,,,,not_executed
+test_id,B4,,,,,not_executed
+test_ood,B2,,,,,not_executed
+test_ood,B4,,,,,not_executed

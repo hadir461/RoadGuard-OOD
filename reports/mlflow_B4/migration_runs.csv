@@ -1,0 +1,6 @@
+code,run_name,run_id,experiment_id,architecture,status,historical_import,model_role,is_champion,validation_id_best_map50_95
+B0,B0_5k_yolo11n_seed42,63adb5f9dbe14ab5940822375791a1ad,1,YOLO11n,FINISHED,true,,False,0.17778
+B1,B1_5k_hsvv065_seed42,ec8ec59292bd4811872dd64983f7ef1d,1,YOLO11n,FINISHED,true,,False,0.18303
+B2,B2_fulltrain_yolo11n_seed42,35512ce34e7e47c9b997f623549c65c6,1,YOLO11n,FINISHED,true,,True,0.21214
+B3,B3_china_no_repair_yolo11n_seed42,44110bdd30a1482fad588ea194db75e9,1,YOLO11n,FINISHED,true,,False,0.21518
+B4,B4_yolo11s_ID_control_seed42,2739cf915a064ac081f55d19d8f62014,1,YOLO11s,FINISHED,true,challenger,False,0.22894
