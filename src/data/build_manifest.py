@@ -6,6 +6,11 @@ to 9x8, with no EXIF rotation: 64 bits, Hamming threshold 4 by default.
 Threshold+1 disjoint bit bands retrieve every hash pair within the threshold
 (pigeonhole principle), followed by an exact Hamming check. This is not an
 exhaustive image-pair scan. Similarity is not proof of a shared scene/route.
+
+--countries restricts discovery before decoding/hashing; paths stay relative to
+the original --input root. Omission/--countries all include every folder, not
+just the historical three countries. Explicit CLI selection requires a new
+output directory. This inventory does not assign or change scientific splits.
 """
 
 import argparse
@@ -26,7 +31,8 @@ try:
 except ImportError:
     Image, PILLOW_VERSION = None, None
 
-from .audit import CLASSES, IMAGE_EXTENSIONS, box_error, dimensions, file_context
+from .audit import (CLASSES, COUNTRIES, IMAGE_EXTENSIONS, box_error, dimensions,
+                    file_context, resolve_country_scope)
 
 
 CLASS_IDS = {name: index for index, name in enumerate(CLASSES)}
@@ -137,21 +143,23 @@ def near_pairs(rows, threshold=4, stats=None, progress=False):
             print(f"Perceptual index: {number}/{len(grouped)} unique hashes", flush=True)
 
 
-def collect_manifest(root, progress=False):
+def collect_manifest(root, progress=False, countries=None):
     """Read each image and its associated XML; retain failed rows explicitly."""
     root = Path(root).resolve()
+    scan_roots, selected_countries = resolve_country_scope([root], countries)
     files, sidecars, scan_errors = [], [], []
-    for directory, folders, names in os.walk(root, onerror=lambda error: scan_errors.append(str(error).replace(str(root), "."))):
-        folders.sort()
-        for name in sorted(names):
-            path = Path(directory) / name
-            if path.suffix.lower() in IMAGE_EXTENSIONS | {".xml"}:
-                if not path.resolve().is_relative_to(root):
-                    scan_errors.append(f"External link excluded: {path.relative_to(root).as_posix()}")
-                    continue
-                files.append(path)
-            elif path.suffix.lower() in {".csv", ".json", ".txt", ".gpx", ".kml"}:
-                sidecars.append(path.relative_to(root).as_posix())
+    for scan_root in scan_roots:
+        for directory, folders, names in os.walk(scan_root, onerror=lambda error: scan_errors.append(str(error).replace(str(root), "."))):
+            folders.sort()
+            for name in sorted(names):
+                path = Path(directory) / name
+                if path.suffix.lower() in IMAGE_EXTENSIONS | {".xml"}:
+                    if not path.resolve().is_relative_to(scan_root):
+                        scan_errors.append(f"External link excluded: {path.relative_to(root).as_posix()}")
+                        continue
+                    files.append(path)
+                elif path.suffix.lower() in {".csv", ".json", ".txt", ".gpx", ".kml"}:
+                    sidecars.append(path.relative_to(root).as_posix())
     if not root.is_dir():
         scan_errors.append("Input directory is missing or is not a directory")
     groups = defaultdict(lambda: {"images": [], "xmls": []})
@@ -274,6 +282,7 @@ def collect_manifest(root, progress=False):
         }
     summary = {
         "schema_version": 1, "dataset_root": ".", "paths": "POSIX, relative to the dataset root passed as --input",
+        "data_scope": {"mode": "all" if selected_countries is None else "selected", "countries": selected_countries},
         "python_version": platform.python_version(), "pillow_version": PILLOW_VERSION,
         "class_ids": CLASS_IDS, "image_count": len(rows), "xml_count": sum(p.suffix.lower() == ".xml" for p in files),
         "countries": countries, "scan_errors": scan_errors,
@@ -471,6 +480,8 @@ def write_reports(rows, summary, output, threshold=4, progress=False):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", required=True, type=Path, help="Dataset root")
+    parser.add_argument("--countries", nargs="+", choices=(*COUNTRIES.values(), "all"),
+                        help="Explicit country folders, or all. Omitted: all folders, not the historical three-country scope")
     parser.add_argument("--output", required=True, type=Path, help="Report directory outside raw data")
     parser.add_argument("--hamming-threshold", type=int, default=4, choices=range(9))
     args = parser.parse_args(argv)
@@ -480,9 +491,17 @@ def main(argv=None):
     protected = [root, *(path for path in root.parents if path.name.casefold() == "raw")]
     if any(output.is_relative_to(path) or any((output / name).resolve().is_relative_to(path) for name in OUTPUT_NAMES) for path in protected):
         parser.error("Output must be outside the dataset and its raw-data directory")
+    if args.countries is not None and output.exists():
+        parser.error("--countries requires a new output directory; existing reports must be preserved")
     try:
-        rows, summary = collect_manifest(root, progress=True)
+        _, countries = resolve_country_scope([root], args.countries)
+        print(f"Country scope: {', '.join(countries) if countries else 'ALL input folders; not a historical three-country reproduction'}")
+        if args.countries is None:
+            print("WARNING: no country filter. For the historical scope use --countries India Japan Czech.")
+        rows, summary = collect_manifest(root, progress=True, countries=args.countries)
         write_reports(rows, summary, output, args.hamming_threshold, progress=True)
+    except ValueError as error:
+        parser.error(str(error))
     except OSError as error:
         parser.exit(1, f"Cannot build manifest reports: {error}\n")
     print(f"Reports: {args.output}")

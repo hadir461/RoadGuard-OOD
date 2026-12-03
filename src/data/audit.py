@@ -5,6 +5,11 @@ Box statistics use geometric spans xmax-xmin and ymax-ymin, not pixel counts.
 This policy accepts observed zero borders without asserting whether the
 original annotations use inclusive or exclusive pixel endpoints. The legacy
 one-based inclusive VOC mode remains the default for the Python audit API.
+
+CLI --countries selects direct country folders under --input, or country
+folders supplied as inputs. Omission and --countries all scan every input
+folder; neither means the frozen historical India/Japan/Czech perimeter.
+Explicit country selection requires a new output directory.
 """
 
 import argparse
@@ -23,7 +28,7 @@ except ImportError:
 
 
 CLASSES = ("D00", "D10", "D20", "D40")
-COUNTRIES = {name.casefold(): name for name in ("India", "Japan", "Czech")}
+COUNTRIES = {name.casefold(): name for name in ("India", "Japan", "Czech", "China_MotorBike")}
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 BOX_CONVENTION = (
     "Integer, one-based, inclusive coordinates: "
@@ -47,6 +52,47 @@ CSV_NAMES = (
     "country_summary.csv", "class_counts.csv", "dimension_statistics.csv",
     "anomalies.csv", "missing_associations.csv",
 )
+
+
+def resolve_country_scope(inputs, countries=None):
+    """Resolve only input directories; do not open images/XML or infer splits.
+
+    Return (roots, canonical countries), with countries=None for all folders.
+    Selection accepts a dataset root or an explicit country directory. Unknown,
+    absent, ambiguous and externally linked country directories fail closed.
+    Without selection, generic layouts and missing-input handling are preserved.
+    """
+    roots = sorted({Path(path).resolve() for path in inputs})
+    if countries is None:
+        return roots, None
+    names = list(dict.fromkeys(name.casefold() for name in countries))
+    if names == ["all"]:
+        return roots, None
+    if not names or "all" in names:
+        raise ValueError("Use countries all alone, or a non-empty list of country names")
+    unknown = [name for name in names if name not in COUNTRIES]
+    if unknown:
+        raise ValueError(f"Unknown countries: {', '.join(unknown)}. Supported: {', '.join(COUNTRIES.values())}")
+    selected = []
+    for name in names:
+        matches = set()
+        for root in roots:
+            if not root.is_dir():
+                continue
+            candidates = [root] if root.name.casefold() == name else [
+                path for path in root.iterdir() if path.name.casefold() == name and path.is_dir()
+            ]
+            for candidate in candidates:
+                resolved = candidate.resolve()
+                if not resolved.is_relative_to(root):
+                    raise ValueError(f"Country directory escapes input root: {candidate}")
+                matches.add(resolved)
+        if not matches:
+            raise ValueError(f"Country directory not found for {COUNTRIES[name]} in the supplied inputs")
+        if len(matches) != 1:
+            raise ValueError(f"Ambiguous country directory for {COUNTRIES[name]}")
+        selected.extend(matches)
+    return sorted(set(selected)), sorted(COUNTRIES[name] for name in names)
 
 
 def dimensions(root: ET.Element) -> tuple[int, int] | None:
@@ -178,7 +224,11 @@ def audit(inputs: list[Path], *, convention: str = "voc", verify_images: bool = 
             for name in names:
                 candidate = Path(directory) / name
                 if candidate.suffix.lower() in IMAGE_EXTENSIONS | {".xml"}:
-                    files.add(candidate.resolve())
+                    resolved = candidate.resolve()
+                    if not resolved.is_relative_to(path):
+                        report["scan_errors"].append({"path": str(candidate), "error": "External link excluded from input scope"})
+                        continue
+                    files.add(resolved)
 
     contexts = {path: file_context(path, roots) for path in files}
     groups = defaultdict(lambda: {"images": [], "xmls": []})
@@ -398,22 +448,36 @@ def write_reports(report: dict, output: Path) -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, nargs="+", required=True, help="Input directories")
+    parser.add_argument("--countries", nargs="+", choices=(*COUNTRIES.values(), "all"),
+                        help="Explicit country folders, or all. Omitted: all folders, not the historical three-country scope")
     parser.add_argument("--output", type=Path, required=True, help="Report directory")
     parser.add_argument("--box-convention", choices=("rdd2022", "voc"), default="rdd2022")
     parser.add_argument("--skip-image-verification", action="store_true", help="Skip optional Pillow decoding")
     args = parser.parse_args(argv)
+    try:
+        inputs, countries = resolve_country_scope(args.input, args.countries)
+    except (OSError, ValueError) as error:
+        parser.error(str(error))
     output = args.output.resolve()
     destinations = [output / name for name in ("summary.json", *CSV_NAMES)]
+    protected = {path.resolve() for path in args.input}
+    protected.update(parent for path in tuple(protected) for parent in path.parents if parent.name.casefold() == "raw")
     if any(
-        output.is_relative_to(path.resolve())
-        or any(destination.resolve().is_relative_to(path.resolve()) for destination in destinations)
-        for path in args.input
+        output.is_relative_to(path)
+        or any(destination.resolve().is_relative_to(path) for destination in destinations)
+        for path in protected
     ):
         parser.error("--output must be outside all input directories to preserve source data")
+    if args.countries is not None and output.exists():
+        parser.error("--countries requires a new output directory; existing reports must be preserved")
 
+    print(f"Country scope: {', '.join(countries) if countries else 'ALL input folders; not a historical three-country reproduction'}")
+    if args.countries is None:
+        print("WARNING: no country filter. For the historical scope use --countries India Japan Czech.")
     print("Scanning inputs and XML metadata...", flush=True)
-    report = audit(args.input, convention=args.box_convention,
+    report = audit(inputs, convention=args.box_convention,
                    verify_images=not args.skip_image_verification, progress=True)
+    report["data_scope"] = {"mode": "all" if countries is None else "selected", "countries": countries}
     try:
         write_reports(report, output)
     except OSError as error:
