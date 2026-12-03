@@ -1,0 +1,468 @@
+{
+  "mission": "M1.1.A.2 HISTORICAL DATA SCOPE VALIDATION",
+  "date_local": "2026-12-03",
+  "verdict": "PASS",
+  "previous_report": "reports/repository_reorganization/M1_1_A_20261203_1796307988582/compte_rendu_M1_1_A.txt",
+  "changed_files": [
+    "src/data/audit.py",
+    "src/data/build_manifest.py"
+  ],
+  "created_files": [
+    "tests/test_country_scope.py",
+    "reports/repository_reorganization/M1_1_A_2_20261203_1796309766515/validation.json",
+    "reports/repository_reorganization/M1_1_A_2_20261203_1796309766515/compte_rendu_M1_1_A_2.txt"
+  ],
+  "existing_mechanisms": {
+    "audit": "Multiple --input directories already supported; country labels did not filter traversal.",
+    "manifest": "Single root; full recursive traversal; no country selector.",
+    "yolo": "Frozen manifest and similarity pairs, hashes verified; explicit country roles. prepare_yolo.py unchanged.",
+    "b3": "Certified B2 manifests and explicit China archive; unchanged."
+  },
+  "solution": {
+    "shared_resolver": "src.data.audit.resolve_country_scope",
+    "cli": "--countries India Japan Czech | China_MotorBike | all",
+    "omission": "All input folders, as before, with explicit historical-scope warning. Global remains global if future countries are added.",
+    "explicit_selection": "Direct children of dataset roots, or explicit country folders; unknown/missing/ambiguous/external country paths rejected.",
+    "selected_cli_outputs": "Must not exist; reports outside all sources and raw ancestors. Legacy omitted selection retains existing report refresh behavior.",
+    "portable_paths": "Manifest paths remain relative to original --input root.",
+    "additive_change": "data_scope JSON field; China_MotorBike recognized as a country label, with domain_role still unassigned, not implicitly assigned to train.",
+    "boundaries": "File links escaping scan roots excluded; no new splits or annotation/conversion changes."
+  },
+  "inventory": {
+    "method": "Read-only os.walk filenames plus path resolution only. Image extension counts and XML extension counts. No image/XML contents opened; no scientific audit, decoding, pairing verification, dHash or raw file SHA rerun.",
+    "counts": {
+      "historical": {
+        "selected_countries": [
+          "Czech",
+          "India",
+          "Japan"
+        ],
+        "countries": {
+          "Czech": {
+            "images": 2829,
+            "xml": 2829
+          },
+          "India": {
+            "images": 7706,
+            "xml": 7706
+          },
+          "Japan": {
+            "images": 10506,
+            "xml": 10506
+          }
+        },
+        "images": 21041,
+        "xml": 21041
+      },
+      "china": {
+        "selected_countries": [
+          "China_MotorBike"
+        ],
+        "countries": {
+          "China_MotorBike": {
+            "images": 1977,
+            "xml": 1977
+          }
+        },
+        "images": 1977,
+        "xml": 1977
+      },
+      "global": {
+        "selected_countries": null,
+        "countries": {
+          "China_MotorBike": {
+            "images": 1977,
+            "xml": 1977
+          },
+          "Czech": {
+            "images": 2829,
+            "xml": 2829
+          },
+          "India": {
+            "images": 7706,
+            "xml": 7706
+          },
+          "Japan": {
+            "images": 10506,
+            "xml": 10506
+          }
+        },
+        "images": 23018,
+        "xml": 23018
+      }
+    }
+  },
+  "tests": {
+    "python": "3.13.13",
+    "pillow": "13.0.0",
+    "environment": ".venv",
+    "total": 70,
+    "new_tests": 15,
+    "suites": [
+      {
+        "suite": "test_country_scope.py",
+        "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -p test_country_scope.py -v",
+        "tests": 15,
+        "seconds": 2.029,
+        "exit_code": 0,
+        "output": "test_ambiguous_country_across_roots_is_rejected (test_country_scope.CountryScopeTests.test_ambiguous_country_across_roots_is_rejected) ... ok\r\ntest_audit_cli_china_alone_preserves_unknown_repair_annotations (test_country_scope.CountryScopeTests.test_audit_cli_china_alone_preserves_unknown_repair_annotations) ... ok\r\ntest_audit_cli_historical_scope_excludes_china (test_country_scope.CountryScopeTests.test_audit_cli_historical_scope_excludes_china) ... ok\r\ntest_bad_cli_country_does_not_start_processing_or_create_reports (test_country_scope.CountryScopeTests.test_bad_cli_country_does_not_start_processing_or_create_reports) ... ok\r\ntest_country_alias_escaping_input_is_rejected (test_country_scope.CountryScopeTests.test_country_alias_escaping_input_is_rejected) ... ok\r\ntest_direct_country_inputs_and_global_selection_are_supported (test_country_scope.CountryScopeTests.test_direct_country_inputs_and_global_selection_are_supported) ... ok\r\ntest_global_cli_legacy_and_explicit_all_include_every_folder (test_country_scope.CountryScopeTests.test_global_cli_legacy_and_explicit_all_include_every_folder) ... ok\r\ntest_historical_selection_uses_only_three_explicit_country_roots (test_country_scope.CountryScopeTests.test_historical_selection_uses_only_three_explicit_country_roots) ... ok\r\ntest_invalid_absent_and_mixed_all_selection_fail_clearly (test_country_scope.CountryScopeTests.test_invalid_absent_and_mixed_all_selection_fail_clearly) ... ok\r\ntest_legacy_python_apis_and_generic_input_layout_stay_compatible (test_country_scope.CountryScopeTests.test_legacy_python_apis_and_generic_input_layout_stay_compatible) ... ok\r\ntest_manifest_china_alone_does_not_assign_training_role_or_drop_repair (test_country_scope.CountryScopeTests.test_manifest_china_alone_does_not_assign_training_role_or_drop_repair) ... ok\r\ntest_manifest_historical_rows_keep_original_relative_paths_and_values (test_country_scope.CountryScopeTests.test_manifest_historical_rows_keep_original_relative_paths_and_values) ... ok\r\ntest_output_inside_raw_sibling_is_rejected (test_country_scope.CountryScopeTests.test_output_inside_raw_sibling_is_rejected) ... ok\r\ntest_selected_runs_preserve_sources_and_refuse_existing_historical_output (test_country_scope.CountryScopeTests.test_selected_runs_preserve_sources_and_refuse_existing_historical_output) ... ok\r\ntest_unselected_country_is_never_opened (test_country_scope.CountryScopeTests.test_unselected_country_is_never_opened) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 15 tests in 2.029s\r\n\r\nOK\r\n"
+      },
+      {
+        "suite": "test_audit.py",
+        "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -p test_audit.py -v",
+        "tests": 27,
+        "seconds": 0.929,
+        "exit_code": 0,
+        "output": "test_all_known_classes (test_audit.AuditTests.test_all_known_classes) ... ok\r\ntest_cli_refreshes_existing_report (test_audit.AuditTests.test_cli_refreshes_existing_report) ... ok\r\ntest_cli_rejects_output_inside_sources (test_audit.AuditTests.test_cli_rejects_output_inside_sources) ... ok\r\ntest_cli_writes_json_and_preserves_sources (test_audit.AuditTests.test_cli_writes_json_and_preserves_sources) ... ok\r\ntest_directory_without_dataset (test_audit.AuditTests.test_directory_without_dataset) ... ok\r\ntest_invalid_boxes (test_audit.AuditTests.test_invalid_boxes) ... ok\r\ntest_malformed_xml (test_audit.AuditTests.test_malformed_xml) ... ok\r\ntest_missing_box (test_audit.AuditTests.test_missing_box) ... ok\r\ntest_missing_directory (test_audit.AuditTests.test_missing_directory) ... ok\r\ntest_multiple_instances_in_one_xml (test_audit.AuditTests.test_multiple_instances_in_one_xml) ... ok\r\ntest_non_voc_xml (test_audit.AuditTests.test_non_voc_xml) ... ok\r\ntest_one_pixel_box_at_boundary (test_audit.AuditTests.test_one_pixel_box_at_boundary) ... ok\r\ntest_unknown_class (test_audit.AuditTests.test_unknown_class) ... ok\r\ntest_unreadable_xml (test_audit.AuditTests.test_unreadable_xml) ... ok\r\ntest_unsupported_xml_encoding (test_audit.AuditTests.test_unsupported_xml_encoding) ... ok\r\ntest_valid_d00_and_recursive_image_counts (test_audit.AuditTests.test_valid_d00_and_recursive_image_counts) ... ok\r\ntest_case_insensitive_pairing_and_overlapping_inputs (test_audit.RDD2022AuditTests.test_case_insensitive_pairing_and_overlapping_inputs) ... ok\r\ntest_cli_csv_exports_and_source_preservation (test_audit.RDD2022AuditTests.test_cli_csv_exports_and_source_preservation) ... ok\r\ntest_country_counts_metadata_statistics_and_empty_xml (test_audit.RDD2022AuditTests.test_country_counts_metadata_statistics_and_empty_xml) ... ok\r\ntest_duplicate_stems_are_ambiguous (test_audit.RDD2022AuditTests.test_duplicate_stems_are_ambiguous) ... ok\r\ntest_filename_mismatch (test_audit.RDD2022AuditTests.test_filename_mismatch) ... ok\r\ntest_invalid_and_unknown_boxes_are_counted_but_statistics_are_filtered (test_audit.RDD2022AuditTests.test_invalid_and_unknown_boxes_are_counted_but_statistics_are_filtered) ... ok\r\ntest_invalid_dimensions_without_objects (test_audit.RDD2022AuditTests.test_invalid_dimensions_without_objects) ... ok\r\ntest_missing_associations_never_cross_countries_or_splits (test_audit.RDD2022AuditTests.test_missing_associations_never_cross_countries_or_splits) ... ok\r\ntest_pillow_unavailable_is_explicit (test_audit.RDD2022AuditTests.test_pillow_unavailable_is_explicit) ... ok\r\ntest_rdd_bounds_and_legacy_convention (test_audit.RDD2022AuditTests.test_rdd_bounds_and_legacy_convention) ... ok\r\ntest_real_synthetic_decoding_corruption_and_size_mismatch (test_audit.RDD2022AuditTests.test_real_synthetic_decoding_corruption_and_size_mismatch) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 27 tests in 0.929s\r\n\r\nOK\r\n"
+      },
+      {
+        "suite": "test_build_manifest.py",
+        "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -p test_build_manifest.py -v",
+        "tests": 14,
+        "seconds": 1.094,
+        "exit_code": 0,
+        "output": "test_ambiguous_image_stems_are_not_paired (test_build_manifest.ManifestTests.test_ambiguous_image_stems_are_not_paired) ... ok\r\ntest_cli_portable_reproducible_reports_and_source_preservation (test_build_manifest.ManifestTests.test_cli_portable_reproducible_reports_and_source_preservation) ... ok\r\ntest_decode_failure_retains_row_and_raw_sha (test_build_manifest.ManifestTests.test_decode_failure_retains_row_and_raw_sha) ... ok\r\ntest_dhash_bit_order_and_gradient_definition (test_build_manifest.ManifestTests.test_dhash_bit_order_and_gradient_definition) ... ok\r\ntest_exact_groups_separate_members_copies_pairs_and_id_ood (test_build_manifest.ManifestTests.test_exact_groups_separate_members_copies_pairs_and_id_ood) ... ok\r\ntest_exif_time_is_reported_without_becoming_a_sequence_group (test_build_manifest.ManifestTests.test_exif_time_is_reported_without_becoming_a_sequence_group) ... ok\r\ntest_four_categories_counts_and_portable_paths (test_build_manifest.ManifestTests.test_four_categories_counts_and_portable_paths) ... ok\r\ntest_index_matches_small_exhaustive_oracle_including_threshold (test_build_manifest.ManifestTests.test_index_matches_small_exhaustive_oracle_including_threshold) ... ok\r\ntest_invalid_box_counts_preserve_declared_target_class (test_build_manifest.ManifestTests.test_invalid_box_counts_preserve_declared_target_class) ... ok\r\ntest_invalid_or_missing_xml_is_not_empty (test_build_manifest.ManifestTests.test_invalid_or_missing_xml_is_not_empty) ... ok\r\ntest_no_dataset_produces_empty_headers_and_nonzero_cli_exit (test_build_manifest.ManifestTests.test_no_dataset_produces_empty_headers_and_nonzero_cli_exit) ... ok\r\ntest_numeric_filenames_and_context_fields_do_not_invent_routes (test_build_manifest.ManifestTests.test_numeric_filenames_and_context_fields_do_not_invent_routes) ... ok\r\ntest_output_cannot_write_inside_any_raw_directory (test_build_manifest.ManifestTests.test_output_cannot_write_inside_any_raw_directory) ... ok\r\ntest_same_pixels_different_bytes_are_perceptual_candidates (test_build_manifest.ManifestTests.test_same_pixels_different_bytes_are_perceptual_candidates) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 14 tests in 1.094s\r\n\r\nOK\r\n"
+      },
+      {
+        "suite": "test_prepare_yolo.py",
+        "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -p test_prepare_yolo.py -v",
+        "tests": 14,
+        "seconds": 7.058,
+        "exit_code": 0,
+        "output": "test_complete_reproduction_same_seed (test_prepare_yolo.YoloPreparationTests.test_complete_reproduction_same_seed) ... ok\r\ntest_components_are_transitive_and_keep_excluded_bridges (test_prepare_yolo.YoloPreparationTests.test_components_are_transitive_and_keep_excluded_bridges) ... ok\r\ntest_conversion_exact_formula_all_class_ids_no_plus_one (test_prepare_yolo.YoloPreparationTests.test_conversion_exact_formula_all_class_ids_no_plus_one) ... ok\r\ntest_dimension_mismatch_and_invalid_root_fail (test_prepare_yolo.YoloPreparationTests.test_dimension_mismatch_and_invalid_root_fail) ... ok\r\ntest_exif_orientation_on_annotated_image_requires_explicit_policy (test_prepare_yolo.YoloPreparationTests.test_exif_orientation_on_annotated_image_requires_explicit_policy) ... ok\r\ntest_exif_orientation_on_empty_negative_is_preserved_and_reported (test_prepare_yolo.YoloPreparationTests.test_exif_orientation_on_empty_negative_is_preserved_and_reported) ... ok\r\ntest_existing_destination_and_raw_outputs_are_refused (test_prepare_yolo.YoloPreparationTests.test_existing_destination_and_raw_outputs_are_refused) ... ok\r\ntest_id_ood_component_blocks_preparation (test_prepare_yolo.YoloPreparationTests.test_id_ood_component_blocks_preparation) ... ok\r\ntest_invalid_and_unknown_objects_only_are_excluded (test_prepare_yolo.YoloPreparationTests.test_invalid_and_unknown_objects_only_are_excluded) ... ok\r\ntest_raw_change_is_detected_before_writing_outputs (test_prepare_yolo.YoloPreparationTests.test_raw_change_is_detected_before_writing_outputs) ... ok\r\ntest_seed_and_input_order_are_reproducible_ood_not_used (test_prepare_yolo.YoloPreparationTests.test_seed_and_input_order_are_reproducible_ood_not_used) ... ok\r\ntest_validator_rejects_cross_split_assignment (test_prepare_yolo.YoloPreparationTests.test_validator_rejects_cross_split_assignment) ... ok\r\ntest_validator_rejects_wrong_ids_out_of_bounds_and_nonfinite_labels (test_prepare_yolo.YoloPreparationTests.test_validator_rejects_wrong_ids_out_of_bounds_and_nonfinite_labels) ... ok\r\ntest_whole_preparation_integrity_categories_groups_and_ood (test_prepare_yolo.YoloPreparationTests.test_whole_preparation_integrity_categories_groups_and_ood) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 14 tests in 7.058s\r\n\r\nOK\r\n"
+      }
+    ],
+    "syntax": {
+      "files": [
+        "src/data/audit.py",
+        "src/data/build_manifest.py",
+        "tests/test_country_scope.py"
+      ],
+      "method": "compile(source, filename, 'exec') without writing bytecode",
+      "passed": true
+    },
+    "cli_help_passed": true,
+    "diff_check_passed": true
+  },
+  "preservation": {
+    "protected_files_before_after": {
+      ".gitignore": {
+        "sha256": "85ff6f7dda5a2855c0f85fd98f42365fdb605d7772963ba0602daba85d666d73",
+        "unchanged": true
+      },
+      "README.md": {
+        "sha256": "641cc674964a4f03dfab480670c7278e9be8953e290d2c5b91e3ac60cacbf20f",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/anomalies.csv": {
+        "sha256": "5d1a3c224a187ff3f8264deed8b92e10cfbada974635f3aedb1bee54f9061403",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/class_counts.csv": {
+        "sha256": "7b67ab5374657aa7b2863152b0d2aa9dfe30e2f7a0c1d87dc825f211640a7880",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/country_summary.csv": {
+        "sha256": "89843a43a9fac022fb4078f0b9a4bd32593c673239268becb4deafcbc4cc4b04",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/dimension_statistics.csv": {
+        "sha256": "ba1514b065f7355372c221399df4bd411dd8c97854aaa47559b0252623af7312",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/missing_associations.csv": {
+        "sha256": "cf75d2918a078f17219ed61c29831520ceca0c1728d3f448d94dd230d8ac095f",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/audit/summary.json": {
+        "sha256": "45ad73d5967f9f82dcf79518ed223c8266e4c0292da45c74dd15497cb9fd884b",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/exact_duplicates_with_China.csv": {
+        "sha256": "f2c4d8f7ba90ac53d600cc6926f53c34cd727f8878be9805490ae2643056e55b",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/manifest_China_MotorBike.csv": {
+        "sha256": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/manifest_summary.json": {
+        "sha256": "92b6c5ad7a0b381a276a1658a115d72ced223d734abaa9a97010420bb4e9f721",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/near_duplicate_candidates_with_China.csv": {
+        "sha256": "3c66d189846c3be87877bbe63af709093e9380b9aa13d8022438985c82a3f6e7",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/protected_inputs_sha256.json": {
+        "sha256": "ea0ddd643f4b8fb40013bbcfcedb356104a41d0740da90f24536d2146d46e738",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/results.json": {
+        "sha256": "7f986f0090bf864a9c4f8e6a13a67a9ab2f9d24fe16bf367a74a6b10ea3c1911",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/similarity_components_China.csv": {
+        "sha256": "f57fc5438192df11abaf328aae37f5625be1b6d506308d14331e879957366788",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/visual_check_China_MotorBike.png": {
+        "sha256": "ac74e9ba320af83d3e9d0abb44c2e6634010e2ed8e25f15a334a2018b13d5d55",
+        "unchanged": true
+      },
+      "reports/audit/china_motorbike_audit_01/visual_sample.csv": {
+        "sha256": "1c4408f4999087fb30954c402d891370b97b2b9c69d0a34faccc89cf8bc5b558",
+        "unchanged": true
+      },
+      "reports/data_preparation/manifest.csv": {
+        "sha256": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8",
+        "unchanged": true
+      },
+      "reports/data_preparation/split_manifest.csv": {
+        "sha256": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d",
+        "unchanged": true
+      },
+      "reports/data_preparation/summary.json": {
+        "sha256": "e1d5fdfcf6687b0dd32ed199dc409b17ef3c66de7cda055ee42dcd5848120a98",
+        "unchanged": true
+      },
+      "reports/data_preparation/yolo_preparation_summary.json": {
+        "sha256": "c67cf054b591810a53e7fb5913c058aee08753161fc22e4ae59480d764c91d36",
+        "unchanged": true
+      },
+      "reports/eda/summary.json": {
+        "sha256": "4f327eb19aac531f11269efd256a9aae12dd6ee121f991dc05edacdf035599b6",
+        "unchanged": true
+      }
+    },
+    "protected_file_count": 22,
+    "all_unchanged": true,
+    "prepare_yolo_sha256": "f77a9b95e0668ec8ab0dc59403e6a9d196ca4b5596d3448bcc0c745ab39b2b48",
+    "preexisting_tracked_diff_hash_before": "90ba2e16b4917e9b914c6c279b959b8677d9b90b",
+    "preexisting_tracked_diff_hash_after_excluding_changed_modules": "90ba2e16b4917e9b914c6c279b959b8677d9b90b",
+    "note": "Read-only raw inventory only; all existing scientific results, manifests and splits left in place. No services stopped or MLflow mutations."
+  },
+  "docs_for_later": [
+    {
+      "path": "README.md",
+      "line": 412
+    },
+    {
+      "path": "docs/mi_parcours/GABARIT_RAPPORT_MIPARCOURS_RoadGuard-OOD_REMPLI.md",
+      "line": 62
+    },
+    {
+      "path": "docs/suivi_01_2026-11-11/PLAN_ORAL_15_MIN.md",
+      "line": 44
+    }
+  ],
+  "docs_action": "Historical-reproduction commands need explicit countries and new output paths. Files not edited in this mission. Frozen prepare_yolo --validate-only raw root is a locator, not discovery, so no selector needed there.",
+  "real_audit_manifest_commands_executed": false,
+  "future_powershell_commands": "$runId = Get-Date -Format \"yyyyMMdd_HHmmss_fff\"\n\n# Audit historique India/Japan/Czech\n& .\\.venv\\Scripts\\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries India Japan Czech --output \"reports/audit/historical_$runId\"\n\n# China MotorBike seul\n& .\\.venv\\Scripts\\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries China_MotorBike --output \"reports/audit/china_motorbike_$runId\"\n\n# Global : tous les dossiers actuels et futurs, y compris les domaines non reconnus\n& .\\.venv\\Scripts\\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries all --output \"reports/audit/global_$runId\"\n\n# Manifeste historique, chemins toujours relatifs a RDD2022\n& .\\.venv\\Scripts\\python.exe -B -m src.data.build_manifest --input data/raw/RDD2022 --countries India Japan Czech --output \"reports/data_preparation/historical_manifest_$runId\"",
+  "git": {
+    "branch": "main",
+    "before_status": [
+      "M README.md",
+      "D RoadGuard_B2_B4_visual_review.py",
+      "D RoadGuard_B2_B4_visual_review_v2.py",
+      "D RoadGuard_B5_Norway_visual_review.py",
+      "D RoadGuard_B5_package_kaggle.py",
+      "D RoadGuard_B5_prepare_norway_dev.py",
+      "D RoadGuard_B5_prepare_us.py",
+      "D RoadGuard_B5_prepare_us_v2.py",
+      "D RoadGuard_B5_prepare_us_v3.py",
+      "D RoadGuard_prepare_B5_inspect.py",
+      "M frontend/index.html",
+      "M frontend/src/App.jsx",
+      "M frontend/src/B4History.test.jsx",
+      "M frontend/src/Dashboard.test.jsx",
+      "M frontend/src/InteractionV3.test.jsx",
+      "M frontend/src/Navigation.test.jsx",
+      "M frontend/src/PremiumV4.test.jsx",
+      "M frontend/src/components/AnimatedRoadHero.css",
+      "M frontend/src/components/AnimatedRoadHero.jsx",
+      "M frontend/src/components/AnimatedRoadHero.test.jsx",
+      "M frontend/src/components/ConsoleViews.jsx",
+      "M frontend/src/components/LearningChart.jsx",
+      "M frontend/src/components/ModelComparison.jsx",
+      "M frontend/src/components/ModelPanel.jsx",
+      "M frontend/src/components/Sidebar.jsx",
+      "M frontend/src/components/SourceDetails.jsx",
+      "M frontend/src/components/charts.jsx",
+      "M frontend/src/components/ui.jsx",
+      "M frontend/src/data/experiments.json",
+      "M frontend/src/data/learning-history.json",
+      "M frontend/src/main.jsx",
+      "M frontend/src/navigation.js",
+      "M frontend/src/pages/About.jsx",
+      "M frontend/src/pages/Dashboard.jsx",
+      "M frontend/src/pages/Experiments.jsx",
+      "M frontend/src/pages/Help.jsx",
+      "M frontend/src/pages/Model.jsx",
+      "M frontend/src/presentation.js",
+      "M reports/experiments/B4_country_audit/audit_b4.py",
+      "M src/api/config.py",
+      "M src/api/onnx_engine.py",
+      "M src/mlops/b4_history.py",
+      "?? artifacts/",
+      "?? docs/label_map.pbtxt",
+      "?? docs/mlflow_unification.md",
+      "?? docs/suivi_01_2026-11-11/main.tex",
+      "?? docs/suivi_01_2026-11-11/references.bib",
+      "?? frontend/reports/",
+      "?? frontend/scripts/check-integration.mjs",
+      "?? frontend/scripts/create-brand.mjs",
+      "?? frontend/scripts/create-premium-brand.mjs",
+      "?? frontend/scripts/export-experiments.mjs",
+      "?? frontend/scripts/export-learning-history.mjs",
+      "?? frontend/src/AboutLayout.test.jsx",
+      "?? frontend/src/AsphaltHorizon.test.jsx",
+      "?? frontend/src/DataAudit.test.jsx",
+      "?? frontend/src/ExperimentsLayout.test.jsx",
+      "?? frontend/src/GeneralizationLayout.test.jsx",
+      "?? frontend/src/HelpLayout.test.jsx",
+      "?? frontend/src/ModelLayout.test.jsx",
+      "?? frontend/src/components/ThemeToggle.jsx",
+      "?? frontend/src/components/roadHeroCanvas.js",
+      "?? frontend/src/components/roadHeroCanvas.test.js",
+      "?? frontend/src/theme.css",
+      "?? frontend/src/theme.js",
+      "?? frontend/src/theme.test.jsx",
+      "?? notebook/",
+      "?? reports/application/asphalt_horizon/",
+      "?? reports/application/b2_vs_b5_dg_onnx_v1/",
+      "?? reports/application/b5_dg_onnx_api_validation_v1/",
+      "?? reports/application/b5_dg_onnx_parity_v1/",
+      "?? reports/application/registry_deployment_fix/",
+      "?? reports/application/registry_promotion_v2/",
+      "?? reports/audit/",
+      "?? reports/b2_fulltrain/manifest.csv",
+      "?? reports/data_preparation/manifest.csv",
+      "?? reports/data_preparation/split_manifest.csv",
+      "?? reports/data_preparation/train_id.csv",
+      "?? reports/experiments/B3_multisource/manifest_B3.csv",
+      "?? reports/experiments/B4_country_audit/evidence/image_metadata.csv",
+      "?? reports/experiments/B4_yolo11s/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v2/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v3/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/mlflow_final_import_v3/",
+      "?? reports/mlflow_unification/",
+      "?? reports/repository_reorganization/",
+      "?? scripts/",
+      "?? src/mlops/unify_history.py",
+      "?? tests/test_b5_dg_onnx.py",
+      "?? tests_mlflow/test_unify_history.py",
+      "?? tmp/"
+    ],
+    "after_status": [
+      "M README.md",
+      "D RoadGuard_B2_B4_visual_review.py",
+      "D RoadGuard_B2_B4_visual_review_v2.py",
+      "D RoadGuard_B5_Norway_visual_review.py",
+      "D RoadGuard_B5_package_kaggle.py",
+      "D RoadGuard_B5_prepare_norway_dev.py",
+      "D RoadGuard_B5_prepare_us.py",
+      "D RoadGuard_B5_prepare_us_v2.py",
+      "D RoadGuard_B5_prepare_us_v3.py",
+      "D RoadGuard_prepare_B5_inspect.py",
+      "M frontend/index.html",
+      "M frontend/src/App.jsx",
+      "M frontend/src/B4History.test.jsx",
+      "M frontend/src/Dashboard.test.jsx",
+      "M frontend/src/InteractionV3.test.jsx",
+      "M frontend/src/Navigation.test.jsx",
+      "M frontend/src/PremiumV4.test.jsx",
+      "M frontend/src/components/AnimatedRoadHero.css",
+      "M frontend/src/components/AnimatedRoadHero.jsx",
+      "M frontend/src/components/AnimatedRoadHero.test.jsx",
+      "M frontend/src/components/ConsoleViews.jsx",
+      "M frontend/src/components/LearningChart.jsx",
+      "M frontend/src/components/ModelComparison.jsx",
+      "M frontend/src/components/ModelPanel.jsx",
+      "M frontend/src/components/Sidebar.jsx",
+      "M frontend/src/components/SourceDetails.jsx",
+      "M frontend/src/components/charts.jsx",
+      "M frontend/src/components/ui.jsx",
+      "M frontend/src/data/experiments.json",
+      "M frontend/src/data/learning-history.json",
+      "M frontend/src/main.jsx",
+      "M frontend/src/navigation.js",
+      "M frontend/src/pages/About.jsx",
+      "M frontend/src/pages/Dashboard.jsx",
+      "M frontend/src/pages/Experiments.jsx",
+      "M frontend/src/pages/Help.jsx",
+      "M frontend/src/pages/Model.jsx",
+      "M frontend/src/presentation.js",
+      "M reports/experiments/B4_country_audit/audit_b4.py",
+      "M src/api/config.py",
+      "M src/api/onnx_engine.py",
+      "M src/data/audit.py",
+      "M src/data/build_manifest.py",
+      "M src/mlops/b4_history.py",
+      "?? artifacts/",
+      "?? docs/label_map.pbtxt",
+      "?? docs/mlflow_unification.md",
+      "?? docs/suivi_01_2026-11-11/main.tex",
+      "?? docs/suivi_01_2026-11-11/references.bib",
+      "?? frontend/reports/",
+      "?? frontend/scripts/check-integration.mjs",
+      "?? frontend/scripts/create-brand.mjs",
+      "?? frontend/scripts/create-premium-brand.mjs",
+      "?? frontend/scripts/export-experiments.mjs",
+      "?? frontend/scripts/export-learning-history.mjs",
+      "?? frontend/src/AboutLayout.test.jsx",
+      "?? frontend/src/AsphaltHorizon.test.jsx",
+      "?? frontend/src/DataAudit.test.jsx",
+      "?? frontend/src/ExperimentsLayout.test.jsx",
+      "?? frontend/src/GeneralizationLayout.test.jsx",
+      "?? frontend/src/HelpLayout.test.jsx",
+      "?? frontend/src/ModelLayout.test.jsx",
+      "?? frontend/src/components/ThemeToggle.jsx",
+      "?? frontend/src/components/roadHeroCanvas.js",
+      "?? frontend/src/components/roadHeroCanvas.test.js",
+      "?? frontend/src/theme.css",
+      "?? frontend/src/theme.js",
+      "?? frontend/src/theme.test.jsx",
+      "?? notebook/",
+      "?? reports/application/asphalt_horizon/",
+      "?? reports/application/b2_vs_b5_dg_onnx_v1/",
+      "?? reports/application/b5_dg_onnx_api_validation_v1/",
+      "?? reports/application/b5_dg_onnx_parity_v1/",
+      "?? reports/application/registry_deployment_fix/",
+      "?? reports/application/registry_promotion_v2/",
+      "?? reports/audit/",
+      "?? reports/b2_fulltrain/manifest.csv",
+      "?? reports/data_preparation/manifest.csv",
+      "?? reports/data_preparation/split_manifest.csv",
+      "?? reports/data_preparation/train_id.csv",
+      "?? reports/experiments/B3_multisource/manifest_B3.csv",
+      "?? reports/experiments/B4_country_audit/evidence/image_metadata.csv",
+      "?? reports/experiments/B4_yolo11s/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v2/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v3/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/mlflow_final_import_v3/",
+      "?? reports/mlflow_unification/",
+      "?? reports/repository_reorganization/",
+      "?? scripts/",
+      "?? src/mlops/unify_history.py",
+      "?? tests/test_b5_dg_onnx.py",
+      "?? tests/test_country_scope.py",
+      "?? tests_mlflow/test_unify_history.py",
+      "?? tmp/"
+    ],
+    "added_status": [
+      "M src/data/audit.py",
+      "M src/data/build_manifest.py",
+      "?? tests/test_country_scope.py"
+    ],
+    "removed_status": [],
+    "note": "Preexisting changes preserved, including manual moves shown as deleted root scripts; no new deletion, stage, commit or push."
+  },
+  "limitations": [
+    "Only India, Japan, Czech and China_MotorBike are named selectors; all includes generic/unrecognized folders (unassigned country).",
+    "No full repository-wide test suite, scientific audit, decoding or rehash of raw dataset repeated; 70 relevant synthetic tests executed.",
+    "Without --countries, scanning remains global for compatibility and is explicitly warned; use explicit selection for historical reproduction.",
+    "New summaries include data_scope, so a future regenerated JSON is not promised byte-identical to archived reports; historical CSV row values/path semantics covered synthetically.",
+    "Legacy commands without --countries can still refresh outputs as before; new explicit-scope commands refuse existing output directories."
+  ]
+}

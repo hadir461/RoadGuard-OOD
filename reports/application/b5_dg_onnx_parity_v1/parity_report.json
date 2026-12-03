@@ -1,0 +1,29 @@
+{
+  "project": "RoadGuard-OOD",
+  "model": "B5_DG",
+  "created_at_utc": "2026-11-29T19:22:51.450037+00:00",
+  "pytorch_sha256": "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977",
+  "onnx_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+  "export_provenance_sha256": "33120d4fc8cf8f7437d7742c0643c041e765191dc69f8a2bab28d2c5d5fb45ca",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "ultralytics": "8.4.218",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.4"
+  },
+  "dataset_directory": "data/processed/roadguard_v1/images/val",
+  "selection_seed": 42,
+  "sample_size": 20,
+  "images_passed": 20,
+  "box_max_abs_tolerance_pixels": 0.1,
+  "score_max_abs_tolerance": 0.001,
+  "observed_max_box_error_pixels": 0.00164794921875,
+  "observed_max_score_error": 1.7136335372924805e-06,
+  "raw_tensor_parity_passed": true,
+  "full_dataset_accuracy_verified": false,
+  "post_nms_parity_verified": false,
+  "api_integration_verified": false,
+  "champion_promoted": false,
+  "retraining_executed": false,
+  "original_models_modified": false
+}

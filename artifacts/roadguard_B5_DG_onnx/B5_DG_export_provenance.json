@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "project": "RoadGuard-OOD",
+  "model": "B5_DG",
+  "architecture": "YOLO11s",
+  "created_at_utc": "2026-11-29T19:18:21.839689+00:00",
+  "source_checkpoint": "artifacts/RoadGuard_Final_Benchmark_v1/weights/B5_DG_best.pt",
+  "source_checkpoint_sha256": "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977",
+  "onnx_filename": "B5_DG_best.onnx",
+  "onnx_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+  "onnx_size_bytes": 37893351,
+  "classes": {
+    "0": "D00",
+    "1": "D10",
+    "2": "D20",
+    "3": "D40"
+  },
+  "export_parameters": {
+    "format": "onnx",
+    "imgsz": 640,
+    "batch": 1,
+    "device": "cpu",
+    "half": false,
+    "dynamic": false,
+    "simplify": false,
+    "opset": 17,
+    "nms": false
+  },
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "ultralytics": "8.4.218",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.4"
+  },
+  "tensor_contract": {
+    "inputs": [
+      {
+        "name": "images",
+        "shape": [
+          1,
+          3,
+          640,
+          640
+        ],
+        "type": "tensor(float)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output0",
+        "shape": [
+          1,
+          8,
+          8400
+        ],
+        "type": "tensor(float)"
+      }
+    ]
+  },
+  "onnx_checker_passed": true,
+  "cpu_smoke_test_passed": true,
+  "b2_tensor_contract_matched": true,
+  "pytorch_onnx_parity_verified": false,
+  "api_integration_verified": false,
+  "scientific_candidate": true,
+  "champion_promoted": false,
+  "retraining_executed": false
+}

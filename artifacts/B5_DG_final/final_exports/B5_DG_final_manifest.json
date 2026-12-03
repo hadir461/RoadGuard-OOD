@@ -1,0 +1,15 @@
+{
+  "model": "B5-DG",
+  "architecture": "YOLO11s",
+  "epochs_completed": 50,
+  "train_images": 17476,
+  "val_id_images": 1583,
+  "best_logged_epoch": 36,
+  "best_logged_val_id_map50_95": 0.23865,
+  "final_val_id_map50_95": 0.23587,
+  "best_weights_sha256": "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977",
+  "last_weights_sha256": "0d356adcbef81fa63ce005fad376f6622d5405326a21049f090f37b43b11816d",
+  "full_epoch050_sha256": "b5696c944ee208d8497151dff5e5fc58ff9f9c6e66b8fee9556853d1f6b448a8",
+  "results_csv_sha256": "fb02ccea2a5737f1d077ea1a59389f9488ffc3e9569067344204351096febaa7",
+  "ood_evaluation_completed": false
+}

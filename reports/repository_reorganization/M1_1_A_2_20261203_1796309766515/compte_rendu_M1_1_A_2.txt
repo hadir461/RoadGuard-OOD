@@ -1,0 +1,92 @@
+M1.1.A.2 — HISTORICAL DATA SCOPE VALIDATION
+Date : 3 décembre 2026 (Africa/Lagos). Verdict : PASS.
+
+1. Mécanismes existants et solution
+L'audit accepte déjà plusieurs --input ; le manifeste n'accepte qu'une racine.
+Le dictionnaire des pays reconnaissait les contextes sans filtrer la découverte.
+Ajout : resolve_country_scope partagé dans audit.py, réutilisé par les deux CLI.
+--countries India Japan Czech : historique ; --countries China_MotorBike : China seul ; --countries all : global.
+Pays inconnu, absent, ambigu ou répertoire de pays sortant des entrées : erreur avant traitement.
+Les chemins CSV restent relatifs à --input, sans changement de racine par pays.
+Sans option : comportement global compatible, avec avertissement explicite ; jamais présenté comme l'audit historique.
+Les sorties CLI avec --countries exigent un dossier neuf. Les sorties dans les sources et leur ancêtre raw sont refusées.
+Les liens de fichiers hors périmètre sont exclus et signalés. Nouveau champ JSON data_scope.
+China_MotorBike est reconnu comme pays sans rôle train implicite : domain_role reste unassigned.
+
+2. Préparation YOLO
+prepare_yolo charge les lignes du manifeste gelé et les paires validées, vérifie leurs empreintes et refuse les pays hors protocole.
+Sa racine --input retrouve les fichiers référencés ; elle ne décide pas de nouvelles partitions par découverte.
+build_b3_china utilise une archive explicite et les manifestes B2 certifiés. Aucun filtre ajouté aux préparateurs.
+Aucune logique de conversion, annotation, groupe ou partition modifiée.
+
+3. Inventaire réel en lecture seule
+India : 7 706 images / 7 706 XML ; Japan : 10 506 / 10 506 ; Czech : 2 829 / 2 829.
+Historique : 21 041 images et 21 041 XML.
+China_MotorBike : 1 977 images et 1 977 XML.
+Global : 23 018 images et 23 018 XML.
+Méthode : os.walk des noms de fichiers et résolution des chemins. Aucun contenu image/XML ouvert.
+Comptages de fichiers uniquement : aucune nouvelle vérification d'association, de décodage ou d'annotation.
+Aucun audit scientifique ni construction de manifeste réel relancé durant cette mission.
+
+4. Fichiers
+Modifiés : src/data/audit.py ; src/data/build_manifest.py.
+Créés : tests/test_country_scope.py ; ce rapport ; validation.json dans le même nouveau dossier.
+README.md, .gitignore, fichiers historiques et autres développements locaux non modifiés par cette mission.
+
+5. Validation
+70 tests synthétiques réussis : sélection 15 ; audit existant 27 ; manifeste existant 14 ; préparation YOLO existante 14.
+Python 3.13.13, .venv, Pillow 13.0.0 déjà disponible. Aucune installation.
+Syntaxe des trois fichiers : OK. Aides --help des deux CLI : OK. git diff --check ciblé : OK.
+Couverture : périmètres, exclusion sans ouverture des pays non sélectionnés, erreurs, compatibilité, chemins relatifs, Repair hors cible et protection des sources/rapports.
+22 empreintes SHA-256 avant/après identiques : README, .gitignore, 15 preuves China et 5 manifestes/résumés historiques.
+prepare_yolo.py inchangé : f77a9b95e0668ec8ab0dc59403e6a9d196ca4b5596d3448bcc0c745ab39b2b48.
+Diff Git préexistant hors des deux modules corrigés inchangé : 90ba2e16b4917e9b914c6c279b959b8677d9b90b.
+
+6. Commandes PowerShell proposées — NON exécutées sur les données réelles
+Depuis la racine du dépôt ; chaque destination doit être neuve.
+$runId = Get-Date -Format "yyyyMMdd_HHmmss_fff"
+
+# Audit historique India/Japan/Czech
+& .\.venv\Scripts\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries India Japan Czech --output "reports/audit/historical_$runId"
+
+# China MotorBike seul
+& .\.venv\Scripts\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries China_MotorBike --output "reports/audit/china_motorbike_$runId"
+
+# Global : tous les dossiers actuels et futurs, y compris les domaines non reconnus
+& .\.venv\Scripts\python.exe -B -m src.data.audit --input data/raw/RDD2022 --countries all --output "reports/audit/global_$runId"
+
+# Manifeste historique, chemins toujours relatifs a RDD2022
+& .\.venv\Scripts\python.exe -B -m src.data.build_manifest --input data/raw/RDD2022 --countries India Japan Czech --output "reports/data_preparation/historical_manifest_$runId"
+
+7. Commandes de vérification synthétique
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_country_scope.py -v
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_audit.py -v
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_build_manifest.py -v
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_prepare_yolo.py -v
+git diff --check -- src/data/audit.py src/data/build_manifest.py
+git status --short
+
+8. Documentation à actualiser ultérieurement (non modifiée)
+README.md:412 ; docs/mi_parcours/GABARIT_RAPPORT_MIPARCOURS_RoadGuard-OOD_REMPLI.md:62 ; docs/suivi_01_2026-11-11/PLAN_ORAL_15_MIN.md:44.
+Ajouter le périmètre explicite et une destination neuve aux commandes de reproduction historique.
+Les rapports historiques ne doivent pas être réécrits ; leurs commandes restent liées à leur contexte.
+
+9. Compatibilité et limitations
+Les sélecteurs nommés couvrent les quatre pays actuels. all et l'omission incluent aussi d'autres dossiers éventuels, classés unassigned.
+L'ancienne forme sans --countries peut toujours rafraîchir ses sorties ; les commandes explicites refusent les dossiers existants.
+Pas de promesse d'identité binaire d'un futur summary.json : ajout data_scope, chemins résolus et versions d'environnement.
+Les 931 protections de M1.1.A ne sont pas réannoncées comme revérifiées ici ; 22 empreintes comparées dans cette mission.
+Aucun réaudit, recalcul des empreintes de toutes les images brutes ou test global de toutes les fonctionnalités du dépôt.
+
+10. Statut Git final
+Branche main ; état de travail préexistant non propre conservé.
+Nouvelles lignes attribuables à cette mission :
+M src/data/audit.py
+M src/data/build_manifest.py
+?? tests/test_country_scope.py
+Aucune ligne préexistante retirée. reports/repository_reorganization/ était déjà non suivi.
+Aucun git add, commit, push, déplacement, suppression ou arrêt de service.
+
+PASS — M1.1.A.2 HISTORICAL DATA SCOPE VALIDATION
+Le périmètre historique est sélectionnable, tracé, testé et isolé de China sans changer les partitions gelées.
+Aucune phase suivante commencée.

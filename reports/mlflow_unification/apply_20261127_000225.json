@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "target_experiment": "RoadGuard-OOD",
+  "target_experiment_id": "4",
+  "plan_sha256": "b00df6a6d412e344bcdf7c062e54c76bbde736733133605941b0502505c1ef71",
+  "mapping": {
+    "B0": {
+      "source_run_id": "63adb5f9dbe14ab5940822375791a1ad",
+      "target_run_id": "fff6fd8ec1bb44409158937e84fac571",
+      "source_experiment_id": "1",
+      "target_experiment_id": "4"
+    },
+    "B1": {
+      "source_run_id": "ec8ec59292bd4811872dd64983f7ef1d",
+      "target_run_id": "7cdc63aef48d44e2aca73dd8e7276692",
+      "source_experiment_id": "1",
+      "target_experiment_id": "4"
+    },
+    "B2": {
+      "source_run_id": "35512ce34e7e47c9b997f623549c65c6",
+      "target_run_id": "3b9d9d341a4549249f03976af61a3a62",
+      "source_experiment_id": "1",
+      "target_experiment_id": "4"
+    },
+    "B3": {
+      "source_run_id": "44110bdd30a1482fad588ea194db75e9",
+      "target_run_id": "c91fa8619d944bb9a441f87cf2c5cfba",
+      "source_experiment_id": "1",
+      "target_experiment_id": "4"
+    },
+    "B4": {
+      "source_run_id": "2739cf915a064ac081f55d19d8f62014",
+      "target_run_id": "787577358af440c28f7f6d5524fd0a3e",
+      "source_experiment_id": "1",
+      "target_experiment_id": "4"
+    },
+    "B5-Control": {
+      "source_run_id": "bf993e389d154fba95ab545b2356a146",
+      "target_run_id": "3dad304f48b04c41a517009b202e8ba9",
+      "source_experiment_id": "3",
+      "target_experiment_id": "4"
+    },
+    "B5-DG": {
+      "source_run_id": "204289cd178847c8a1d0b141ca25b471",
+      "target_run_id": "2e9fd3bcd1a1446a84855a5dfdaebfdb",
+      "source_experiment_id": "3",
+      "target_experiment_id": "4"
+    }
+  },
+  "backup": {
+    "directory": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\.local\\mlflow\\unification_backups\\20261126T230247Z_014b86b0753f4e60bf46a120af812fe6",
+    "database_sha256": "a6bb6df851d43bac343668aef727d16ce74dcf1ab0606ed53bebcd796cd89802",
+    "artifact_files": 172,
+    "manifest_sha256": "0b4ba357cd5f6b661fae516630b66c498299769854dee5868d5fa8b981c81ca7"
+  },
+  "sources_unchanged": true,
+  "registry_unchanged": true,
+  "champion_original_run_id": "35512ce34e7e47c9b997f623549c65c6",
+  "originals_deleted": false,
+  "metrics_harmonized": false
+}

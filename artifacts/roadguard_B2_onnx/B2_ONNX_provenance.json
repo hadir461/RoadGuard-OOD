@@ -1,0 +1,33 @@
+{
+  "experiment": "RoadGuard-OOD B2",
+  "selected_model": "B2",
+  "source_checkpoint_sha256": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+  "onnx_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+  "ultralytics_version": "8.4.211",
+  "opset": 17,
+  "precision": "FP32",
+  "imgsz": 640,
+  "batch": 1,
+  "dynamic": false,
+  "nms_embedded": false,
+  "classes": [
+    "D00",
+    "D10",
+    "D20",
+    "D40"
+  ],
+  "input_name": "images",
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "output_name": "output0",
+  "output_shape": [
+    1,
+    8,
+    8400
+  ],
+  "parity_test": "not_yet_performed"
+}

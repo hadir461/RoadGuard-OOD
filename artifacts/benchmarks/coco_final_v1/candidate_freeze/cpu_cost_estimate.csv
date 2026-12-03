@@ -1,0 +1,4 @@
+split,images,model_evaluations,estimated_image_inferences,estimated_inference_seconds,estimated_inference_hours
+test_id,1582,7,11074,2773.618425727577,0.7704495627021046
+norway_dev,1600,7,11200,2805.1766631884466,0.7792157397745685
+czech_ood,2829,7,19803,4959.902987600072,1.377750829888909

@@ -1,0 +1,110 @@
+{
+  "timestamp_UTC": "2026-12-03T13:54:11.944Z",
+  "test_type": "real HTTP, frontend API client -> FastAPI B5_DG CPU",
+  "api_base_url": "http://127.0.0.1:8000",
+  "frontend_origin": "http://127.0.0.1:5173",
+  "source_image": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\data\\processed\\roadguard_v1\\images\\val\\India__India_007789__8c35d4f88528.jpg",
+  "source_image_sha256": "25f7931ade8e600ca6c6063552e147b674a4a8c8e5a4ac836c84a5df394e4add",
+  "source_image_unchanged": true,
+  "preflight_status": 200,
+  "external_preflight_status": 400,
+  "frontend_page_status": 200,
+  "calls": [
+    {
+      "url": "http://127.0.0.1:8000/health",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/model/metadata",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/predict",
+      "method": "POST",
+      "status": 200
+    }
+  ],
+  "prediction": {
+    "schema_version": "1.0",
+    "model_version": "B5_DG",
+    "backend": "onnxruntime",
+    "coordinate_system": "xyxy_pixels_oriented_image",
+    "confidence_threshold": 0.25,
+    "image": {
+      "width": 720,
+      "height": 720,
+      "original_width": 720,
+      "original_height": 720,
+      "exif_transposed": false
+    },
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "D20",
+        "confidence": 0.49829888343811035,
+        "bbox": {
+          "x_min": 0,
+          "y_min": 491.6337203979492,
+          "x_max": 445.2821617126465,
+          "y_max": 718.8870162963867
+        }
+      },
+      {
+        "class_id": 3,
+        "class_name": "D40",
+        "confidence": 0.45682528614997864,
+        "bbox": {
+          "x_min": 413.7293243408203,
+          "y_min": 482.3477668762207,
+          "x_max": 451.07322692871094,
+          "y_max": 509.46483993530273
+        }
+      }
+    ],
+    "inference_ms": 1559.391200018581
+  },
+  "model_metadata": {
+    "schema_version": "1.0",
+    "model_version": "B5_DG",
+    "backend": "onnxruntime",
+    "ready": true,
+    "unavailable_reason": null,
+    "artifact_name": "B5_DG_best.onnx",
+    "artifact_present": true,
+    "artifact_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+    "classes": [
+      {
+        "id": 0,
+        "name": "D00"
+      },
+      {
+        "id": 1,
+        "name": "D10"
+      },
+      {
+        "id": 2,
+        "name": "D20"
+      },
+      {
+        "id": 3,
+        "name": "D40"
+      }
+    ],
+    "coordinate_system": "xyxy_pixels_oriented_image",
+    "confidence_threshold": 0.25,
+    "supported_content_types": [
+      "image/jpeg",
+      "image/png"
+    ],
+    "max_upload_bytes": 10485760,
+    "max_image_pixels": 20000000
+  },
+  "mock_used": false,
+  "prediction_POST_count": 1,
+  "visualization_POST_count": 0,
+  "browser_visual_check": "not performed by this Node HTTP check; browser layout/EXIF require separate evidence",
+  "notes": "Node HTTP integration is not a native browser EXIF/layout test. No accuracy or parity estimate.",
+  "optional_server_visualization_test": null
+}

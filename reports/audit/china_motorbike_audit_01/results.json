@@ -1,0 +1,829 @@
+{
+  "China_linked_to_protected_ID": 0,
+  "Czech_in_comparison": false,
+  "ID_images_redecoded": 0,
+  "ID_reference_images": 18212,
+  "annotation_examples": {
+    "D00": {
+      "size": [
+        512,
+        512
+      ],
+      "xml": "China_MotorBike/train/annotations/xmls/China_MotorBike_000000.xml",
+      "xyxy": [
+        124,
+        1,
+        148,
+        45
+      ]
+    },
+    "D10": {
+      "size": [
+        512,
+        512
+      ],
+      "xml": "China_MotorBike/train/annotations/xmls/China_MotorBike_000005.xml",
+      "xyxy": [
+        225,
+        268,
+        401,
+        290
+      ]
+    },
+    "D20": {
+      "size": [
+        512,
+        512
+      ],
+      "xml": "China_MotorBike/train/annotations/xmls/China_MotorBike_000000.xml",
+      "xyxy": [
+        169,
+        1,
+        512,
+        180
+      ]
+    },
+    "D40": {
+      "size": [
+        512,
+        512
+      ],
+      "xml": "China_MotorBike/train/annotations/xmls/China_MotorBike_000001.xml",
+      "xyxy": [
+        203,
+        214,
+        238,
+        294
+      ]
+    },
+    "Repair": {
+      "size": [
+        512,
+        512
+      ],
+      "xml": "China_MotorBike/train/annotations/xmls/China_MotorBike_000000.xml",
+      "xyxy": [
+        141,
+        64,
+        512,
+        512
+      ]
+    }
+  },
+  "archive": {
+    "bytes": 192030116,
+    "crc_ok": true,
+    "entries": 4460,
+    "path": "C:\\RoadGuard-Datasets\\RDD2022_released_through_CRDDC2022\\RDD2022\\China_MotorBike.zip",
+    "sha256": "2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274",
+    "test": {
+      "extensions": {
+        ".jpg": 500
+      },
+      "files": 500,
+      "uncompressed_bytes": 38953343
+    },
+    "train": {
+      "extensions": {
+        ".jpg": 1977,
+        ".xml": 1977
+      },
+      "files": 3954,
+      "uncompressed_bytes": 154458628
+    },
+    "uncompressed_bytes": 193411971
+  },
+  "archive_preserved": true,
+  "audit": {
+    "ambiguous_association_count": 0,
+    "anomaly_counts": {
+      "ambiguous_associations": 0,
+      "filename_errors": 0,
+      "image_decode_errors": 0,
+      "image_dimension_mismatches": 0,
+      "invalid_boxes": 0,
+      "invalid_dimensions": 0,
+      "missing_associations": 0,
+      "scan_errors": 0,
+      "unknown_classes": 277,
+      "xml_errors": 0
+    },
+    "coordinate_evidence": {
+      "equal_edge_boxes": 0,
+      "examples": {
+        "max_at_dimension_boxes": [
+          {
+            "class": "Repair",
+            "coordinates": [
+              141,
+              64,
+              512,
+              512
+            ],
+            "country": "China_MotorBike",
+            "object_index": 1,
+            "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+            "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+            "size": [
+              512,
+              512
+            ],
+            "split": "train"
+          },
+          {
+            "class": "D20",
+            "coordinates": [
+              169,
+              1,
+              512,
+              180
+            ],
+            "country": "China_MotorBike",
+            "object_index": 2,
+            "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+            "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+            "size": [
+              512,
+              512
+            ],
+            "split": "train"
+          },
+          {
+            "class": "D20",
+            "coordinates": [
+              419,
+              180,
+              512,
+              295
+            ],
+            "country": "China_MotorBike",
+            "object_index": 3,
+            "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+            "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+            "size": [
+              512,
+              512
+            ],
+            "split": "train"
+          }
+        ]
+      },
+      "max_at_dimension_boxes": 1231,
+      "zero_min_boxes": 0
+    },
+    "empty_xml_count": 0,
+    "image_count": 1977,
+    "image_verification": {
+      "attempted": 1977,
+      "failed": 0,
+      "method": "Pillow Image.open followed by load(), no image writes",
+      "pillow_available": true,
+      "requested": true,
+      "status": "completed",
+      "succeeded": 1977
+    },
+    "instances_per_class": {
+      "D00": 2678,
+      "D10": 1096,
+      "D20": 641,
+      "D40": 235
+    },
+    "invalid_box_count": 0,
+    "matched_pair_count": 1977,
+    "missing_annotation_count": 0,
+    "missing_image_count": 0,
+    "object_count": 4927,
+    "unknown_class_counts": {
+      "Repair": 277
+    },
+    "valid_boxes_per_class": {
+      "D00": 2678,
+      "D10": 1096,
+      "D20": 641,
+      "D40": 235
+    },
+    "xml_count": 1977
+  },
+  "box_evidence": {
+    "equal_edges": 0,
+    "xmax_or_ymax_at_dimension": 1231,
+    "xmin_or_ymin_one": 1334,
+    "xmin_or_ymin_zero": 0
+  },
+  "categories": {
+    "mixed": 180,
+    "non_target_only": 43,
+    "target_only": 1754
+  },
+  "difficult_values": {
+    "0": 4927
+  },
+  "eligible_before_manual_review_and_internal_dedup": 1934,
+  "eligible_ignored_non_target_objects": 231,
+  "eligible_target_instances": {
+    "D00": 2678,
+    "D10": 1096,
+    "D20": 641,
+    "D40": 235
+  },
+  "exact_groups_cross_ID": 0,
+  "exact_groups_internal_China": 0,
+  "exact_groups_involving_China": 0,
+  "geometry": {
+    "D00": {
+      "area_below_1pct": {
+        "count": 2678,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 510
+      },
+      "aspect_ratio": {
+        "count": 2678,
+        "max": 12.571428571428571,
+        "min": 0.02072538860103627,
+        "p10": 0.10388773711030594,
+        "p50": 0.3378997571648844,
+        "p90": 1.4905056759545925,
+        "sum": 1617.5356385258065
+      },
+      "center_y": {
+        "count": 2678,
+        "max": 0.9697265625,
+        "min": 0.015625,
+        "p10": 0.14453125,
+        "p50": 0.5009765625,
+        "p90": 0.8010742187500002,
+        "sum": 1305.6943359375
+      },
+      "large640": {
+        "count": 2678,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 1757
+      },
+      "medium640": {
+        "count": 2678,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 814
+      },
+      "relative_area": {
+        "count": 2678,
+        "max": 0.6196365356445312,
+        "min": 0.00034332275390625,
+        "p10": 0.005419540405273438,
+        "p50": 0.04410552978515625,
+        "p90": 0.1987529754638672,
+        "sum": 202.0837173461914
+      },
+      "relative_height": {
+        "count": 2678,
+        "max": 0.998046875,
+        "min": 0.02734375,
+        "p10": 0.099609375,
+        "p50": 0.33203125,
+        "p90": 0.953125,
+        "sum": 1157.955078125
+      },
+      "relative_width": {
+        "count": 2678,
+        "max": 0.998046875,
+        "min": 0.0078125,
+        "p10": 0.041015625,
+        "p50": 0.1171875,
+        "p90": 0.318359375,
+        "sum": 431.951171875
+      },
+      "small640": {
+        "count": 2678,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 107
+      },
+      "thin640": {
+        "count": 2678,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 11
+      }
+    },
+    "D10": {
+      "area_below_1pct": {
+        "count": 1096,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 224
+      },
+      "aspect_ratio": {
+        "count": 1096,
+        "max": 21.692307692307693,
+        "min": 0.20634920634920634,
+        "p10": 3.3333333333333335,
+        "p50": 6.0,
+        "p90": 11.630075187969926,
+        "sum": 7429.641807081969
+      },
+      "center_y": {
+        "count": 1096,
+        "max": 0.9794921875,
+        "min": 0.0126953125,
+        "p10": 0.15087890625,
+        "p50": 0.5517578125,
+        "p90": 0.77294921875,
+        "sum": 558.146484375
+      },
+      "large640": {
+        "count": 1096,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 599
+      },
+      "medium640": {
+        "count": 1096,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 485
+      },
+      "relative_area": {
+        "count": 1096,
+        "max": 0.3385162353515625,
+        "min": 0.0008697509765625,
+        "p10": 0.0061798095703125,
+        "p50": 0.026876449584960938,
+        "p90": 0.14088058471679688,
+        "sum": 57.470252990722656
+      },
+      "relative_height": {
+        "count": 1096,
+        "max": 0.3984375,
+        "min": 0.01171875,
+        "p10": 0.03125,
+        "p50": 0.0673828125,
+        "p90": 0.1572265625,
+        "sum": 90.0078125
+      },
+      "relative_width": {
+        "count": 1096,
+        "max": 0.998046875,
+        "min": 0.025390625,
+        "p10": 0.166015625,
+        "p50": 0.416015625,
+        "p90": 0.998046875,
+        "sum": 554.408203125
+      },
+      "small640": {
+        "count": 1096,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 12
+      },
+      "thin640": {
+        "count": 1096,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 1
+      }
+    },
+    "D20": {
+      "area_below_1pct": {
+        "count": 641,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 18
+      },
+      "aspect_ratio": {
+        "count": 641,
+        "max": 9.826923076923077,
+        "min": 0.23488372093023255,
+        "p10": 0.7241379310344828,
+        "p50": 1.356164383561644,
+        "p90": 2.8232044198895028,
+        "sum": 1044.7791244096404
+      },
+      "center_y": {
+        "count": 641,
+        "max": 0.9560546875,
+        "min": 0.0283203125,
+        "p10": 0.1982421875,
+        "p50": 0.591796875,
+        "p90": 0.7841796875,
+        "sum": 347.0146484375
+      },
+      "large640": {
+        "count": 641,
+        "max": 1,
+        "min": 0,
+        "p10": 1.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 590
+      },
+      "medium640": {
+        "count": 641,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 47
+      },
+      "relative_area": {
+        "count": 641,
+        "max": 0.8986320495605469,
+        "min": 0.00144195556640625,
+        "p10": 0.02617645263671875,
+        "p50": 0.17191696166992188,
+        "p90": 0.5286026000976562,
+        "sum": 149.09838485717773
+      },
+      "relative_height": {
+        "count": 641,
+        "max": 0.99609375,
+        "min": 0.041015625,
+        "p10": 0.123046875,
+        "p50": 0.345703125,
+        "p90": 0.69921875,
+        "sum": 244.857421875
+      },
+      "relative_width": {
+        "count": 641,
+        "max": 0.998046875,
+        "min": 0.03515625,
+        "p10": 0.1796875,
+        "p50": 0.474609375,
+        "p90": 0.998046875,
+        "sum": 333.001953125
+      },
+      "small640": {
+        "count": 641,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 4
+      },
+      "thin640": {
+        "count": 641,
+        "max": 0,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 0
+      }
+    },
+    "D40": {
+      "area_below_1pct": {
+        "count": 235,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 194
+      },
+      "aspect_ratio": {
+        "count": 235,
+        "max": 2.6666666666666665,
+        "min": 0.18858560794044665,
+        "p10": 0.37714285714285717,
+        "p50": 0.7391304347826086,
+        "p90": 1.2709090909090905,
+        "sum": 190.44790725471762
+      },
+      "center_y": {
+        "count": 235,
+        "max": 0.9892578125,
+        "min": 0.017578125,
+        "p10": 0.178515625,
+        "p50": 0.443359375,
+        "p90": 0.762109375,
+        "sum": 104.7685546875
+      },
+      "large640": {
+        "count": 235,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 32
+      },
+      "medium640": {
+        "count": 235,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 69
+      },
+      "relative_area": {
+        "count": 235,
+        "max": 0.14128494262695312,
+        "min": 0.00020599365234375,
+        "p10": 0.0006340026855468751,
+        "p50": 0.00213623046875,
+        "p90": 0.0393310546875,
+        "sum": 2.7930374145507812
+      },
+      "relative_height": {
+        "count": 235,
+        "max": 0.794921875,
+        "min": 0.015625,
+        "p10": 0.025390625,
+        "p50": 0.048828125,
+        "p90": 0.34648437499999996,
+        "sum": 25.380859375
+      },
+      "relative_width": {
+        "count": 235,
+        "max": 0.21484375,
+        "min": 0.01171875,
+        "p10": 0.021484375,
+        "p50": 0.041015625,
+        "p90": 0.126953125,
+        "sum": 13.5546875
+      },
+      "small640": {
+        "count": 235,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 134
+      },
+      "thin640": {
+        "count": 235,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 1
+      }
+    },
+    "Repair": {
+      "area_below_1pct": {
+        "count": 277,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.4000000000000057,
+        "sum": 28
+      },
+      "aspect_ratio": {
+        "count": 277,
+        "max": 19.3,
+        "min": 0.35311572700296734,
+        "p10": 0.7699934938191282,
+        "p50": 1.4155124653739612,
+        "p90": 2.220680440591801,
+        "sum": 468.38463609361406
+      },
+      "center_y": {
+        "count": 277,
+        "max": 0.947265625,
+        "min": 0.0078125,
+        "p10": 0.063671875,
+        "p50": 0.4091796875,
+        "p90": 0.773828125,
+        "sum": 110.9716796875
+      },
+      "large640": {
+        "count": 277,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 231
+      },
+      "medium640": {
+        "count": 277,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 40
+      },
+      "relative_area": {
+        "count": 277,
+        "max": 0.8245582580566406,
+        "min": 0.00102996826171875,
+        "p10": 0.0102691650390625,
+        "p50": 0.15374755859375,
+        "p90": 0.6635452270507812,
+        "sum": 74.0043716430664
+      },
+      "relative_height": {
+        "count": 277,
+        "max": 0.875,
+        "min": 0.01171875,
+        "p10": 0.078125,
+        "p50": 0.36328125,
+        "p90": 0.74296875,
+        "sum": 109.236328125
+      },
+      "relative_width": {
+        "count": 277,
+        "max": 0.998046875,
+        "min": 0.037109375,
+        "p10": 0.130078125,
+        "p50": 0.3984375,
+        "p90": 0.998046875,
+        "sum": 142.279296875
+      },
+      "small640": {
+        "count": 277,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 6
+      },
+      "thin640": {
+        "count": 277,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 1
+      }
+    },
+    "all": {
+      "area_below_1pct": {
+        "count": 4927,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 974
+      },
+      "aspect_ratio": {
+        "count": 4927,
+        "max": 21.692307692307693,
+        "min": 0.02072538860103627,
+        "p10": 0.1529797492767599,
+        "p50": 0.8398169336384439,
+        "p90": 6.456468568976615,
+        "sum": 10750.789113365749
+      },
+      "center_y": {
+        "count": 4927,
+        "max": 0.9892578125,
+        "min": 0.0078125,
+        "p10": 0.14902343750000002,
+        "p50": 0.515625,
+        "p90": 0.78515625,
+        "sum": 2426.595703125
+      },
+      "large640": {
+        "count": 4927,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 1.0,
+        "sum": 3209
+      },
+      "medium640": {
+        "count": 4927,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 1.0,
+        "sum": 1455
+      },
+      "relative_area": {
+        "count": 4927,
+        "max": 0.8986320495605469,
+        "min": 0.00020599365234375,
+        "p10": 0.0046661376953125,
+        "p50": 0.044551849365234375,
+        "p90": 0.25343017578125004,
+        "sum": 485.449764251709
+      },
+      "relative_height": {
+        "count": 4927,
+        "max": 0.998046875,
+        "min": 0.01171875,
+        "p10": 0.048828125,
+        "p50": 0.208984375,
+        "p90": 0.8289062500000011,
+        "sum": 1627.4375
+      },
+      "relative_width": {
+        "count": 4927,
+        "max": 0.998046875,
+        "min": 0.0078125,
+        "p10": 0.044921875,
+        "p50": 0.197265625,
+        "p90": 0.798828125,
+        "sum": 1475.1953125
+      },
+      "small640": {
+        "count": 4927,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 263
+      },
+      "thin640": {
+        "count": 4927,
+        "max": 1,
+        "min": 0,
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "sum": 14
+      }
+    }
+  },
+  "inference_executed": false,
+  "largest_China_component": 15,
+  "manifest_issue_counts": {},
+  "near_pair_distances": {
+    "0": 21,
+    "1": 57,
+    "2": 97,
+    "3": 128,
+    "4": 178
+  },
+  "near_pairs_cross_ID": 0,
+  "near_pairs_internal_China": 481,
+  "near_pairs_involving_China": 481,
+  "non_singleton_components_with_China": 158,
+  "perceptual_index": {
+    "exhaustive_unique_hash_pairs": 203222880,
+    "full_hamming_comparisons": 1456318,
+    "largest_equal_hash_group": 4,
+    "unique_hashes": 20161
+  },
+  "protected_sources_preserved": true,
+  "resolutions": {
+    "512x512": 1977
+  },
+  "sequence_metadata": {
+    "exif_context_fields_image_counts": {},
+    "limitation": "No groups inferred from filenames or numeric suffixes. Explicit metadata, if present, still requires semantic validation; timestamps/GPS alone are not validated trip identifiers.",
+    "sidecar_files_to_review": [],
+    "validated_route_or_sequence_groups": false,
+    "xml_context_fields_image_counts": {},
+    "xml_top_level_tag_counts": {
+      "filename": 1977,
+      "folder": 1977,
+      "object": 1977,
+      "segmented": 1977,
+      "size": 1977
+    }
+  },
+  "truncated_values": {
+    "0": 2787,
+    "1": 2140
+  },
+  "work_disk_bytes": 154458628
+}

@@ -1,0 +1,174 @@
+{
+  "kind": "final_interface_validation",
+  "date_local": "2026-12-03",
+  "timezone": "Africa/Lagos",
+  "scientific_verification": {
+    "source_records_verified": 56,
+    "global_metric_values_verified": 336,
+    "histories": 7,
+    "historical_observations": 350,
+    "partitions": {
+      "val_id": {
+        "images": 1583,
+        "objects": 2353,
+        "negative_images": 472,
+        "classes": {
+          "D00": 529,
+          "D10": 428,
+          "D20": 825,
+          "D40": 571
+        }
+      },
+      "test_id": {
+        "images": 1582,
+        "objects": 2302,
+        "negative_images": 472,
+        "classes": {
+          "D00": 540,
+          "D10": 410,
+          "D20": 815,
+          "D40": 537
+        }
+      },
+      "norway_dev": {
+        "images": 1600,
+        "objects": 2307,
+        "negative_images": 1029,
+        "classes": {
+          "D00": 1749,
+          "D10": 369,
+          "D20": 86,
+          "D40": 103
+        }
+      },
+      "czech_ood": {
+        "images": 2829,
+        "objects": 1745,
+        "negative_images": 1757,
+        "classes": {
+          "D00": 988,
+          "D10": 399,
+          "D20": 161,
+          "D40": 197
+        }
+      }
+    },
+    "czech_delta_points_original": 0.3715272773313544,
+    "czech_DG_original": 0.053243232487746,
+    "czech_Control_original": 0.049527959714432454,
+    "method": "Exact equality with each archived metrics.json plus SHA-256; CSV histories checked against their original rows. Existing exporter --check also passed.",
+    "reproduction": "node frontend/scripts/export-experiments.mjs --check",
+    "coco_class_count_note": "Class distributions verified in all 28 native metric sources; COCO metrics.json does not contain class_counts. Image/object/negative counts verified in all 56 sources."
+  },
+  "corrections": [
+    "B4 badge changed from Challenger to Archivé without editing original role/provenance records.",
+    "DG-Control differences now use original values for every domain; Czech native +0.372 pp.",
+    "Section renamed Comparaison B5_DG / B5_Control to avoid causal attribution.",
+    "Obsolete mockup/native-announced labels replaced.",
+    "Technical disclosure includes the archived raw PyTorch/ONNX parity report path and SHA-256."
+  ],
+  "random_gamma": {
+    "name": "RandomGamma",
+    "gamma_limit": [
+      75,
+      135
+    ],
+    "p": 0.35,
+    "albumentations": "2.0.8",
+    "protocol": "artifacts/RoadGuard_B5_DG_Resume_Epoch18/B5_DG_protocol.json",
+    "resume_evidence": "artifacts/RoadGuard_B5_DG_Resume_Epoch18/recovery_manifest.json",
+    "training_source": "notebook/roadguard-ood-b5-dg.ipynb",
+    "preflight_cell_index": 25,
+    "preflight_execution_count": 21,
+    "training_cell_index": 26,
+    "training_cell_execution_count": null,
+    "training_argument": "augmentations=dg_augmentations",
+    "limitation": "Configuration and source presence verified; the saved training cell has no execution counter. This does not prove application to every training image or a causal performance gain."
+  },
+  "parity": {
+    "source": "reports/application/b5_dg_onnx_parity_v1/parity_report.json",
+    "sha256": "2ef9abd5f07048cc86a143c17e9e2ad668e3ef5f2478949b38f71ddb3ea759ff",
+    "images_passed": 20,
+    "sample_size": 20,
+    "raw_tensor_parity_passed": true,
+    "observed_max_box_error_pixels": 0.00164794921875,
+    "observed_max_score_error": 0.0000017136335372924805,
+    "post_nms_parity_verified": false,
+    "full_dataset_accuracy_verified": false,
+    "verification": "Report digest, ONNX and PyTorch hashes reconciled with deployed provenance. No parity computation rerun."
+  },
+  "registry": {
+    "read_only_check": true,
+    "name": "RoadGuard-OOD-Detector",
+    "champion_version": "2",
+    "champion_model": "B5_DG",
+    "rollback_version": "3",
+    "rollback_model": "B2",
+    "aliases_modified": false
+  },
+  "backend": {
+    "model_version": "B5_DG",
+    "backend": "onnxruntime",
+    "artifact_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+    "ready": true
+  },
+  "integration": {
+    "report": "frontend/reports/scientific_ui/final_validation_http_1796306044119.json",
+    "real_http": true,
+    "mock_used": false,
+    "predict_posts": 1,
+    "predict_status": 200,
+    "visualization_posts": 0,
+    "model": "B5_DG",
+    "detections": 2,
+    "inference_ms_observed": 1559.391200018581,
+    "source_image_sha256": "25f7931ade8e600ca6c6063552e147b674a4a8c8e5a4ac836c84a5df394e4add",
+    "source_image_unchanged": true,
+    "note": "Same API client used by React, executed through Node. This does not establish successful image upload/rendering in the browser and is not a scientific benchmark."
+  },
+  "browser": {
+    "status": "partial_blocked",
+    "observed": [
+      "RoadGuard Dashboard displaying B5_DG active, backend connected, seven models and 56/56 evaluations.",
+      "Dedicated React analysis page loaded with B5_DG and backend connected."
+    ],
+    "image_upload_and_prediction_from_ui_completed": false,
+    "layout_overlap_audit_completed": false,
+    "reason": "Native control interrupted by concurrent input, then Computer Use stopped because the active browser URL could not be verified with sufficient confidence.",
+    "css_changes_made": false
+  },
+  "tests": {
+    "command": "npm test -- --maxWorkers=2 --testTimeout=15000 --reporter=dot",
+    "files_passed": 23,
+    "tests_passed": 151,
+    "failed": 0,
+    "coverage": "Added UI reconciliation of 336 table values and observed winners over all 48 selector combinations; adapted B4, raw-difference and parity-proof tests."
+  },
+  "build": {
+    "command": "npm run build",
+    "passed": true,
+    "warning": "Existing JavaScript bundle larger than 500 kB."
+  },
+  "preservation": {
+    "scientific_json_unchanged": true,
+    "theme_css_unchanged": true,
+    "logo_and_animation_unchanged": true,
+    "backend_modified": false,
+    "scientific_models_or_datasets_modified": false,
+    "no_training": true,
+    "no_scientific_benchmark": true,
+    "no_registry_writes": true,
+    "no_commit_or_push": true
+  },
+  "changed_source_files": [
+    "frontend/src/B4History.test.jsx",
+    "frontend/src/ExperimentsLayout.test.jsx",
+    "frontend/src/GeneralizationLayout.test.jsx",
+    "frontend/src/ModelLayout.test.jsx",
+    "frontend/src/components/charts.jsx",
+    "frontend/src/components/ConsoleViews.jsx",
+    "frontend/src/components/ModelComparison.jsx",
+    "frontend/src/pages/Experiments.jsx",
+    "frontend/src/pages/Model.jsx"
+  ]
+}

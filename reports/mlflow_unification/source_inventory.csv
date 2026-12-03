@@ -1,0 +1,8 @@
+code,source_experiment,source_experiment_id,source_run_id,architecture,phase,training_domains,role_of_future_copy,epochs,metric_points,artifacts,artifact_bytes,target_experiment,target_run_id,migration_status
+B0,RoadGuard-OOD-YOLO11n,1,63adb5f9dbe14ab5940822375791a1ad,YOLO11n,baseline,"India,Japan",baseline,50,717,14,13793479,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B1,RoadGuard-OOD-YOLO11n,1,ec8ec59292bd4811872dd64983f7ef1d,YOLO11n,augmentation,"India,Japan",research_experiment,50,717,13,13798785,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B2,RoadGuard-OOD-YOLO11n,1,35512ce34e7e47c9b997f623549c65c6,YOLO11n,full_training,"India,Japan",application_champion_reference,50,745,23,28942133,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B3,RoadGuard-OOD-YOLO11n,1,44110bdd30a1482fad588ea194db75e9,YOLO11n,multisource,"China_MotorBike,India,Japan",research_experiment,50,705,19,25559165,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B4,RoadGuard-OOD-YOLO11n,1,2739cf915a064ac081f55d19d8f62014,YOLO11s,architecture,"India,Japan",challenger,50,739,45,46949228,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B5-Control,RoadGuard-OOD-YOLO11s-B5-OOD,3,bf993e389d154fba95ab545b2356a146,YOLO11s,control,"India,Japan,USA",selected_on_Norway_DEV,50,677,6,19200431,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL
+B5-DG,RoadGuard-OOD-YOLO11s-B5-OOD,3,204289cd178847c8a1d0b141ca25b471,YOLO11s,domain_generalization,"India,Japan,USA",research_challenger,50,677,7,19200407,RoadGuard-OOD,,NOT_EXECUTED_PENDING_HUMAN_APPROVAL

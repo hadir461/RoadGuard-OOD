@@ -1,0 +1,5 @@
+model,split,Native_mAP50_95_percent,COCO_mAP50_95_percent,Native_minus_COCO_points,Native_mAP50_percent,COCO_mAP50_percent,Historical_checkpoint_mAP50_95_percent,identical_predictions_comparison,comparison_type
+B5_Control,val_id,23.828831362220654,22.322609872629855,1.5062214895908004,52.38495920670532,50.58885324003632,23.901,False,complete_native_vs_coco_pipeline
+B5_Control,test_id,24.386388353273567,22.722829915807825,1.6635584374657397,53.046110140490434,50.89113760480121,,False,complete_native_vs_coco_pipeline
+B5_DG,val_id,23.998678331082886,22.62440135385492,1.3742769772279644,52.792287273006814,50.93252363097759,23.865,False,complete_native_vs_coco_pipeline
+B5_DG,test_id,23.989491402757302,22.520627333365347,1.4688640693919535,51.83787660602025,49.697928318178,,False,complete_native_vs_coco_pipeline

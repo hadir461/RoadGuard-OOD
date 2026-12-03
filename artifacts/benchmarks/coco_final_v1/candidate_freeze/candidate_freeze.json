@@ -1,0 +1,133 @@
+{
+  "candidate": {
+    "schema_version": "1.0",
+    "project": "RoadGuard-OOD",
+    "phase": "DL-F5",
+    "created_at_utc": "2026-11-27T20:00:55.985568+00:00",
+    "parent_protocol_sha256": "ec803f8478783d39cf126b293ae61d603110933bc4ae25d7ee4f841f63716b2d",
+    "optimization_closure_sha256": "790a8ff8e32d04d10b1c6d242f810ea057345717382b6c622074d037ce304fef",
+    "selection_split": "val_id",
+    "selection_images": 1583,
+    "selection_ground_truth_objects": 2353,
+    "selection_metric": "mAP50_95",
+    "selection_order": [
+      "mAP50_95_desc",
+      "mAP50_desc",
+      "latency_mean_ms_asc",
+      "model_asc"
+    ],
+    "candidate_model": "B5_DG",
+    "candidate_checkpoint_sha256": "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977",
+    "candidate_checkpoint_filename": "B5_DG_best.pt",
+    "candidate_metrics": {
+      "mAP50_95": 0.2262440135385492,
+      "mAP50": 0.5093252363097759,
+      "mAP75": 0.1579116583515608,
+      "Precision": 0.6182767624020887,
+      "Recall": 0.5031874203144922,
+      "F1": 0.5548266166822868,
+      "latency_mean_ms": 396.2235280492966
+    },
+    "runner_up": "B5_Control",
+    "margin_vs_runner_up_points": 0.3017914812250666,
+    "gain_vs_B0_points": 5.44144552016817,
+    "relative_gain_vs_B0_percent": 31.6676919433172,
+    "statistical_significance_established": false,
+    "fastest_model": "B2",
+    "models_to_evaluate": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5_Control",
+      "B5_DG"
+    ],
+    "checkpoint_hashes": {
+      "B0": "6c5566625b5af74a71477558fe9ca673fa9401d05654c0d6556d97ec64728613",
+      "B1": "8a7c4b90868fd9bc6a2f729929ea4d20ab955b240390ca3f9427e3ed5204a1c1",
+      "B2": "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731",
+      "B3": "e2071a6da8b54db944553b3edd027456960876b652f3d56faced1a61a9b82a66",
+      "B4": "b3aabd54eeb8f3be46f5d69a3009a7d7657b6d82c72801d52a7a413ad7c2483a",
+      "B5_Control": "713926c82c8a30ffe543f8ab0decf14d91591ee0273c30f209d38d3c8cac6fcd",
+      "B5_DG": "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977"
+    },
+    "inference_parameters": {
+      "method": "standard_640",
+      "imgsz": 640,
+      "scientific_confidence": 0.001,
+      "operating_confidence": 0.25,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "rect": false,
+      "agnostic_nms": false,
+      "augment": false,
+      "batch": 1,
+      "device": "cpu",
+      "precision": "FP32",
+      "torch_threads": 1,
+      "matching_iou": 0.5,
+      "coco_max_dets": [
+        1,
+        10,
+        100
+      ],
+      "sahi": false,
+      "wbf": false,
+      "class_specific_thresholds": false
+    },
+    "evaluation_plan": [
+      {
+        "split": "test_id",
+        "images": 1582,
+        "domain": "India_Japan",
+        "role": "final_in_distribution_evaluation"
+      },
+      {
+        "split": "norway_dev",
+        "images": 1600,
+        "domain": "Norway",
+        "role": "external_domain_characterization"
+      },
+      {
+        "split": "czech_ood",
+        "images": 2829,
+        "domain": "Czech",
+        "role": "harmonized_ood_evaluation"
+      }
+    ],
+    "remaining_harmonized_evaluations": 21,
+    "remaining_image_inferences": 42077,
+    "final_evaluation_plan_sha256": "7ad97ef96b8afd6b921b4be68dc0eeec01588f7510add8787b241dda519ae975",
+    "validation_ranking_sha256": "9f1b975a28442d22e02aa21b6c1fcedb6c7a422b0bd0eb2b8d5dc17959e1854b",
+    "candidate_frozen": true,
+    "historical_test_and_ood_results_exist": true,
+    "historical_metrics_preserved_separately": true,
+    "new_test_id_used_for_selection": false,
+    "new_ood_used_for_selection": false,
+    "selection_based_on_validation_id_only": true,
+    "candidate_retuning_after_final_evaluation_allowed": false,
+    "additional_training_allowed_in_current_protocol": false,
+    "deployment_status": "PENDING_TECHNICAL_VALIDATION",
+    "deployed_champion_last_known": "B2",
+    "final_champion_promoted": false,
+    "onnx_parity_validated": false,
+    "gpu_required_for_this_step": false,
+    "new_inference_executed": false,
+    "retraining_executed": false,
+    "original_files_modified": false,
+    "application_modified": false,
+    "registry_modified": false,
+    "limitations": [
+      "Validation ID has been used repeatedly.",
+      "Historical Test ID and OOD results already exist.",
+      "Czech OOD is not a previously unseen evaluation set.",
+      "Candidate superiority is based on observed metrics.",
+      "Statistical significance has not been established.",
+      "CPU cost estimates exclude evaluation and storage overhead.",
+      "Final deployment requires ONNX parity and technical validation."
+    ],
+    "status": "SCIENTIFIC_CANDIDATE_FROZEN"
+  },
+  "candidate_sha256": "ec8d854ccaa2c099892e46fbcacf1a14f2e4a37287789d5d0f158729f21106c1"
+}

@@ -1,0 +1,8 @@
+model,split,recovered,new_images,threads_before,threads_after,invocation_seconds
+B5_Control,val_id,True,0,,,
+B5_DG,val_id,True,0,,,
+B0,val_id,False,1583,2.0,1.0,421.4244215000008
+B1,val_id,False,1583,2.0,1.0,393.4694954679999
+B2,val_id,False,1583,2.0,1.0,394.1960877370002
+B3,val_id,False,1583,2.0,1.0,400.45112654199966
+B4,val_id,False,1583,2.0,1.0,1064.170845671999

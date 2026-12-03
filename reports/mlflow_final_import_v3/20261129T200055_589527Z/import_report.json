@@ -1,0 +1,78 @@
+{
+  "project": "RoadGuard-OOD",
+  "created_at_utc": "2026-11-29T20:00:55.594598+00:00",
+  "experiment_id": "4",
+  "experiment_name": "RoadGuard-OOD",
+  "runs": {
+    "B0": "fff6fd8ec1bb44409158937e84fac571",
+    "B1": "7cdc63aef48d44e2aca73dd8e7276692",
+    "B2": "3b9d9d341a4549249f03976af61a3a62",
+    "B3": "c91fa8619d944bb9a441f87cf2c5cfba",
+    "B4": "787577358af440c28f7f6d5524fd0a3e",
+    "B5_Control": "3dad304f48b04c41a517009b202e8ba9",
+    "B5_DG": "2e9fd3bcd1a1446a84855a5dfdaebfdb"
+  },
+  "scientific_evaluations": 56,
+  "per_class_records": 224,
+  "total_final_metrics": 2044,
+  "new_metrics_logged": 2044,
+  "new_artifacts_uploaded": 112,
+  "remote_artifacts_verified": 112,
+  "native_protocol_sha256": "65e734a749130b64267b4ce8c24232f848e44e89620d279cf0e3210002c2c0db",
+  "coco_parent_protocol_sha256": "ec803f8478783d39cf126b293ae61d603110933bc4ae25d7ee4f841f63716b2d",
+  "coco_domain_protocols": {
+    "val_id": "ec803f8478783d39cf126b293ae61d603110933bc4ae25d7ee4f841f63716b2d",
+    "test_id": "a0a55fb01b764b27f2ca1ebc8f2868eeb59ad77b1a1fe3a4f4307a53d9dba404",
+    "norway_dev": "6d9b7dafcd245d02de7443f93b507f58e8edd0f49ed1b68c818f13cba8b483b9",
+    "czech_ood": "9c09e15202520b6b261bc3473f0ac418abeb7c697c4f77d669b905c1e7de58f1"
+  },
+  "candidate_freeze_sha256": "ec8d854ccaa2c099892e46fbcacf1a14f2e4a37287789d5d0f158729f21106c1",
+  "archive_manifest_hashes": {
+    "native": "1626a79d8f1223cc786f254dacb5fc365efcd355745314b13ab1028df295147d",
+    "coco": "cb2a5f43342fcf24270bc39912587afbe2b1820e0de8dad41517cbc641014f98"
+  },
+  "selected_candidate": "B5_DG",
+  "selection_split": "val_id",
+  "val_id_rankings": {
+    "native": [
+      "B5_DG",
+      "B5_Control",
+      "B4",
+      "B3",
+      "B2",
+      "B1",
+      "B0"
+    ],
+    "coco": [
+      "B5_DG",
+      "B5_Control",
+      "B4",
+      "B3",
+      "B2",
+      "B1",
+      "B0"
+    ]
+  },
+  "aliases_before": {
+    "challenger": "2",
+    "champion": "1"
+  },
+  "aliases_after": {
+    "challenger": "2",
+    "champion": "1"
+  },
+  "historical_metrics_preserved": true,
+  "historical_parameters_preserved": true,
+  "historical_tags_preserved": true,
+  "new_training_runs_created": false,
+  "registry_modified": false,
+  "retraining_executed": false,
+  "limitations": [
+    "COCO domain-specific protocol hashes preserved.",
+    "Identical execution environments across domains are not asserted.",
+    "Native and COCO operating metrics have different definitions.",
+    "OOD generalization metrics are descriptive.",
+    "Strict blind OOD status is not established.",
+    "Benchmark latency is not ONNX deployment latency."
+  ]
+}

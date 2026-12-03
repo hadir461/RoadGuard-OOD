@@ -1,0 +1,11 @@
+{
+  "location": "benchmarks/czech_ood/summary/",
+  "artifacts_verified": 19,
+  "main_tables": [
+    "final_four_domain_generalization.csv",
+    "final_four_domain_dg_comparison.csv",
+    "czech_model_metrics.csv",
+    "czech_observed_ranking.csv"
+  ],
+  "final_report": "czech_final_report.json"
+}

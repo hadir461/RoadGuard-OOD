@@ -1,0 +1,913 @@
+{
+  "mission": "M1.1.A",
+  "verdict": "PARTIAL",
+  "verdict_reason": "Relocation corrections and integrity checks pass. Historical shared-root audit commands would now include China; README is intentionally unchanged and the generic audit/manifest discovery logic was not changed.",
+  "scripts": [
+    {
+      "path": "scripts/analysis/RoadGuard_B2_B4_visual_review.py",
+      "bytes": 18448,
+      "sha256": "f07f21482cf3d5f1b34555474eb88fb74ec6fe3e2dab5b31d161c4f4db1452ba",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "import csv",
+        "from collections import Counter, defaultdict",
+        "import hashlib",
+        "import html",
+        "import json",
+        "import math",
+        "from pathlib import Path"
+      ],
+      "path_assignments": [],
+      "sha256_after": "b132b02746b5e671a564b988ca6b93a6d5621ab5634638eec6a5605d4acd2577"
+    },
+    {
+      "path": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "bytes": 36511,
+      "sha256": "696e3044e416cd1df205c272bc8323e1c60cc8c8a4bfacdb8ab4167da4b9cc6c",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter, defaultdict",
+        "import csv",
+        "import hashlib",
+        "import html",
+        "import json",
+        "import math",
+        "from pathlib import Path",
+        "from zipfile import ZipFile, BadZipFile"
+      ],
+      "path_assignments": [],
+      "sha256_after": "5d3630bf1e9d25f9c894e8752fa8048980b6fed5233f9d5ca66934f70b8b794b"
+    },
+    {
+      "path": "scripts/analysis/RoadGuard_B5_Norway_visual_review.py",
+      "bytes": 19408,
+      "sha256": "05a8a379ebd1a9e42033e5c947787e2d15b8d4de002f5c92df85adbf3063a1b8",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "import csv",
+        "import html",
+        "import json",
+        "import math",
+        "import re",
+        "from collections import Counter",
+        "from pathlib import Path",
+        "from typing import Any"
+      ],
+      "path_assignments": [],
+      "sha256_after": "26c476fe76d511126e2c3bea991451e4bf10610ebf8ba2734ed3b79644ca53ef"
+    },
+    {
+      "path": "scripts/data_preparation/RoadGuard_B5_prepare_norway_dev.py",
+      "bytes": 17438,
+      "sha256": "4ce3812296c8bca24dfa49e032ca6fcb39d46f5b0b7b0f2321fe319476b71928",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter, defaultdict",
+        "import csv",
+        "import hashlib",
+        "from io import BytesIO",
+        "import json",
+        "import math",
+        "from pathlib import Path, PurePosixPath",
+        "import random",
+        "import re",
+        "import shutil",
+        "from zipfile import ZipFile",
+        "import xml.etree.ElementTree as ET",
+        "from PIL import Image"
+      ],
+      "path_assignments": [],
+      "sha256_after": "4ce3812296c8bca24dfa49e032ca6fcb39d46f5b0b7b0f2321fe319476b71928"
+    },
+    {
+      "path": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "bytes": 14717,
+      "sha256": "d14524f6755fdac7da80483396f7c10fbaacae355b1a87addbd0564f3fd06455",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter, defaultdict",
+        "import csv",
+        "import hashlib",
+        "from io import BytesIO",
+        "import json",
+        "import math",
+        "from pathlib import Path, PurePosixPath",
+        "import re",
+        "import shutil",
+        "from zipfile import ZipFile, BadZipFile",
+        "import xml.etree.ElementTree as ET",
+        "from PIL import Image, UnidentifiedImageError"
+      ],
+      "path_assignments": [
+        "REPORT_FILES = ('summary.json', 'near_heldout_candidates.csv', 'exact_cross_matches.csv')"
+      ],
+      "sha256_after": "d14524f6755fdac7da80483396f7c10fbaacae355b1a87addbd0564f3fd06455"
+    },
+    {
+      "path": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "bytes": 16546,
+      "sha256": "e722aaf04e8eed1495c3ddda0a4eded7aa301de3151c68ee200595b12fdffa8c",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter, defaultdict",
+        "import csv",
+        "import hashlib",
+        "from io import BytesIO",
+        "import json",
+        "import math",
+        "from pathlib import Path, PurePosixPath",
+        "import re",
+        "import shutil",
+        "from zipfile import ZipFile, BadZipFile",
+        "import xml.etree.ElementTree as ET",
+        "from PIL import Image, UnidentifiedImageError"
+      ],
+      "path_assignments": [
+        "REPORT_FILES = ('summary.json', 'near_heldout_candidates.csv', 'exact_cross_matches.csv', 'internal_us_exact_duplicates.csv')"
+      ],
+      "sha256_after": "e722aaf04e8eed1495c3ddda0a4eded7aa301de3151c68ee200595b12fdffa8c"
+    },
+    {
+      "path": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "bytes": 19967,
+      "sha256": "5b47bd731c3643575b0a696635e75c97960869eb8fb8b705a8129d658c6849f6",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter, defaultdict",
+        "import csv",
+        "import hashlib",
+        "from io import BytesIO",
+        "import json",
+        "import math",
+        "from pathlib import Path, PurePosixPath",
+        "import re",
+        "import shutil",
+        "from zipfile import ZipFile, BadZipFile",
+        "import xml.etree.ElementTree as ET",
+        "from PIL import Image, UnidentifiedImageError"
+      ],
+      "path_assignments": [
+        "REPORT_FILES = ('summary.json', 'near_heldout_candidates.csv', 'exact_cross_matches.csv', 'internal_us_exact_duplicates.csv', 'b5_us_export_manifest.csv')"
+      ],
+      "sha256_after": "5b47bd731c3643575b0a696635e75c97960869eb8fb8b705a8129d658c6849f6"
+    },
+    {
+      "path": "scripts/data_preparation/RoadGuard_prepare_B5_inspect.py",
+      "bytes": 9288,
+      "sha256": "b3a993d3b2b5a4591697bb4f0090cd300125e44043cdea3ff53813882312a4cd",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "import csv",
+        "import hashlib",
+        "import io",
+        "import json",
+        "from pathlib import Path",
+        "import re",
+        "from zipfile import BadZipFile, ZipFile"
+      ],
+      "path_assignments": [],
+      "sha256_after": "1acaf55a5b37c7b5b22b39eab614ea11ba5e99c81c0ed954ff38e2533928a7c6"
+    },
+    {
+      "path": "scripts/kaggle/RoadGuard_B5_package_kaggle.py",
+      "bytes": 5775,
+      "sha256": "c2f5333dd64deb88a0baa82f6486c85a8694cb88bdbb67c99d6e947fd8fe240a",
+      "same_as_HEAD_root_normalized": true,
+      "top_level_imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "from collections import Counter",
+        "import hashlib",
+        "from pathlib import Path",
+        "import shutil",
+        "import sys",
+        "from zipfile import ZipFile, ZIP_STORED",
+        "import json"
+      ],
+      "path_assignments": [],
+      "sha256_after": "c2f5333dd64deb88a0baa82f6486c85a8694cb88bdbb67c99d6e947fd8fe240a"
+    },
+    {
+      "path": "scripts/analysis/china_motorbike/run_audit.py",
+      "bytes": 12695,
+      "sha256": "0c5383846722f49204d80fc0d729031b14a9c6ce418c374f213bc77b9b1fb30d",
+      "same_as_HEAD_root_normalized": null,
+      "top_level_imports": [
+        "from collections import Counter, defaultdict",
+        "import hashlib",
+        "import json",
+        "from pathlib import Path, PurePosixPath",
+        "import random",
+        "import shutil",
+        "import sys",
+        "import xml.etree.ElementTree as ET",
+        "import zipfile",
+        "from PIL import Image, ImageDraw, ImageFont",
+        "from src.data import audit as audit_module",
+        "from src.data.build_manifest import collect_manifest, near_pairs, write_csv, MANIFEST_FIELDS, NEAR_FIELDS",
+        "from src.data.prepare_yolo import inside, read_csv, sha, similarity_components",
+        "from src.analysis.domain_shift import geometry, quantile",
+        "from src.analysis import visual_review"
+      ],
+      "path_assignments": [
+        "REPO = Path.cwd().resolve()",
+        "WORK = Path(__file__).resolve().parent",
+        "ARCHIVE = Path('C:\\\\RoadGuard-Datasets\\\\RDD2022_released_through_CRDDC2022\\\\RDD2022\\\\China_MotorBike.zip')",
+        "ROOT = WORK / 'extracted'"
+      ],
+      "sha256_after": "76b6f3947df0781d837c47a71e76744acfb5f15de67eb2ac2f3c921c19a5644a"
+    },
+    {
+      "path": "scripts/analysis/china_motorbike/visual_check.py",
+      "bytes": 5646,
+      "sha256": "44d4a64854a0eb750d7c1918af0c6fd2664dc5bdd460beae22bbce7f39bc6fa9",
+      "same_as_HEAD_root_normalized": null,
+      "top_level_imports": [
+        "import json",
+        "from pathlib import Path",
+        "import random",
+        "import sys",
+        "import xml.etree.ElementTree as ET",
+        "from PIL import Image, ImageDraw, ImageFont",
+        "from src.data.audit import CLASSES, box_error, coordinates, dimensions",
+        "from src.data.prepare_yolo import inside, read_csv, sha",
+        "from src.data.build_manifest import write_csv",
+        "from src.analysis.visual_review import thumbnail_pair, COLORS"
+      ],
+      "path_assignments": [
+        "REPO = Path.cwd().resolve()",
+        "WORK = Path(__file__).resolve().parent",
+        "ROOT = WORK / 'extracted'"
+      ],
+      "sha256_after": "346de842e597eac0e6dd6e5e8c56a4cabb829c33ed2aa576763dcf634d2db7fc"
+    }
+  ],
+  "validations": {
+    "historical_output_guards_passed": 2,
+    "syntax_scripts": 11,
+    "passive_imports": 22,
+    "import_cwds": [
+      "repository root",
+      "scripts/analysis"
+    ],
+    "guarded_no_filesystem_writes_or_network": true,
+    "nine_moved_script_logic_unchanged": 9,
+    "China_paths_resolve": true,
+    "synthetic_China_only_scope_and_historical_path_prefix": "PASS",
+    "country_registry_preserved": {
+      "india": "India",
+      "japan": "Japan",
+      "czech": "Czech"
+    },
+    "scientific_processing_executed": false,
+    "main_guard_checks_only": true
+  },
+  "help_checks": [
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B5_Norway_visual_review.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_norway_dev.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_prepare_B5_inspect.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    },
+    {
+      "script": "scripts/kaggle/RoadGuard_B5_package_kaggle.py",
+      "help_exit_code": 0,
+      "help_contains_usage": true,
+      "stderr": ""
+    }
+  ],
+  "relative_default_paths": [
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review.py",
+      "argument": "--dataset",
+      "default": "data/processed/roadguard_tests_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review.py",
+      "argument": "--analysis",
+      "default": "reports/analysis/B2_B4_error_audit_test_id_v3",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review.py",
+      "argument": "--output",
+      "default": "reports/analysis/B2_B4_visual_review_test_id_v1",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "argument": "--dataset",
+      "default": "data/processed/roadguard_tests_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "argument": "--analysis",
+      "default": "reports/analysis/B2_B4_error_audit_test_id_v3",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "argument": "--archive",
+      "default": "artifacts/ZIP/RoadGuard_B2_B4_TestID_Final_Results.zip",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py",
+      "argument": "--output",
+      "default": "reports/analysis/B2_B4_visual_review_test_id_v2",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B5_Norway_visual_review.py",
+      "argument": "--analysis",
+      "default": "reports/analysis/B5_control_norway_dev_v1/norway_errors_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B5_Norway_visual_review.py",
+      "argument": "--images",
+      "default": "data/processed/roadguard_b5_norway_dev_v1/images/val",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/analysis/RoadGuard_B5_Norway_visual_review.py",
+      "argument": "--output",
+      "default": "reports/analysis/B5_control_norway_dev_v1/norway_visual_review_v1",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "argument": "--historical-manifest",
+      "default": "reports/data_preparation/manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "argument": "--split-manifest",
+      "default": "reports/data_preparation/split_manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "argument": "--legacy",
+      "default": "data/processed/roadguard_tests_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "argument": "--report",
+      "default": "reports/data_preparation/b5_us_check_v1",
+      "exists": false,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us.py",
+      "argument": "--output",
+      "default": "data/processed/roadguard_b5_us_v1",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "argument": "--historical-manifest",
+      "default": "reports/data_preparation/manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "argument": "--split-manifest",
+      "default": "reports/data_preparation/split_manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "argument": "--legacy",
+      "default": "data/processed/roadguard_tests_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "argument": "--report",
+      "default": "reports/data_preparation/b5_us_check_v1",
+      "exists": false,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py",
+      "argument": "--output",
+      "default": "data/processed/roadguard_b5_us_v1",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "argument": "--historical-manifest",
+      "default": "reports/data_preparation/manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "argument": "--split-manifest",
+      "default": "reports/data_preparation/split_manifest.csv",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "argument": "--legacy",
+      "default": "data/processed/roadguard_tests_v1",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "argument": "--report",
+      "default": "reports/data_preparation/b5_us_check_v1",
+      "exists": false,
+      "role": "output"
+    },
+    {
+      "script": "scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py",
+      "argument": "--output",
+      "default": "data/processed/roadguard_b5_us_v1",
+      "exists": true,
+      "role": "output"
+    },
+    {
+      "script": "scripts/kaggle/RoadGuard_B5_package_kaggle.py",
+      "argument": "--project",
+      "default": ".",
+      "exists": true,
+      "role": "input"
+    },
+    {
+      "script": "scripts/kaggle/RoadGuard_B5_package_kaggle.py",
+      "argument": "--output",
+      "default": "C:\\RoadGuard-Datasets\\RoadGuard_B5_Kaggle_Data_v1.zip",
+      "exists": true,
+      "role": "output"
+    }
+  ],
+  "tests": {
+    "audit": {
+      "passed": 27,
+      "exit_code": 0
+    },
+    "manifest": {
+      "passed": 14,
+      "exit_code": 0
+    },
+    "total_passed": 41,
+    "initial_attempt": "Sandbox WinError 5 for temporary test directories; rerun with approved permissions passed."
+  },
+  "china_integrity": {
+    "manifest_rows": 1977,
+    "raw_files_checked": 3954,
+    "archive_members_checked": 3954,
+    "missing": [],
+    "mismatch": [],
+    "archive_sha256": "2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274",
+    "archive_sha_matches_history": true,
+    "archive_crc_bad_member": null,
+    "extra_raw_files": [],
+    "raw_total_bytes": 154458628,
+    "manifest_historical_sha256": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "manifest_current_sha256": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "manifest_matches_independent_B4_history": true,
+    "annotation_counts_from_historical_manifest": {
+      "D00": 2678,
+      "D10": 1096,
+      "D20": 641,
+      "D40": 235
+    },
+    "categories_from_historical_manifest": {
+      "mixed": 180,
+      "target_only": 1754,
+      "non_target_only": 43
+    },
+    "historical_protected_inputs": {
+      "matched": 931,
+      "missing": [],
+      "different": []
+    }
+  },
+  "historical_scope": {
+    "reports/eda/summary.json": {
+      "sha256": "4f327eb19aac531f11269efd256a9aae12dd6ee121f991dc05edacdf035599b6",
+      "countries": [
+        "Czech",
+        "India",
+        "Japan"
+      ],
+      "image_count": 21041,
+      "input_paths": [
+        "data\\raw\\RDD2022"
+      ]
+    },
+    "reports/data_preparation/summary.json": {
+      "sha256": "e1d5fdfcf6687b0dd32ed199dc409b17ef3c66de7cda055ee42dcd5848120a98",
+      "countries": [
+        "Czech",
+        "India",
+        "Japan"
+      ],
+      "image_count": 21041,
+      "input_paths": null
+    },
+    "reports/data_preparation/yolo_preparation_summary.json": {
+      "sha256": "c67cf054b591810a53e7fb5913c058aee08753161fc22e4ae59480d764c91d36",
+      "countries": [],
+      "image_count": null,
+      "input_paths": null
+    },
+    "reports/data_preparation/manifest.csv": {
+      "rows": 21041,
+      "countries": {
+        "Czech": 2829,
+        "India": 7706,
+        "Japan": 10506
+      },
+      "sha256": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8"
+    },
+    "reports/data_preparation/split_manifest.csv": {
+      "rows": 18667,
+      "countries": {
+        "Czech": 2829,
+        "India": 7144,
+        "Japan": 8694
+      },
+      "sha256": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d"
+    }
+  },
+  "current_raw_inventory": {
+    "China_MotorBike": 1977,
+    "Czech": 2829,
+    "India": 7706,
+    "Japan": 10506
+  },
+  "protections": {
+    "historical_China_report_files_unchanged": 15,
+    "README_SHA256": "641cc674964a4f03dfab480670c7278e9be8953e290d2c5b91e3ac60cacbf20f",
+    "gitignore_SHA256": "85ff6f7dda5a2855c0f85fd98f42365fdb605d7772963ba0602daba85d666d73",
+    "preexisting_tracked_diff_blob_before": "edf0aa8cb845c16552bb5cc280dc19eda99bf6b8",
+    "tracked_diff_excluding_only_intentional_B4_consumer_fix_after": "edf0aa8cb845c16552bb5cc280dc19eda99bf6b8",
+    "scientific_dataset_or_model_writes": false,
+    "service_interruption": false,
+    "git_add_commit_push": false
+  },
+  "tmp_inventory_report": "integrity_and_tmp_inventory.json",
+  "tmp_summary": {
+    "files": 183,
+    "bytes": 95210081,
+    "files_with_identical_report_copy": 0,
+    "classification_counts": {
+      "historical_frontend_test_or_baseline_evidence": 8,
+      "image_orientation_visual_test_evidence": 1,
+      "academic_report_reproduction_script_or_config": 4,
+      "academic_report_build_or_visual_review": 18,
+      "local_tooling_or_cache_not_scientific_evidence": 142,
+      "scientific_provenance_or_diagnostic_preserve": 10
+    }
+  },
+  "tmp_archive_copies": {
+    "archive_exists": true,
+    "matched_tmp_files": [
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/diagnostic_2_7B2.md",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/errors_B2_32.csv",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/error_summary_32.csv",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/visual_errors_Czech.png",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/visual_errors_ID.png",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_visual_diagnostic/inference_run.json",
+      "tmp/phase_2_7C_20261118/extracted/roadguard_B2_visual_diagnostic/predictions_B2_32.csv"
+    ],
+    "mismatches": [],
+    "archive_members": 7
+  },
+  "classification_proposal": [
+    {
+      "items": "8 historical frontend test/baseline JSON files",
+      "suggested_location": "reports/application/asphalt_horizon/ or frontend/reports/scientific_ui/, preserving failed historical runs as history",
+      "action_performed": "none"
+    },
+    {
+      "items": "tmp/yolo_exif_review.jpg",
+      "suggested_location": "local frontend/reports/scientific_ui/exif/ evidence with provenance and SHA; not automatically staged in Git",
+      "action_performed": "none"
+    },
+    {
+      "items": "tmp/phase_2_7C_20261118/ (10 files)",
+      "suggested_location": "reports/domain_shift/provenance_2_7C/ for the verifier and provenance; seven extracted results already match the permanent original artifact ZIP",
+      "action_performed": "none"
+    },
+    {
+      "items": "4 PDF reproduction scripts/config + 18 build/review files",
+      "suggested_location": "docs/suivi_01_2026-11-11/ for stable source utilities; a versioned report export/review directory for useful outputs; auxiliary files remain temporary",
+      "action_performed": "none"
+    },
+    {
+      "items": "142 local PDF tooling/cache files",
+      "suggested_location": "keep as local tooling/cache; not scientific evidence; do not move or delete in this mission",
+      "action_performed": "none"
+    }
+  ],
+  "old_reference_policy": {
+    "active_code_old_China_path_matches": 0,
+    "corrected_consumer": "reports/experiments/B4_country_audit/audit_b4.py:205",
+    "historical_MD_and_JSON_unchanged": true,
+    "historical_document_commands_broken": [
+      "reports/experiments/B3_multisource/feasibility_China_MotorBike.md:146",
+      "reports/experiments/B3_multisource/feasibility_China_MotorBike.md:147"
+    ],
+    "shared_root_scope_commands_to_review": [
+      "README.md:411-412",
+      "docs/mi_parcours/GABARIT_RAPPORT_MIPARCOURS_RoadGuard-OOD_REMPLI.md:62",
+      "docs/suivi_01_2026-11-11/PLAN_ORAL_15_MIN.md:44"
+    ]
+  },
+  "limitations": [
+    "No scientific audit, training, inference, benchmark or dataset reconstruction was executed.",
+    "Image integrity checked as exact bytes/hashes against the historical manifest and archive; no new image decoding audit.",
+    "No independent historical SHA found for every moved China report; manifest checked against B4 before/after provenance, and all 15 China report files were hash-preserved during this mission.",
+    "Generic discovery traverses all raw-country folders. COUNTRIES labels known countries but is not an input filter. Existing frozen historical CSV/JSON remain unchanged.",
+    "Historical --input data/raw/RDD2022 commands must not be reused as three-country historical reproductions. Audit supports three explicit inputs; manifest accepts one root and needs a separately authorized scope strategy before any historical rebuild.",
+    "Absolute external archive path remains Windows-specific and was verified present; it was not changed for portability.",
+    "Full scientific-producing mains intentionally not executed. China mains now fail closed when historical outputs are present."
+  ],
+  "commands_executed": [
+    ".venv/Scripts/python.exe -B -m unittest discover -s tests -p test_audit.py -v",
+    ".venv/Scripts/python.exe -B -m unittest discover -s tests -p test_build_manifest.py -v",
+    "compile/ast of 11 moved scripts plus the B4 consumer; read-only runpy imports of 11 scripts from two CWDs; guarded synthetic China path test; two historical-output guards; nine --help invocations",
+    "SHA-256 / ZIP CRC / archive member hash verification only",
+    "git status --porcelain=v1; git diff --check; git diff --binary; git diff --cached --name-only; git rev-parse HEAD"
+  ],
+  "git": {
+    "branch": "main",
+    "status_before": [
+      " M README.md",
+      " D RoadGuard_B2_B4_visual_review.py",
+      " D RoadGuard_B2_B4_visual_review_v2.py",
+      " D RoadGuard_B5_Norway_visual_review.py",
+      " D RoadGuard_B5_package_kaggle.py",
+      " D RoadGuard_B5_prepare_norway_dev.py",
+      " D RoadGuard_B5_prepare_us.py",
+      " D RoadGuard_B5_prepare_us_v2.py",
+      " D RoadGuard_B5_prepare_us_v3.py",
+      " D RoadGuard_prepare_B5_inspect.py",
+      " M frontend/index.html",
+      " M frontend/src/App.jsx",
+      " M frontend/src/B4History.test.jsx",
+      " M frontend/src/Dashboard.test.jsx",
+      " M frontend/src/InteractionV3.test.jsx",
+      " M frontend/src/Navigation.test.jsx",
+      " M frontend/src/PremiumV4.test.jsx",
+      " M frontend/src/components/AnimatedRoadHero.css",
+      " M frontend/src/components/AnimatedRoadHero.jsx",
+      " M frontend/src/components/AnimatedRoadHero.test.jsx",
+      " M frontend/src/components/ConsoleViews.jsx",
+      " M frontend/src/components/LearningChart.jsx",
+      " M frontend/src/components/ModelComparison.jsx",
+      " M frontend/src/components/ModelPanel.jsx",
+      " M frontend/src/components/Sidebar.jsx",
+      " M frontend/src/components/SourceDetails.jsx",
+      " M frontend/src/components/charts.jsx",
+      " M frontend/src/components/ui.jsx",
+      " M frontend/src/data/experiments.json",
+      " M frontend/src/data/learning-history.json",
+      " M frontend/src/main.jsx",
+      " M frontend/src/navigation.js",
+      " M frontend/src/pages/About.jsx",
+      " M frontend/src/pages/Dashboard.jsx",
+      " M frontend/src/pages/Experiments.jsx",
+      " M frontend/src/pages/Help.jsx",
+      " M frontend/src/pages/Model.jsx",
+      " M frontend/src/presentation.js",
+      " M src/api/config.py",
+      " M src/api/onnx_engine.py",
+      " M src/mlops/b4_history.py",
+      "?? artifacts/",
+      "?? docs/label_map.pbtxt",
+      "?? docs/mlflow_unification.md",
+      "?? docs/suivi_01_2026-11-11/main.tex",
+      "?? docs/suivi_01_2026-11-11/references.bib",
+      "?? frontend/reports/",
+      "?? frontend/scripts/check-integration.mjs",
+      "?? frontend/scripts/create-brand.mjs",
+      "?? frontend/scripts/create-premium-brand.mjs",
+      "?? frontend/scripts/export-experiments.mjs",
+      "?? frontend/scripts/export-learning-history.mjs",
+      "?? frontend/src/AboutLayout.test.jsx",
+      "?? frontend/src/AsphaltHorizon.test.jsx",
+      "?? frontend/src/DataAudit.test.jsx",
+      "?? frontend/src/ExperimentsLayout.test.jsx",
+      "?? frontend/src/GeneralizationLayout.test.jsx",
+      "?? frontend/src/HelpLayout.test.jsx",
+      "?? frontend/src/ModelLayout.test.jsx",
+      "?? frontend/src/components/ThemeToggle.jsx",
+      "?? frontend/src/components/roadHeroCanvas.js",
+      "?? frontend/src/components/roadHeroCanvas.test.js",
+      "?? frontend/src/theme.css",
+      "?? frontend/src/theme.js",
+      "?? frontend/src/theme.test.jsx",
+      "?? notebook/",
+      "?? reports/application/asphalt_horizon/",
+      "?? reports/application/b2_vs_b5_dg_onnx_v1/",
+      "?? reports/application/b5_dg_onnx_api_validation_v1/",
+      "?? reports/application/b5_dg_onnx_parity_v1/",
+      "?? reports/application/registry_deployment_fix/",
+      "?? reports/application/registry_promotion_v2/",
+      "?? reports/audit/",
+      "?? reports/b2_fulltrain/manifest.csv",
+      "?? reports/data_preparation/manifest.csv",
+      "?? reports/data_preparation/split_manifest.csv",
+      "?? reports/data_preparation/train_id.csv",
+      "?? reports/experiments/B3_multisource/manifest_B3.csv",
+      "?? reports/experiments/B4_country_audit/evidence/image_metadata.csv",
+      "?? reports/experiments/B4_yolo11s/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v2/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v3/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/mlflow_final_import_v3/",
+      "?? reports/mlflow_unification/",
+      "?? scripts/",
+      "?? src/mlops/unify_history.py",
+      "?? tests/test_b5_dg_onnx.py",
+      "?? tests_mlflow/test_unify_history.py",
+      "?? tmp/"
+    ],
+    "status_after": [
+      " M README.md",
+      " D RoadGuard_B2_B4_visual_review.py",
+      " D RoadGuard_B2_B4_visual_review_v2.py",
+      " D RoadGuard_B5_Norway_visual_review.py",
+      " D RoadGuard_B5_package_kaggle.py",
+      " D RoadGuard_B5_prepare_norway_dev.py",
+      " D RoadGuard_B5_prepare_us.py",
+      " D RoadGuard_B5_prepare_us_v2.py",
+      " D RoadGuard_B5_prepare_us_v3.py",
+      " D RoadGuard_prepare_B5_inspect.py",
+      " M frontend/index.html",
+      " M frontend/src/App.jsx",
+      " M frontend/src/B4History.test.jsx",
+      " M frontend/src/Dashboard.test.jsx",
+      " M frontend/src/InteractionV3.test.jsx",
+      " M frontend/src/Navigation.test.jsx",
+      " M frontend/src/PremiumV4.test.jsx",
+      " M frontend/src/components/AnimatedRoadHero.css",
+      " M frontend/src/components/AnimatedRoadHero.jsx",
+      " M frontend/src/components/AnimatedRoadHero.test.jsx",
+      " M frontend/src/components/ConsoleViews.jsx",
+      " M frontend/src/components/LearningChart.jsx",
+      " M frontend/src/components/ModelComparison.jsx",
+      " M frontend/src/components/ModelPanel.jsx",
+      " M frontend/src/components/Sidebar.jsx",
+      " M frontend/src/components/SourceDetails.jsx",
+      " M frontend/src/components/charts.jsx",
+      " M frontend/src/components/ui.jsx",
+      " M frontend/src/data/experiments.json",
+      " M frontend/src/data/learning-history.json",
+      " M frontend/src/main.jsx",
+      " M frontend/src/navigation.js",
+      " M frontend/src/pages/About.jsx",
+      " M frontend/src/pages/Dashboard.jsx",
+      " M frontend/src/pages/Experiments.jsx",
+      " M frontend/src/pages/Help.jsx",
+      " M frontend/src/pages/Model.jsx",
+      " M frontend/src/presentation.js",
+      " M reports/experiments/B4_country_audit/audit_b4.py",
+      " M src/api/config.py",
+      " M src/api/onnx_engine.py",
+      " M src/mlops/b4_history.py",
+      "?? artifacts/",
+      "?? docs/label_map.pbtxt",
+      "?? docs/mlflow_unification.md",
+      "?? docs/suivi_01_2026-11-11/main.tex",
+      "?? docs/suivi_01_2026-11-11/references.bib",
+      "?? frontend/reports/",
+      "?? frontend/scripts/check-integration.mjs",
+      "?? frontend/scripts/create-brand.mjs",
+      "?? frontend/scripts/create-premium-brand.mjs",
+      "?? frontend/scripts/export-experiments.mjs",
+      "?? frontend/scripts/export-learning-history.mjs",
+      "?? frontend/src/AboutLayout.test.jsx",
+      "?? frontend/src/AsphaltHorizon.test.jsx",
+      "?? frontend/src/DataAudit.test.jsx",
+      "?? frontend/src/ExperimentsLayout.test.jsx",
+      "?? frontend/src/GeneralizationLayout.test.jsx",
+      "?? frontend/src/HelpLayout.test.jsx",
+      "?? frontend/src/ModelLayout.test.jsx",
+      "?? frontend/src/components/ThemeToggle.jsx",
+      "?? frontend/src/components/roadHeroCanvas.js",
+      "?? frontend/src/components/roadHeroCanvas.test.js",
+      "?? frontend/src/theme.css",
+      "?? frontend/src/theme.js",
+      "?? frontend/src/theme.test.jsx",
+      "?? notebook/",
+      "?? reports/application/asphalt_horizon/",
+      "?? reports/application/b2_vs_b5_dg_onnx_v1/",
+      "?? reports/application/b5_dg_onnx_api_validation_v1/",
+      "?? reports/application/b5_dg_onnx_parity_v1/",
+      "?? reports/application/registry_deployment_fix/",
+      "?? reports/application/registry_promotion_v2/",
+      "?? reports/audit/",
+      "?? reports/b2_fulltrain/manifest.csv",
+      "?? reports/data_preparation/manifest.csv",
+      "?? reports/data_preparation/split_manifest.csv",
+      "?? reports/data_preparation/train_id.csv",
+      "?? reports/experiments/B3_multisource/manifest_B3.csv",
+      "?? reports/experiments/B4_country_audit/evidence/image_metadata.csv",
+      "?? reports/experiments/B4_yolo11s/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v2/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/experiments/B4_yolo11s/runtime_fix_v3/kaggle_toolkit/b2_manifest.csv",
+      "?? reports/mlflow_final_import_v3/",
+      "?? reports/mlflow_unification/",
+      "?? reports/repository_reorganization/",
+      "?? scripts/",
+      "?? src/mlops/unify_history.py",
+      "?? tests/test_b5_dg_onnx.py",
+      "?? tests_mlflow/test_unify_history.py",
+      "?? tmp/"
+    ],
+    "new_status_entries": [
+      " M reports/experiments/B4_country_audit/audit_b4.py",
+      "?? reports/repository_reorganization/"
+    ],
+    "removed_preexisting_status_entries": [],
+    "staged_changes_at_final_check": false
+  }
+}

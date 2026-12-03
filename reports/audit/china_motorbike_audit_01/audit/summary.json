@@ -1,0 +1,2812 @@
+{
+  "image_count": 1977,
+  "xml_count": 1977,
+  "parsed_xml_count": 1977,
+  "object_count": 4927,
+  "empty_xml_count": 0,
+  "valid_box_count": 4927,
+  "invalid_box_count": 0,
+  "unknown_class_count": 277,
+  "matched_pair_count": 1977,
+  "missing_image_count": 0,
+  "missing_annotation_count": 0,
+  "ambiguous_association_count": 0,
+  "image_decode_attempted": 1977,
+  "image_decode_succeeded": 1977,
+  "image_decode_failed": 0,
+  "instances_per_class": {
+    "D00": 2678,
+    "D10": 1096,
+    "D20": 641,
+    "D40": 235
+  },
+  "valid_boxes_per_class": {
+    "D00": 2678,
+    "D10": 1096,
+    "D20": 641,
+    "D40": 235
+  },
+  "unknown_class_counts": {
+    "Repair": 277
+  },
+  "input_paths": [
+    "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted"
+  ],
+  "image_integrity_checked": true,
+  "box_convention_name": "rdd2022",
+  "box_convention": "Integer coordinates with observed RDD2022 bounds: 0 <= xmin < xmax <= width; 0 <= ymin < ymax <= height. Positive integer XML width and height are required. Statistics use geometric spans (xmax-xmin, ymax-ymin), not pixel counts. Pixel endpoint inclusivity cannot be inferred from these bounds alone.",
+  "countries": {
+    "China_MotorBike": {
+      "image_count": 1977,
+      "xml_count": 1977,
+      "parsed_xml_count": 1977,
+      "object_count": 4927,
+      "empty_xml_count": 0,
+      "valid_box_count": 4927,
+      "invalid_box_count": 0,
+      "unknown_class_count": 277,
+      "matched_pair_count": 1977,
+      "missing_image_count": 0,
+      "missing_annotation_count": 0,
+      "ambiguous_association_count": 0,
+      "image_decode_attempted": 1977,
+      "image_decode_succeeded": 1977,
+      "image_decode_failed": 0,
+      "instances_per_class": {
+        "D00": 2678,
+        "D10": 1096,
+        "D20": 641,
+        "D40": 235
+      },
+      "valid_boxes_per_class": {
+        "D00": 2678,
+        "D10": 1096,
+        "D20": 641,
+        "D40": 235
+      },
+      "unknown_class_counts": {
+        "Repair": 277
+      },
+      "dimension_statistics": {
+        "image_width": {
+          "count": 1977,
+          "min": 512,
+          "max": 512,
+          "mean": 512.0,
+          "median": 512
+        },
+        "image_height": {
+          "count": 1977,
+          "min": 512,
+          "max": 512,
+          "mean": 512.0,
+          "median": 512
+        },
+        "image_aspect_ratio": {
+          "count": 1977,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "box_width": {
+          "count": 4927,
+          "min": 4,
+          "max": 511,
+          "mean": 153.29815303430078,
+          "median": 101
+        },
+        "box_height": {
+          "count": 4927,
+          "min": 6,
+          "max": 511,
+          "mean": 169.11873350923483,
+          "median": 107
+        },
+        "box_area": {
+          "count": 4927,
+          "min": 54,
+          "max": 235571,
+          "mean": 25828.64684392125,
+          "median": 11679
+        },
+        "box_aspect_ratio": {
+          "count": 4927,
+          "min": 0.02072538860103627,
+          "max": 21.692307692307693,
+          "mean": 2.182015245253856,
+          "median": 0.8398169336384439
+        },
+        "box_relative_area": {
+          "count": 4927,
+          "min": 0.00020599365234375,
+          "max": 0.8986320495605469,
+          "mean": 0.09852846849030018,
+          "median": 0.044551849365234375
+        }
+      },
+      "box_statistics_per_class": {
+        "D00": {
+          "box_width": {
+            "count": 2678,
+            "min": 4,
+            "max": 511,
+            "mean": 82.58364451082898,
+            "median": 60.0
+          },
+          "box_height": {
+            "count": 2678,
+            "min": 14,
+            "max": 511,
+            "mean": 221.38648244958924,
+            "median": 170.0
+          },
+          "box_area": {
+            "count": 2678,
+            "min": 90,
+            "max": 162434,
+            "mean": 19781.566094100075,
+            "median": 11562.0
+          },
+          "box_aspect_ratio": {
+            "count": 2678,
+            "min": 0.02072538860103627,
+            "max": 12.571428571428571,
+            "mean": 0.6040088269327134,
+            "median": 0.3378997571648844
+          },
+          "box_relative_area": {
+            "count": 2678,
+            "min": 0.00034332275390625,
+            "max": 0.6196365356445312,
+            "mean": 0.07546068608894377,
+            "median": 0.04410552978515625
+          }
+        },
+        "D10": {
+          "box_width": {
+            "count": 1096,
+            "min": 13,
+            "max": 511,
+            "mean": 258.99361313868616,
+            "median": 213.0
+          },
+          "box_height": {
+            "count": 1096,
+            "min": 6,
+            "max": 204,
+            "mean": 42.04744525547445,
+            "median": 34.5
+          },
+          "box_area": {
+            "count": 1096,
+            "min": 228,
+            "max": 88740,
+            "mean": 13745.877737226278,
+            "median": 7045.5
+          },
+          "box_aspect_ratio": {
+            "count": 1096,
+            "min": 0.20634920634920634,
+            "max": 21.692307692307693,
+            "mean": 6.778870261936103,
+            "median": 6.0
+          },
+          "box_relative_area": {
+            "count": 1096,
+            "min": 0.0008697509765625,
+            "max": 0.3385162353515625,
+            "mean": 0.05243636221781264,
+            "median": 0.026876449584960938
+          }
+        },
+        "D20": {
+          "box_width": {
+            "count": 641,
+            "min": 18,
+            "max": 511,
+            "mean": 265.98595943837756,
+            "median": 243
+          },
+          "box_height": {
+            "count": 641,
+            "min": 21,
+            "max": 510,
+            "mean": 195.58034321372855,
+            "median": 177
+          },
+          "box_area": {
+            "count": 641,
+            "min": 378,
+            "max": 235571,
+            "mean": 60975.424336973476,
+            "median": 45067
+          },
+          "box_aspect_ratio": {
+            "count": 641,
+            "min": 0.23488372093023255,
+            "max": 9.826923076923077,
+            "mean": 1.6299206309042753,
+            "median": 1.356164383561644
+          },
+          "box_relative_area": {
+            "count": 641,
+            "min": 0.00144195556640625,
+            "max": 0.8986320495605469,
+            "mean": 0.2326027844885768,
+            "median": 0.17191696166992188
+          }
+        },
+        "D40": {
+          "box_width": {
+            "count": 235,
+            "min": 6,
+            "max": 110,
+            "mean": 29.53191489361702,
+            "median": 21
+          },
+          "box_height": {
+            "count": 235,
+            "min": 8,
+            "max": 407,
+            "mean": 55.297872340425535,
+            "median": 25
+          },
+          "box_area": {
+            "count": 235,
+            "min": 54,
+            "max": 37037,
+            "mean": 3115.6510638297873,
+            "median": 560
+          },
+          "box_aspect_ratio": {
+            "count": 235,
+            "min": 0.18858560794044665,
+            "max": 2.6666666666666665,
+            "mean": 0.8104166266158197,
+            "median": 0.7391304347826086
+          },
+          "box_relative_area": {
+            "count": 235,
+            "min": 0.00020599365234375,
+            "max": 0.14128494262695312,
+            "mean": 0.011885265593833112,
+            "median": 0.00213623046875
+          }
+        }
+      },
+      "anomaly_counts": {
+        "xml_errors": 0,
+        "unknown_classes": 277,
+        "invalid_boxes": 0,
+        "scan_errors": 0,
+        "invalid_dimensions": 0,
+        "filename_errors": 0,
+        "image_decode_errors": 0,
+        "image_dimension_mismatches": 0,
+        "ambiguous_associations": 0
+      }
+    }
+  },
+  "xml_errors": [],
+  "unknown_classes": [
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000004.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000007.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000015.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000025.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000025.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000025.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000040.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000051.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000051.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000064.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000070.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000071.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000073.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000078.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000091.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000107.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 8,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000109.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000127.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000132.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000138.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000142.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000151.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000183.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000188.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000190.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000195.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000199.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000203.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000203.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000206.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000210.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000220.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000234.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000263.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000268.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000276.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000296.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000298.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000312.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 8,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000319.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000322.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000329.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000332.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000334.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000334.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000334.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000336.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000343.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000357.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000357.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000357.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000366.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000366.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000369.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000393.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000393.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000393.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000394.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000395.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000397.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000397.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000402.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000405.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000406.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000412.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000419.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000422.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000422.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000422.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000434.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000442.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000442.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000448.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000469.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000473.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000495.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000504.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000524.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000542.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000553.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000563.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000567.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000579.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000582.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000584.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 8,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000619.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000629.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000645.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000645.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000645.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000647.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000647.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000648.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000691.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000707.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000736.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000755.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000783.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000790.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000801.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000815.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000819.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000819.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000819.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000834.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000856.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000863.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000882.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000899.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000902.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000905.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000920.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000923.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000931.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000931.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000936.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000951.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000954.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000957.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000971.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000976.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000983.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000990.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000998.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001001.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001001.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001016.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001033.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001038.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001040.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001041.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001043.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001043.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001044.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001047.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001050.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001059.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001061.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001067.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001067.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001068.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001073.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001075.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001077.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001090.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001096.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001096.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001107.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001108.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001120.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001126.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001139.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001152.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001204.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001223.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001231.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001233.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001233.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001233.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001241.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001246.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001257.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001259.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001281.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001281.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001311.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001317.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001340.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001346.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001346.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001352.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001372.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001372.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001385.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001394.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001395.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001395.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001400.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001419.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001422.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001424.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001424.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 11,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001436.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001441.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001441.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001441.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001459.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001459.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001459.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001460.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001466.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001468.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001470.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001479.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001491.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001496.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001497.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001506.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001506.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001511.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001513.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001513.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001513.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001521.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001521.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001521.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001532.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001533.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001535.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001537.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001546.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001550.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001555.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001563.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001563.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001571.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001572.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001572.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001572.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 9,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001587.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001607.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001610.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001611.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001628.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001631.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001633.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001635.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001644.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001654.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001655.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001656.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001662.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001665.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001684.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001684.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001690.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001704.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001709.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001709.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001709.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001723.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001735.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001737.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001737.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001737.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001739.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001739.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001739.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001740.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001747.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001765.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001815.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001822.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001834.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001834.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001842.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001844.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001853.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001860.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001885.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001887.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001887.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001888.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001905.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001906.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001909.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 7,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001910.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001911.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 4,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001913.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001915.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001917.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 6,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001959.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 3,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001959.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 5,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001964.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001965.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 2,
+      "class": "Repair"
+    },
+    {
+      "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_001974.xml",
+      "country": "China_MotorBike",
+      "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+      "split": "train",
+      "object_index": 1,
+      "class": "Repair"
+    }
+  ],
+  "invalid_boxes": [],
+  "scan_errors": [],
+  "invalid_dimensions": [],
+  "filename_errors": [],
+  "image_decode_errors": [],
+  "image_dimension_mismatches": [],
+  "ambiguous_associations": [],
+  "missing_associations": [],
+  "coordinate_evidence": {
+    "zero_min_boxes": 0,
+    "max_at_dimension_boxes": 1231,
+    "equal_edge_boxes": 0,
+    "examples": {
+      "max_at_dimension_boxes": [
+        {
+          "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+          "country": "China_MotorBike",
+          "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+          "split": "train",
+          "object_index": 1,
+          "class": "Repair",
+          "size": [
+            512,
+            512
+          ],
+          "coordinates": [
+            141,
+            64,
+            512,
+            512
+          ]
+        },
+        {
+          "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+          "country": "China_MotorBike",
+          "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+          "split": "train",
+          "object_index": 2,
+          "class": "D20",
+          "size": [
+            512,
+            512
+          ],
+          "coordinates": [
+            169,
+            1,
+            512,
+            180
+          ]
+        },
+        {
+          "path": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train\\annotations\\xmls\\China_MotorBike_000000.xml",
+          "country": "China_MotorBike",
+          "scope": "C:\\Users\\PC\\Documents\\ING5\\projet dp_mlops\\RoadGuard-OOD\\tmp\\china_motorbike_audit_01\\extracted\\China_MotorBike\\train",
+          "split": "train",
+          "object_index": 3,
+          "class": "D20",
+          "size": [
+            512,
+            512
+          ],
+          "coordinates": [
+            419,
+            180,
+            512,
+            295
+          ]
+        }
+      ]
+    }
+  },
+  "statistics_notes": "Image sizes are XML metadata, not decoded-image statistics. Box statistics exclude invalid boxes; all-class statistics include unknown labels. Known-class instance counts include invalid boxes. Empty XML has no objects. Pairing uses case-insensitive stems within a dataset scope; only unique 1:1 matches count.",
+  "image_verification": {
+    "requested": true,
+    "pillow_available": true,
+    "status": "completed",
+    "attempted": 1977,
+    "succeeded": 1977,
+    "failed": 0,
+    "method": "Pillow Image.open followed by load(), no image writes"
+  },
+  "dimension_statistics": {
+    "image_width": {
+      "count": 1977,
+      "min": 512,
+      "max": 512,
+      "mean": 512.0,
+      "median": 512
+    },
+    "image_height": {
+      "count": 1977,
+      "min": 512,
+      "max": 512,
+      "mean": 512.0,
+      "median": 512
+    },
+    "image_aspect_ratio": {
+      "count": 1977,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "median": 1.0
+    },
+    "box_width": {
+      "count": 4927,
+      "min": 4,
+      "max": 511,
+      "mean": 153.29815303430078,
+      "median": 101
+    },
+    "box_height": {
+      "count": 4927,
+      "min": 6,
+      "max": 511,
+      "mean": 169.11873350923483,
+      "median": 107
+    },
+    "box_area": {
+      "count": 4927,
+      "min": 54,
+      "max": 235571,
+      "mean": 25828.64684392125,
+      "median": 11679
+    },
+    "box_aspect_ratio": {
+      "count": 4927,
+      "min": 0.02072538860103627,
+      "max": 21.692307692307693,
+      "mean": 2.182015245253856,
+      "median": 0.8398169336384439
+    },
+    "box_relative_area": {
+      "count": 4927,
+      "min": 0.00020599365234375,
+      "max": 0.8986320495605469,
+      "mean": 0.09852846849030018,
+      "median": 0.044551849365234375
+    }
+  },
+  "box_statistics_per_class": {
+    "D00": {
+      "box_width": {
+        "count": 2678,
+        "min": 4,
+        "max": 511,
+        "mean": 82.58364451082898,
+        "median": 60.0
+      },
+      "box_height": {
+        "count": 2678,
+        "min": 14,
+        "max": 511,
+        "mean": 221.38648244958924,
+        "median": 170.0
+      },
+      "box_area": {
+        "count": 2678,
+        "min": 90,
+        "max": 162434,
+        "mean": 19781.566094100075,
+        "median": 11562.0
+      },
+      "box_aspect_ratio": {
+        "count": 2678,
+        "min": 0.02072538860103627,
+        "max": 12.571428571428571,
+        "mean": 0.6040088269327134,
+        "median": 0.3378997571648844
+      },
+      "box_relative_area": {
+        "count": 2678,
+        "min": 0.00034332275390625,
+        "max": 0.6196365356445312,
+        "mean": 0.07546068608894377,
+        "median": 0.04410552978515625
+      }
+    },
+    "D10": {
+      "box_width": {
+        "count": 1096,
+        "min": 13,
+        "max": 511,
+        "mean": 258.99361313868616,
+        "median": 213.0
+      },
+      "box_height": {
+        "count": 1096,
+        "min": 6,
+        "max": 204,
+        "mean": 42.04744525547445,
+        "median": 34.5
+      },
+      "box_area": {
+        "count": 1096,
+        "min": 228,
+        "max": 88740,
+        "mean": 13745.877737226278,
+        "median": 7045.5
+      },
+      "box_aspect_ratio": {
+        "count": 1096,
+        "min": 0.20634920634920634,
+        "max": 21.692307692307693,
+        "mean": 6.778870261936103,
+        "median": 6.0
+      },
+      "box_relative_area": {
+        "count": 1096,
+        "min": 0.0008697509765625,
+        "max": 0.3385162353515625,
+        "mean": 0.05243636221781264,
+        "median": 0.026876449584960938
+      }
+    },
+    "D20": {
+      "box_width": {
+        "count": 641,
+        "min": 18,
+        "max": 511,
+        "mean": 265.98595943837756,
+        "median": 243
+      },
+      "box_height": {
+        "count": 641,
+        "min": 21,
+        "max": 510,
+        "mean": 195.58034321372855,
+        "median": 177
+      },
+      "box_area": {
+        "count": 641,
+        "min": 378,
+        "max": 235571,
+        "mean": 60975.424336973476,
+        "median": 45067
+      },
+      "box_aspect_ratio": {
+        "count": 641,
+        "min": 0.23488372093023255,
+        "max": 9.826923076923077,
+        "mean": 1.6299206309042753,
+        "median": 1.356164383561644
+      },
+      "box_relative_area": {
+        "count": 641,
+        "min": 0.00144195556640625,
+        "max": 0.8986320495605469,
+        "mean": 0.2326027844885768,
+        "median": 0.17191696166992188
+      }
+    },
+    "D40": {
+      "box_width": {
+        "count": 235,
+        "min": 6,
+        "max": 110,
+        "mean": 29.53191489361702,
+        "median": 21
+      },
+      "box_height": {
+        "count": 235,
+        "min": 8,
+        "max": 407,
+        "mean": 55.297872340425535,
+        "median": 25
+      },
+      "box_area": {
+        "count": 235,
+        "min": 54,
+        "max": 37037,
+        "mean": 3115.6510638297873,
+        "median": 560
+      },
+      "box_aspect_ratio": {
+        "count": 235,
+        "min": 0.18858560794044665,
+        "max": 2.6666666666666665,
+        "mean": 0.8104166266158197,
+        "median": 0.7391304347826086
+      },
+      "box_relative_area": {
+        "count": 235,
+        "min": 0.00020599365234375,
+        "max": 0.14128494262695312,
+        "mean": 0.011885265593833112,
+        "median": 0.00213623046875
+      }
+    }
+  },
+  "anomaly_counts": {
+    "xml_errors": 0,
+    "unknown_classes": 277,
+    "invalid_boxes": 0,
+    "scan_errors": 0,
+    "invalid_dimensions": 0,
+    "filename_errors": 0,
+    "image_decode_errors": 0,
+    "image_dimension_mismatches": 0,
+    "ambiguous_associations": 0,
+    "missing_associations": 0
+  },
+  "dataset_found": true
+}

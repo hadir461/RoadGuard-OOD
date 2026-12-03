@@ -1,0 +1,194 @@
+M1.1.A — Validation de la réorganisation RoadGuard-OOD
+Date : 3 décembre 2026 — Africa/Lagos
+Verdict : PARTIAL
+
+Les corrections de chemins et les contrôles d’intégrité ont réussi. La réserve
+concerne la reproduction future des audits historiques depuis le dossier brut
+commun : celui-ci contient maintenant China en plus des trois pays initiaux.
+Aucun audit scientifique n’a été relancé pour produire ce rapport.
+
+1. Onze scripts vérifiés
+scripts/analysis/RoadGuard_B2_B4_visual_review.py
+scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py
+scripts/analysis/RoadGuard_B5_Norway_visual_review.py
+scripts/data_preparation/RoadGuard_prepare_B5_inspect.py
+scripts/data_preparation/RoadGuard_B5_prepare_norway_dev.py
+scripts/data_preparation/RoadGuard_B5_prepare_us.py
+scripts/data_preparation/RoadGuard_B5_prepare_us_v2.py
+scripts/data_preparation/RoadGuard_B5_prepare_us_v3.py
+scripts/kaggle/RoadGuard_B5_package_kaggle.py
+scripts/analysis/china_motorbike/run_audit.py
+scripts/analysis/china_motorbike/visual_check.py
+
+Les neuf premiers étaient identiques aux fichiers de la racine dans Git HEAD,
+après normalisation CRLF/LF. Après correction des exemples de lancement, leur
+AST hors docstring reste identique : aucune fonction scientifique n’a changé.
+Ils n’utilisent pas __file__ pour trouver le dépôt. Leurs chemins CLI relatifs
+restent volontairement relatifs au dossier de lancement, comme auparavant :
+lancer depuis la racine ou fournir des arguments absolus. Tous les chemins
+d’entrée par défaut examinés existent. Des sorties existent déjà : elles n’ont
+pas été régénérées. Les scripts US conservent leurs paramètres historiques.
+
+2. Erreurs de chemins et corrections
+- Quatre docstrings indiquaient encore un lancement depuis la racine avec
+  l’ancien nom de fichier : les trois scripts de revue visuelle et inspect B5.
+  Seul le chemin du script dans l’exemple a été actualisé.
+- Les scripts China utilisaient Path.cwd() et leur propre dossier comme WORK.
+  REPO est maintenant dérivé de __file__.resolve().parents[3].
+  WORK pointe vers reports/audit/china_motorbike_audit_01.
+  ROOT pointe vers data/raw/RDD2022 pour résoudre les anciens chemins relatifs
+  China_MotorBike/train/... sans modifier le manifeste.
+- run_audit.py limite explicitement le scan à ROOT/China_MotorBike. Le collecteur
+  est appelé sur cette seule source et ses deux chemins image/XML sont remis
+  dans le repère historique RDD2022. Le volume est calculé sur China seulement.
+- La branche d’extraction vers les sources est remplacée par un refus si un
+  fichier brut attendu manque : aucune recréation de data/raw n’est permise.
+- Les deux mains China refusent d’écraser les résultats historiques déjà
+  présents dans leur nouveau dossier permanent. Ces refus ont été testés sans
+  engager l’audit ni le dessin. Une nouvelle production demanderait un nouveau
+  dossier de sortie explicitement préparé ; elle n’est pas autorisée ici.
+- reports/experiments/B4_country_audit/audit_b4.py lisait encore le manifeste
+  China dans tmp/. Son unique chemin d’entrée a été corrigé vers reports/audit/.
+  Ce fichier est du code actif, pas un résultat scientifique réécrit.
+
+3. Fichiers source modifiés
+- scripts/analysis/RoadGuard_B2_B4_visual_review.py : exemple uniquement.
+- scripts/analysis/RoadGuard_B2_B4_visual_review_v2.py : exemple uniquement.
+- scripts/analysis/RoadGuard_B5_Norway_visual_review.py : exemple uniquement.
+- scripts/data_preparation/RoadGuard_prepare_B5_inspect.py : exemple uniquement.
+- scripts/analysis/china_motorbike/run_audit.py : résolution, source China,
+  chemins de manifeste et protection des sorties/sources.
+- scripts/analysis/china_motorbike/visual_check.py : résolution et protection.
+- reports/experiments/B4_country_audit/audit_b4.py : une référence active.
+
+Les cinq autres scripts déplacés n’ont pas été modifiés.
+README.md, .gitignore, les modules d’audit/manifeste et les résultats historiques
+sont inchangés. Les 15 fichiers existants du rapport China ont été revérifiés
+par SHA-256 en fin de mission.
+
+4. Intégrité China MotorBike
+- 1 977 images et 1 977 XML : 3 954 fichiers vérifiés.
+- Tous les SHA correspondent au manifeste ET aux membres du ZIP.
+- Aucun fichier absent, divergent ou supplémentaire dans la source déplacée.
+- Volume brut : 154 458 628 octets.
+- Archive externe : C:\RoadGuard-Datasets\RDD2022_released_through_CRDDC2022\RDD2022\China_MotorBike.zip
+- Taille ZIP : 192 030 116 octets ; CRC de toutes les entrées valide.
+- SHA-256 ZIP : 2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274
+- SHA-256 du manifeste : a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071
+  Cette valeur correspond aux deux empreintes avant/après archivées dans
+  reports/experiments/B4_country_audit/evidence/results.json.
+- 931 entrées du protected_inputs_sha256.json historique sont conformes :
+  aucune absente ou différente.
+- Valeurs du manifeste historique : D00 2 678 ; D10 1 096 ; D20 641 ; D40 235.
+  Catégories : 1 754 target_only, 180 mixed, 43 non_target_only.
+Il s’agit de vérifications d’octets et de métadonnées déjà certifiées.
+Aucun nouveau décodage systématique, contrôle de boîte ou calcul de similarité
+n’a été réalisé. Une empreinte locale n’est pas une signature officielle externe.
+Aucune empreinte historique indépendante de chaque rapport China n’a été
+retrouvée : la preuve indépendante du manifeste et les 3 954 fichiers sont
+vérifiées ; les autres rapports sont préservés durant cette mission.
+
+5. Préservation du périmètre historique
+- Audit et inventaire archivés : 21 041 images, pays Czech/India/Japan seulement.
+- manifest.csv : 21 041 lignes ; Czech 2 829, India 7 706, Japan 10 506.
+- split_manifest.csv : 18 667 lignes ; Czech 2 829, India 7 144, Japan 8 694.
+- Aucune ligne China n’a été ajoutée à ces fichiers.
+- Les empreintes historiques de ces fichiers correspondent aux preuves
+  protégées ; aucune partition n’a été reconstruite ou modifiée.
+- Le registre COUNTRIES reste India/Japan/Czech après les imports des scripts.
+  Attention : ce registre attribue un nom de pays, il ne filtre pas la découverte.
+- Le dossier brut commun contient maintenant 23 018 images. Une commande
+  générique sur --input data/raw/RDD2022 compterait aussi les 1 977 images China,
+  sous un pays unassigned dans l’audit générique. Ce n’est donc plus une
+  reproduction du périmètre historique à trois pays.
+- L’audit accepte trois entrées explicites India, Japan, Czech. Le constructeur
+  de manifeste n’accepte qu’une seule racine : réutiliser son manifeste figé
+  tant qu’une stratégie explicite de périmètre n’est pas validée.
+Aucun filtre silencieux ou changement de logique scientifique n’a été introduit.
+
+6. Anciennes références documentaires
+La recherche n’a plus trouvé de référence active au vieux dossier tmp/China
+dans le code inspecté. Les anciennes chaînes restent dans les preuves et
+documents historiques, volontairement non réécrits :
+- feasibility_China_MotorBike.md : liens des planches et commandes lignes 146–147.
+  Nouveaux fichiers : scripts/analysis/china_motorbike/run_audit.py et
+  scripts/analysis/china_motorbike/visual_check.py. Ne pas les lancer pour
+  régénérer les résultats historiques en place ; leur garde refuserait.
+- audit/summary.json et results.json conservent leurs anciens chemins d’exécution.
+- evidence/results.json du B4 conserve la clé historique tmp/... et son SHA ;
+  le nouveau fichier a été comparé à cette empreinte, sans changer la clé.
+- README.md lignes 411–412, le gabarit mi-parcours ligne 62 et PLAN_ORAL_15_MIN.md
+  ligne 44 utilisent une entrée brute commune. Leur interprétation doit être
+  clarifiée avant toute reproduction historique. README.md n’a pas été modifié.
+
+7. Inventaire de tmp et proposition de classement — aucun mouvement effectué
+183 fichiers, 95 210 081 octets. Le JSON annexe détaille chaque chemin, sa taille,
+son SHA et ses éventuelles copies identiques.
+La recherche par taille puis SHA dans reports/ et frontend/reports/ a trouvé
+zéro copie identique, pour l’ensemble des 183 fichiers.
+
+- 8 JSON de baselines/tests frontend : conserver les baselines et les runs
+  historiques utiles dans reports/application/asphalt_horizon/ ou
+  frontend/reports/scientific_ui/ après validation. Certains contiennent des
+  échecs anciens : ne pas les présenter comme l’état actuel ni les supprimer
+  pour masquer l’historique.
+- 1 JPEG de vérification EXIF : conserver localement avec provenance/SHA dans
+  les preuves frontend ; ne pas le placer automatiquement dans Git.
+- 10 fichiers phase_2_7C : conserver le vérificateur et les preuves de provenance
+  dans reports/domain_shift/provenance_2_7C/ si ce classement est validé.
+  Les sept résultats extraits correspondent exactement aux sept membres du ZIP
+  permanent artifacts/roadguard_B2_visual_review/roadguard_B2_diagnostic_2_7B2.zip.
+  Il existe donc une copie permanente en artefacts, bien qu’aucune copie identique
+  n’ait été trouvée dans reports/ ou frontend/reports/.
+- 4 scripts/config PDF et 18 fichiers de compilation/revue : stabiliser les
+  utilitaires dans docs/suivi_01_2026-11-11/ et conserver une version exportée
+  du PDF et des preuves de revue utiles ; les auxiliaires restent temporaires.
+- 142 fichiers d’outillage/cache PDF : ressources locales, pas des preuves
+  scientifiques. Aucun déplacement ni nettoyage effectué.
+
+8. Validations réellement exécutées
+- Python .venv 3.13.13, Pillow 13.0.0 ; aucune installation.
+- Syntaxe AST/compile des 11 scripts, plus du consommateur audit_b4.py.
+- 22 imports passifs : 11 depuis la racine puis 11 depuis scripts/analysis.
+  Écritures, création/suppression/renommage, processus et réseau bloqués durant
+  ces imports ; aucun traitement scientifique lancé.
+- Test synthétique du scan China seul et de la conservation des préfixes
+  historiques image/XML ; aucun fichier de dataset créé.
+- Deux gardes contre l’écrasement des résultats historiques : PASS.
+- Neuf commandes --help : code retour 0 ; aucun traitement de données.
+- 27 tests test_audit.py + 14 tests test_build_manifest.py : 41 réussis.
+  Première tentative limitée par WinError 5 sur les dossiers temporaires du
+  bac à sable ; la relance autorisée a réussi.
+- SHA-256, CRC et comparaison des octets décrits ci-dessus.
+- git diff --check : aucune erreur ; avertissements CRLF habituels seulement.
+
+9. Git et préservation du travail local
+Branche : main. Aucun git add, commit, push, reset ou restore effectué.
+Les neuf suppressions de scripts à la racine étaient déjà présentes au début.
+Les nouveaux emplacements restent dans scripts/ non suivi, comme au début :
+Git n’a pas encore enregistré des renommages indexés.
+Le diff suivi préexistant, en excluant seulement le correctif volontaire du
+consommateur audit_b4.py, conserve la même empreinte git hash-object :
+edf0aa8cb845c16552bb5cc280dc19eda99bf6b8.
+Les deux nouvelles lignes de statut observées sont :
+ M reports/experiments/B4_country_audit/audit_b4.py
+?? reports/repository_reorganization/
+Les modifications des scripts sont dans le dossier scripts/ déjà non suivi.
+Toutes les autres lignes de statut préexistantes sont conservées.
+Le détail avant/après et les empreintes des onze scripts sont dans validation.json.
+
+10. Commandes PowerShell de vérification (sans audit des données réelles)
+Depuis la racine :
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_audit.py -v
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_build_manifest.py -v
+.\.venv\Scripts\python.exe -B scripts/analysis/RoadGuard_B2_B4_visual_review.py --help
+git diff --check
+git status --short
+
+Verdict final : PARTIAL.
+L’intégrité des déplacements, les correctifs de chemins et les tests sont
+validés. La publication stable ne doit pas être confondue avec la reproduction
+historique : les anciennes commandes à racine brute commune doivent encore
+être explicitement cadrées avant d’être relancées. Ce point est signalé sans
+modifier README.md, les rapports historiques ou la logique scientifique.
+Aucune tâche suivante n’a été commencée.

@@ -1,0 +1,15 @@
+model,split,recovered,new_images,threads_before,threads_after,invocation_seconds
+B0,val_id,True,0,,,
+B1,val_id,True,0,,,
+B2,val_id,True,0,,,
+B3,val_id,True,0,,,
+B4,val_id,True,0,,,
+B5_Control,val_id,True,0,,,
+B5_DG,val_id,True,0,,,
+B2,test_id,True,0,,,
+B4,test_id,True,0,,,
+B5_Control,test_id,True,0,,,
+B5_DG,test_id,True,0,,,
+B0,test_id,False,1582,2.0,1.0,431.7894548910008
+B1,test_id,False,1582,2.0,1.0,412.6367844169981
+B3,test_id,False,1582,2.0,1.0,402.40908260500146

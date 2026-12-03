@@ -1,0 +1,99 @@
+{
+  "project": "RoadGuard-OOD",
+  "created_at_utc": "2026-11-29T20:06:42.886747+00:00",
+  "experiment_id": "4",
+  "registry": "RoadGuard-OOD-Detector",
+  "aliases_before": {
+    "challenger": "2",
+    "champion": "1"
+  },
+  "aliases_after": {
+    "champion": "2",
+    "rollback": "3"
+  },
+  "champion_model": "B5_DG",
+  "champion_version": "2",
+  "rollback_model": "B2",
+  "rollback_version": "3",
+  "historical_b2_version": "1",
+  "promotion_verified": true,
+  "rollback_verified": true,
+  "champion_restored": true,
+  "registry_artifacts_downloaded": true,
+  "historical_runs_preserved": true,
+  "live_server_restarted": false,
+  "validation_method": "FastAPI TestClient",
+  "tests": {
+    "b2_preflight": {
+      "model": "B2",
+      "backend": "onnxruntime",
+      "onnx_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+      "status_codes": {
+        "health": 200,
+        "metadata": 200,
+        "prediction": 200,
+        "visualization": 200
+      },
+      "detections": 1,
+      "observed_pipeline_ms": 177.25390000123298,
+      "passed": true
+    },
+    "b5_dg_preflight": {
+      "model": "B5_DG",
+      "backend": "onnxruntime",
+      "onnx_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+      "status_codes": {
+        "health": 200,
+        "metadata": 200,
+        "prediction": 200,
+        "visualization": 200
+      },
+      "detections": 2,
+      "observed_pipeline_ms": 320.6391999992775,
+      "passed": true
+    },
+    "b5_dg_promoted": {
+      "model": "B5_DG",
+      "backend": "onnxruntime",
+      "onnx_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+      "status_codes": {
+        "health": 200,
+        "metadata": 200,
+        "prediction": 200,
+        "visualization": 200
+      },
+      "detections": 2,
+      "observed_pipeline_ms": 416.1677000010968,
+      "passed": true
+    },
+    "b2_rollback": {
+      "model": "B2",
+      "backend": "onnxruntime",
+      "onnx_sha256": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+      "status_codes": {
+        "health": 200,
+        "metadata": 200,
+        "prediction": 200,
+        "visualization": 200
+      },
+      "detections": 1,
+      "observed_pipeline_ms": 170.27450000023236,
+      "passed": true
+    },
+    "b5_dg_final": {
+      "model": "B5_DG",
+      "backend": "onnxruntime",
+      "onnx_sha256": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a",
+      "status_codes": {
+        "health": 200,
+        "metadata": 200,
+        "prediction": 200,
+        "visualization": 200
+      },
+      "detections": 2,
+      "observed_pipeline_ms": 314.1864999997779,
+      "passed": true
+    }
+  },
+  "retraining_executed": false
+}

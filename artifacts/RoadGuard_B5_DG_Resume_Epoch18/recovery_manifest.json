@@ -1,0 +1,11 @@
+{
+  "checkpoint_epoch": 18,
+  "next_epoch": 19,
+  "total_epochs": 50,
+  "original_csv_rows": 30,
+  "resume_seed_rows": 18,
+  "checkpoint_sha256": "3da08541f18e0970b8cd81856acf7e7f2c80e79f071c484581893f8eb6bc73ae",
+  "optimizer_present": true,
+  "ema_present": true,
+  "random_gamma_p": 0.35
+}

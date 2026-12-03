@@ -1,0 +1,78 @@
+{
+  "project": "RoadGuard-OOD",
+  "created_at_utc": "2026-11-29T19:27:55.251952+00:00",
+  "device": "CPU",
+  "onnxruntime_version": "1.32.0",
+  "numpy_version": "2.5.5",
+  "model_hashes": {
+    "B2": "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3",
+    "B5_DG": "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a"
+  },
+  "parity_sample_sha256": "7a5cef450d464e038dd3527cad868b607cd780be222e95e1536b2f4df56af250",
+  "unique_images": 20,
+  "repeats_per_image": 3,
+  "warmup_per_model": 3,
+  "total_measured_runs": 120,
+  "intra_op_threads": 1,
+  "inter_op_threads": 1,
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.7,
+  "max_detections": 300,
+  "existing_api_preprocessing_used": true,
+  "existing_api_postprocessing_used": true,
+  "full_api_integration_verified": false,
+  "pytorch_onnx_post_nms_parity_verified": false,
+  "onnx_detector_provenance_validation_used": false,
+  "accuracy_evaluated": false,
+  "champion_promoted": false,
+  "retraining_executed": false,
+  "model_results": {
+    "B2": {
+      "model": "B2",
+      "images": 20,
+      "measured_runs": 60,
+      "onnx_size_mib": 10.134641647338867,
+      "mean_inference_ms": 75.40732500092417,
+      "median_inference_ms": 75.30614999996033,
+      "p95_inference_ms": 79.08906999946339,
+      "min_inference_ms": 71.8845000010333,
+      "max_inference_ms": 80.87350000278093,
+      "mean_postprocess_ms": 0.5165466657975534,
+      "mean_estimated_pipeline_ms": 159.97582166613333,
+      "p95_estimated_pipeline_ms": 178.98155999973824,
+      "inference_throughput_images_per_second": 13.261311152301772,
+      "detections_on_unique_images": 31,
+      "images_with_detections": 11
+    },
+    "B5_DG": {
+      "model": "B5_DG",
+      "images": 20,
+      "measured_runs": 60,
+      "onnx_size_mib": 36.13791561126709,
+      "mean_inference_ms": 218.2436783334803,
+      "median_inference_ms": 216.31069999784813,
+      "p95_inference_ms": 230.9519500031456,
+      "min_inference_ms": 208.3991999970749,
+      "max_inference_ms": 260.3967000031844,
+      "mean_postprocess_ms": 0.5352933327230858,
+      "mean_estimated_pipeline_ms": 302.830921665615,
+      "p95_estimated_pipeline_ms": 326.18447999775526,
+      "inference_throughput_images_per_second": 4.5820342088992,
+      "detections_on_unique_images": 30,
+      "images_with_detections": 14
+    }
+  },
+  "comparison": {
+    "b5_dg_to_b2_latency_ratio": 2.894197325403143,
+    "b5_dg_to_b2_size_ratio": 3.565781294374242,
+    "b5_dg_to_b2_estimated_pipeline_ratio": 1.8929793171971805
+  },
+  "limitations": [
+    "20 ID validation images only.",
+    "Inference latency excludes decoding and HTTP.",
+    "Preprocessing measured once per image.",
+    "Pipeline latency is a sum of component timings.",
+    "Detection count is not a precision metric.",
+    "Full OnnxDetector integration not tested."
+  ]
+}

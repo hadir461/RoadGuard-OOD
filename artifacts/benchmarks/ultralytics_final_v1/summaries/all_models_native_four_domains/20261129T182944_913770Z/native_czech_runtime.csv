@@ -1,0 +1,8 @@
+model,split,recovered,new_images,threads_before,threads_after,invocation_seconds
+B0,czech_ood,False,2829,2,1,778.1403132060004
+B1,czech_ood,False,2829,2,1,731.414080352999
+B2,czech_ood,False,2829,2,1,715.5642322459971
+B3,czech_ood,False,2829,2,1,749.8910335349974
+B4,czech_ood,False,2829,2,1,1871.721268581001
+B5_Control,czech_ood,False,2829,2,1,1892.4870796819996
+B5_DG,czech_ood,False,2829,2,1,1917.3951021130015

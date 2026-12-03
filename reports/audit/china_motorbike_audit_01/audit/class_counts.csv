@@ -1,0 +1,11 @@
+﻿country,class,known_class,instances,valid_boxes
+all,D00,True,2678,2678
+all,D10,True,1096,1096
+all,D20,True,641,641
+all,D40,True,235,235
+all,Repair,False,277,
+China_MotorBike,D00,True,2678,2678
+China_MotorBike,D10,True,1096,1096
+China_MotorBike,D20,True,641,641
+China_MotorBike,D40,True,235,235
+China_MotorBike,Repair,False,277,

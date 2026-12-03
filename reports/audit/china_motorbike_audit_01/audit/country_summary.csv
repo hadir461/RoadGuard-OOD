@@ -1,0 +1,2 @@
+﻿country,image_count,xml_count,parsed_xml_count,object_count,empty_xml_count,valid_box_count,invalid_box_count,unknown_class_count,matched_pair_count,missing_image_count,missing_annotation_count,ambiguous_association_count,image_decode_attempted,image_decode_succeeded,image_decode_failed
+China_MotorBike,1977,1977,1977,4927,0,4927,0,277,1977,0,0,0,1977,1977,0

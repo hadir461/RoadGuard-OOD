@@ -1,0 +1,8 @@
+model,split,recovered,new_images,threads_before,threads_after,invocation_seconds
+B0,norway_dev,False,1600,2,1,309.10088676899977
+B1,norway_dev,False,1600,2,1,279.7944514129995
+B2,norway_dev,False,1600,2,1,295.6710212770013
+B3,norway_dev,False,1600,2,1,283.87029977199927
+B4,norway_dev,False,1600,2,1,686.1237628380004
+B5_Control,norway_dev,False,1600,2,1,632.8765381349986
+B5_DG,norway_dev,False,1600,2,1,629.1326031969984

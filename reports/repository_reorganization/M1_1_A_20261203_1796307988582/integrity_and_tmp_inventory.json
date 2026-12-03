@@ -1,0 +1,1451 @@
+{
+  "china_integrity": {
+    "manifest_rows": 1977,
+    "raw_files_checked": 3954,
+    "archive_members_checked": 3954,
+    "missing": [],
+    "mismatch": [],
+    "archive_sha256": "2acdc8b8527c9b36cce4ba97dfdd5be9090be32f588c31b769a08c1a41c0c274",
+    "archive_sha_matches_history": true,
+    "archive_crc_bad_member": null,
+    "extra_raw_files": [],
+    "raw_total_bytes": 154458628,
+    "manifest_historical_sha256": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "manifest_current_sha256": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "manifest_matches_independent_B4_history": true,
+    "annotation_counts_from_historical_manifest": {
+      "D00": 2678,
+      "D10": 1096,
+      "D20": 641,
+      "D40": 235
+    },
+    "categories_from_historical_manifest": {
+      "mixed": 180,
+      "target_only": 1754,
+      "non_target_only": 43
+    },
+    "historical_protected_inputs": {
+      "matched": 931,
+      "missing": [],
+      "different": []
+    }
+  },
+  "historical_scope": {
+    "reports/eda/summary.json": {
+      "sha256": "4f327eb19aac531f11269efd256a9aae12dd6ee121f991dc05edacdf035599b6",
+      "countries": [
+        "Czech",
+        "India",
+        "Japan"
+      ],
+      "image_count": 21041,
+      "input_paths": [
+        "data\\raw\\RDD2022"
+      ]
+    },
+    "reports/data_preparation/summary.json": {
+      "sha256": "e1d5fdfcf6687b0dd32ed199dc409b17ef3c66de7cda055ee42dcd5848120a98",
+      "countries": [
+        "Czech",
+        "India",
+        "Japan"
+      ],
+      "image_count": 21041,
+      "input_paths": null
+    },
+    "reports/data_preparation/yolo_preparation_summary.json": {
+      "sha256": "c67cf054b591810a53e7fb5913c058aee08753161fc22e4ae59480d764c91d36",
+      "countries": [],
+      "image_count": null,
+      "input_paths": null
+    },
+    "reports/data_preparation/manifest.csv": {
+      "rows": 21041,
+      "countries": {
+        "Czech": 2829,
+        "India": 7706,
+        "Japan": 10506
+      },
+      "sha256": "4f1f8a3f033e49a8920b069a960ad310546c1aedf60d7e09534caac03ca0dec8"
+    },
+    "reports/data_preparation/split_manifest.csv": {
+      "rows": 18667,
+      "countries": {
+        "Czech": 2829,
+        "India": 7144,
+        "Japan": 8694
+      },
+      "sha256": "cf08831afee8c8f43971821bac9e0d4da55c6afe52a271ae9324b7df18d9524d"
+    }
+  },
+  "current_raw_image_inventory": {
+    "China_MotorBike": 1977,
+    "Czech": 2829,
+    "India": 7706,
+    "Japan": 10506
+  },
+  "tmp_files": [
+    {
+      "path": "tmp/asphalt-baseline.json",
+      "bytes": 223651,
+      "sha256": "194b4e1aad5cf7b072cc12d02ef141a42add9c77305233ca6cefde930aa08c13",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {}
+    },
+    {
+      "path": "tmp/asphalt-tests-final.json",
+      "bytes": 36379,
+      "sha256": "28b5466aefd8050af01c2865de9d1e8a383f15bd87a5d1292dab288fd2a4a044",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": false,
+        "numTotalTests": 102,
+        "numPassedTests": 101,
+        "numFailedTests": 1,
+        "numTotalTestSuites": 18
+      }
+    },
+    {
+      "path": "tmp/asphalt-tests-verified.json",
+      "bytes": 35338,
+      "sha256": "a59cd900bfe0129596eccb0e1ce322123213914ea3b98e11333c64075c6e4074",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": true,
+        "numTotalTests": 102,
+        "numPassedTests": 102,
+        "numFailedTests": 0,
+        "numTotalTestSuites": 18
+      }
+    },
+    {
+      "path": "tmp/asphalt-tests.json",
+      "bytes": 45904,
+      "sha256": "b7c514505af1a5407a20fb9e35ce8cc3f265d312ed3e8336004689ead58f2a89",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": false,
+        "numTotalTests": 100,
+        "numPassedTests": 99,
+        "numFailedTests": 1,
+        "numTotalTestSuites": 17
+      }
+    },
+    {
+      "path": "tmp/roadguard-theme-tests-final.json",
+      "bytes": 34477,
+      "sha256": "a9e5a7678fa15ffa1d7afcc16424576829f39258baaac5ef23bdb6db2723fce4",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": true,
+        "numTotalTests": 100,
+        "numPassedTests": 100,
+        "numFailedTests": 0,
+        "numTotalTestSuites": 17
+      }
+    },
+    {
+      "path": "tmp/roadguard-theme-tests.json",
+      "bytes": 45960,
+      "sha256": "8bfdc4268578fb7cc2b14af2e9b82d25eb2cbb08e035283c7fa2556d001387fd",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": false,
+        "numTotalTests": 100,
+        "numPassedTests": 99,
+        "numFailedTests": 1,
+        "numTotalTestSuites": 17
+      }
+    },
+    {
+      "path": "tmp/scientific-ui-tests-updated.json",
+      "bytes": 110356,
+      "sha256": "49341124e8350211c4726b9e87e2b9d1d340066aa218ff1cacbe3c597b9ec991",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": false,
+        "numTotalTests": 108,
+        "numPassedTests": 106,
+        "numFailedTests": 2,
+        "numTotalTestSuites": 18
+      }
+    },
+    {
+      "path": "tmp/scientific-ui-tests.json",
+      "bytes": 158013,
+      "sha256": "0bbb5e630f90a518697a3c7b2032d45051b83640b0b03f8562bc907fe98de2f5",
+      "identical_copies_in_reports": [],
+      "classification": "historical_frontend_test_or_baseline_evidence",
+      "test_summary": {
+        "success": false,
+        "numTotalTests": 102,
+        "numPassedTests": 87,
+        "numFailedTests": 15,
+        "numTotalTestSuites": 18
+      }
+    },
+    {
+      "path": "tmp/yolo_exif_review.jpg",
+      "bytes": 192985,
+      "sha256": "bb1e9b172b28b2d030c8563ab2969d041be75cb7cd369cfd197faf1bde83eab4",
+      "identical_copies_in_reports": [],
+      "classification": "image_orientation_visual_test_evidence"
+    },
+    {
+      "path": "tmp/pdfs/finalize_report.py",
+      "bytes": 7823,
+      "sha256": "bfcd1f55566890564a26dd490414d13c2fedc27905d6991bae2c0788ae489915",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_reproduction_script_or_config"
+    },
+    {
+      "path": "tmp/pdfs/fonts.conf",
+      "bytes": 30,
+      "sha256": "91357c762c5367de46e73997ba86f15ef7f7391dfa5e7e763f25d911293393e2",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_reproduction_script_or_config"
+    },
+    {
+      "path": "tmp/pdfs/render_review.py",
+      "bytes": 1139,
+      "sha256": "bc44813f0f3d6466b711f7190ae6dfdb0cfff035baac447f707fa11b6d01e620",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_reproduction_script_or_config"
+    },
+    {
+      "path": "tmp/pdfs/run_project_tests.py",
+      "bytes": 1352,
+      "sha256": "77763daf5bc305ae1763f95b8131d6dc5949ad67e66af0aea30d5582de73faf3",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_reproduction_script_or_config"
+    },
+    {
+      "path": "tmp/pdfs/build/main.aux",
+      "bytes": 9058,
+      "sha256": "b2058878b2d389aeaf81429d825c6451735982e8556693d05fe3df8dece6934a",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/build/main.bbl",
+      "bytes": 5359,
+      "sha256": "32c3b626839c90db189e314a86115163ada850a48208a46217a6b9cd253121b6",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/build/main.blg",
+      "bytes": 194,
+      "sha256": "88ff146c68f1a74ad3ca0fa7fa89d6084b2ad9f6cb7a8f121f29633abe860b4a",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/build/main.log",
+      "bytes": 28533,
+      "sha256": "20d0c221683faf51f5574799739558bbb66c0a3aea5bb48fc2a25a026ef33d6a",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/build/main.out",
+      "bytes": 6182,
+      "sha256": "51031bca46756e3d7093967838cc9ac5ef9ab2a3c347fc0536f4ce6298be74ec",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/build/main.pdf",
+      "bytes": 139176,
+      "sha256": "e08c71e9a30eb92ed6855129dc6d5355a25b8f5adf846bceebca835e3b0c0b9f",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/fontconfig-generated-cache/698e8de9c79e614b8d6a96b5ce9682e6-le64.cache-9",
+      "bytes": 2359504,
+      "sha256": "6829d307dc45c6a674b97e1e74d03f622817055b96ee29e0db83ced76d4ac3ef",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/fontconfig-generated-cache/CACHEDIR.TAG",
+      "bytes": 204,
+      "sha256": "f6fbc1b264fe758459132824860391ac0da3ad4261064328369be95592cae57b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/bin/pypdfium2.exe",
+      "bytes": 108375,
+      "sha256": "a8bee235f0907901d7b2d6af6d4e9bf5f99bfe9d1a0861c4650ee7cbef4bb6d1",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/raw.py",
+      "bytes": 273,
+      "sha256": "78f7cd3ff66290d97cf63771f3868729481b6edc4d808b93b2841304462951bb",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/version.json",
+      "bytes": 171,
+      "sha256": "ad088fca6d3954a77d830b295dc4d964b75c1bbc0bb3a921e67b480e5c627b92",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/version.py",
+      "bytes": 2779,
+      "sha256": "722db25612df52d609dc30c0a4aa74dda5210befd723fdf2ac3994effaf66ce8",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_lazy.py",
+      "bytes": 871,
+      "sha256": "0b946874c8df7a542568f6a873843e8a63aeca1340520738777ea87bd8475b19",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_library_scope.py",
+      "bytes": 2190,
+      "sha256": "76bc03e49d1bbdbaa0d9c0f507561cc1531e60c417083016c33c4f4d99f55b84",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__init__.py",
+      "bytes": 653,
+      "sha256": "e4dea381d513bf1c657cc94d83701ff7a216721d64822d078522af1b38fd6491",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__main__.py",
+      "bytes": 914,
+      "sha256": "cc9bc7ec16b8fb3724faf4b2f13f2886c193bdb107432246e0150a1278cd5f0d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/bases.py",
+      "bytes": 7015,
+      "sha256": "c07594ee4598c6687e64e6514698dd8b873fef65dd54bf6ac3609dc2dfa0b315",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/consts.py",
+      "bytes": 8057,
+      "sha256": "4444cc73ed21386abf41959b16c33c6ff692f703851c6e0c0352ec6330e574a6",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/utils.py",
+      "bytes": 3073,
+      "sha256": "69117299be5ee6cd062a7ee946d1ce9b044546f3610cafa3aabcf1e550c03802",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/__init__.py",
+      "bytes": 242,
+      "sha256": "ca51eac7bb2637e09bbb3e9b17f5c9ce69cb0f472b6176b0fbe32433d552da17",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/__pycache__/bases.cpython-313.pyc",
+      "bytes": 9353,
+      "sha256": "a5613257c5242e14f1d2b77f32eb5016adb9876704a6efedad53f214f9a37d9d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/__pycache__/consts.cpython-313.pyc",
+      "bytes": 8567,
+      "sha256": "d1b02950d57db88fb5ff9547b6066002ff3b69ad8b999632603c1eb8b4171a2e",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/__pycache__/utils.cpython-313.pyc",
+      "bytes": 5650,
+      "sha256": "f0f16a3f3b1d2321c803c9b75f06529ad4549572d4170ac167b62b359c78636d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/internal/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 316,
+      "sha256": "299d340a0114419e1de50ddddee9de49550c47b40b1c2f8f85bf679d9bfba23d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/attachment.py",
+      "bytes": 7701,
+      "sha256": "594d548ad08a77ea0c93b22387845dc23ad84d64e787dcabf1d8886d838d45c3",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/bitmap.py",
+      "bytes": 20822,
+      "sha256": "9aaf773a88ee6baa6382ddbd1f348bac48dd20529211e029398b0333a61bea0d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/document.py",
+      "bytes": 30441,
+      "sha256": "b4d112176efcd8bacef8be71b652cc02fd873d3c597e57ca06d9afbb4cd252a1",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/matrix.py",
+      "bytes": 6615,
+      "sha256": "4eab322995c9bb6ae9bfe8ead5bd723a5b946d23e4abd66d9a4bc1bc8ac07107",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/misc.py",
+      "bytes": 1578,
+      "sha256": "0de38c4d38e8ffd24349d3e7b753e269d07efe3ee1390c057f88f5099e90b81f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/page.py",
+      "bytes": 24174,
+      "sha256": "0c756c5542c58bdffa3a09e527508e651f3083a5d0d0e44910f2421bc820bc51",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/pageobjects.py",
+      "bytes": 27441,
+      "sha256": "3ccbca76c25ec3d39ee177b0b162f85bdb9982fdc9b7f9b244a97ce3a30426c5",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/sysfontinfo.py",
+      "bytes": 12468,
+      "sha256": "c97d9502e5004ff9b3de1071823dca410eec8182a9fb7368efc3864b2f9c45b4",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/textpage.py",
+      "bytes": 14058,
+      "sha256": "d8899cda5e394d26da5eeadf998644a417b8ce7ac10c20c33da512eed369446d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/unsupported.py",
+      "bytes": 2651,
+      "sha256": "a46a7101a8865e094cad1923d5356d2377fbebc683ad673357418f07b74fbb8f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/attachment.cpython-313.pyc",
+      "bytes": 8773,
+      "sha256": "838186f3f470baa8bfc58eda40584d802ec459340c96807a193ec3f7376930c4",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/bitmap.cpython-313.pyc",
+      "bytes": 19667,
+      "sha256": "ab670dee59405cec402b60ebcea9f41ce1f88cf501486289de2b445b3a771da9",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/document.cpython-313.pyc",
+      "bytes": 37203,
+      "sha256": "ec3cf493f9dd3f21f423f82ed6d169898c761f662b556e615adcdf46ccb4eabc",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/matrix.cpython-313.pyc",
+      "bytes": 8912,
+      "sha256": "69f9ae79519d40e4e1ad42afa0c3b8eae34008cb1676435550d240ed5fcc4b37",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/misc.cpython-313.pyc",
+      "bytes": 2116,
+      "sha256": "b5c1e249eacb8c9c886848abfb70ca1c5a950cd18ec8ea10b91e20fee3abbe9c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/page.cpython-313.pyc",
+      "bytes": 26284,
+      "sha256": "12f46c1a88a3dc4be20a864773c1451fc99b0518c7957be3761bdc81d2d9d114",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/pageobjects.cpython-313.pyc",
+      "bytes": 30256,
+      "sha256": "95a9b616f3304316228571db300e970d765fe1b0911cb1148d236233120eec9f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/sysfontinfo.cpython-313.pyc",
+      "bytes": 15396,
+      "sha256": "34dce65517f5a1ca4503cdb4855bf5c87c139a953fdb870482271bd0238297de",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/textpage.cpython-313.pyc",
+      "bytes": 15522,
+      "sha256": "cdc513a5f4f5fd9ba32c58fab910a44aa56b84e146dc977c64e8f18c7a5e9eb1",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/unsupported.cpython-313.pyc",
+      "bytes": 3809,
+      "sha256": "b95a34418960f09a7d6859f9288e9113e56f94fee4a963b1848d2aa1a5066217",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/_helpers/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 189,
+      "sha256": "bd47c539e09b8f0a3f37061590982554595758cca6ee70f5d1405d3d87b28079",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/raw.cpython-313.pyc",
+      "bytes": 221,
+      "sha256": "d0487b498b91d8298fc6f1154b294caced7550eb8a0512270b5beaa5522209aa",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/version.cpython-313.pyc",
+      "bytes": 1860,
+      "sha256": "79dcf4937be5fcfdc75b5d2da7f026b4417afd8ec285ee275d76b9b3e3ee07f6",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/_lazy.cpython-313.pyc",
+      "bytes": 1365,
+      "sha256": "0898f84bb63e4ce51fc6e7f97b877c2cbd03a2d431070453fd9ba20683cd259b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/_library_scope.cpython-313.pyc",
+      "bytes": 2571,
+      "sha256": "9d24a5962f72b1e2c0252da23f928650231cdd71463a0cf9c5757a75cfd74e45",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 737,
+      "sha256": "4acbb8beb24318223e382d3a90b1c9b741c61a681ac5736dd39b3a2e0e89ae06",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2/__pycache__/__main__.cpython-313.pyc",
+      "bytes": 1213,
+      "sha256": "3ff8801524d382f5e1de1a1fa64ce5650458d7b24922f58eccbd3de5e5620438",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/entry_points.txt",
+      "bytes": 62,
+      "sha256": "39f3e2f656f1c386b806c26ecf2b9f92dd0e1927b6db2d496c8ddd014d779a27",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/METADATA",
+      "bytes": 65326,
+      "sha256": "e0ce0a92c2cd69ceff1ef581fa19f83a59e9fbbc68b3f71463fabc0077e69650",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/RECORD",
+      "bytes": 11816,
+      "sha256": "8f22f60b0b170a78b97af61b6d2a4d697777bd6b29834297d60cec4851e5da76",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/top_level.txt",
+      "bytes": 52,
+      "sha256": "07e2cb6d8ff0e395a284a74697fa4ceab81bfb3dbe45886aca406b5d7fc90fc5",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/WHEEL",
+      "bytes": 98,
+      "sha256": "efd042ceb5c124e6b6615eae80aacae7d76a5a27cc1a302481577fe8042ba9b5",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+      "bytes": 34,
+      "sha256": "2b6958687fd4b5127aaa0398910ea51a33ec501e99b1043884ae2422b48f5120",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+      "bytes": 739,
+      "sha256": "000aa4a787d3f3e5e02ebb02e55560bb1f04fa383a4ea262eed60c7e2bcc1d11",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+      "bytes": 933,
+      "sha256": "2be7ca5745e68fd3534f124b44970fbb5d506053f0a2e81fb490d6e0d360e62f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+      "bytes": 1361,
+      "sha256": "beb8e42e9d6b4284e03304d05a81a0755200a965fc8d0a5e0aea1e84cf805d6e",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+      "bytes": 1106,
+      "sha256": "bf1b57355feca8fce77ee95f48002f8d4789fb71b30ec7599c06cda4901fbb2b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+      "bytes": 6910,
+      "sha256": "93db264e083fa85b7494b3dd47a214a4043b37170d7079cd4b16eb05842f5eac",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+      "bytes": 2013,
+      "sha256": "bd836c0ddca8ea0bab54a03cd32b6ff7256cbb3840fca2edc1249a4ed92c5b02",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+      "bytes": 32,
+      "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+      "bytes": 25697,
+      "sha256": "fcd7d69d457ebec8024269777c5d9cf3afc554592484d3dc7d9e619872f89c9c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+      "bytes": 1381,
+      "sha256": "295009507fa4dae3cf8e30b4487a5b16d69714a8e4176eef6c42a9143f490751",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+      "bytes": 13059,
+      "sha256": "db16a04128171879c60708d171b88d97345a2dd20f9bfc173680a4497c73f704",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+      "bytes": 5755,
+      "sha256": "be2b2b5ab168bce87bc3e31f2a5c5adba4b7f6e9e51d618e958d1d46972ebd95",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+      "bytes": 1826,
+      "sha256": "f24f5b3d732a99ae41f2307626289ceffdf4f8a28e4d0cd4c07d58d7a8005d4a",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+      "bytes": 5479,
+      "sha256": "0ad3bfee8be10e5519949e7af492e36bc349376b75fbeb412229a5967e3e9434",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+      "bytes": 1160,
+      "sha256": "8eeab3915f97f6f7b62a8008bf77e7ac3bfbb034b04d93cd63aafa10b2dd6614",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+      "bytes": 1186,
+      "sha256": "ae10144a9b76a631144bb743737e63ef4c9521572affbad4f26cb5cb98b03ff7",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+      "bytes": 1596,
+      "sha256": "d8a7290709944ec857b508f663d983cc051464e48cec11040240bcc14c566765",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+      "bytes": 1077,
+      "sha256": "c172a0ba936ff31230febb5dad869e25cb7c1a07480c7a381be8cf011bb52719",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+      "bytes": 1357,
+      "sha256": "254398acc7ecebe67b2cab0582f82dac00557b959f75cdff19c00885758fc141",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+      "bytes": 3872,
+      "sha256": "6016472d2a5cada75c572758af89b2d0acbb8ca50f54471ede2304e2150e9911",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+      "bytes": 1510,
+      "sha256": "eb09f5a3f8ad0e302f5a9212f77b2360bce8b56ad7539294fd38ad16d6ff4101",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+      "bytes": 1581,
+      "sha256": "7d14bd360e234545369b9cf0df2043642dfacf22f29913e54d3c1c53aee259d8",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+      "bytes": 5471,
+      "sha256": "6f26e5314b2437de6860ef81700271ee4d58acc560ef940206f5b65bc20a216b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+      "bytes": 36563,
+      "sha256": "46a0436acebcd76e074f6a4a518ece8262ec1e23a4f986ccc97f07ebe727955b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+      "bytes": 1103,
+      "sha256": "60ae0f13e76cc2eaaa108677eefa4ce16b647f6bbe8cf0a1ac9429d82eca7248",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+      "bytes": 1535,
+      "sha256": "91b2be0a4696a7f98e38ec95d53fb3c1e8a476ce7246f54390276f94d9508ec2",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+      "bytes": 6389,
+      "sha256": "78b7299d4ca6d7cb8927e957b83e4bc85fd3a86f2c2c97f8b802a34ac512d775",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+      "bytes": 11562,
+      "sha256": "e8de1a7393457e9c88768b78e6ba790622fbefb040ce48194c2cb0f1b6d4e9ff",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+      "bytes": 3438,
+      "sha256": "e6c59961fac76abbcdfba5868e85f7fe7eb4f710de816bae63302e4315951121",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+      "bytes": 256,
+      "sha256": "9117ecd79d00160524d0c923aa41c10cd3cab3753bc985e3069eaa9f1481cc17",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+      "bytes": 1170,
+      "sha256": "379a933d79d62910b33cc9f17f63a3430c16a8ee216a82e824e9e0169c0e1702",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+      "bytes": 1564,
+      "sha256": "947e007730399c016f392ecbfcfa9e2c1bfa227924fd2823e74ec1e10964e47d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+      "bytes": 1511,
+      "sha256": "45d1dff3ad3ed6aec8947f7ce6a4781c535f1d73450b703c594d8bc6285c7736",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+      "bytes": 1553,
+      "sha256": "befd10530f302b2108022be94d74eed4943880fc0626ab762ca7b53521813eeb",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+      "bytes": 1485,
+      "sha256": "ad9a9e823df025f42389c1812eae28019f657d1ed7b3a4ebfd5010b0736a0da4",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+      "bytes": 14844,
+      "sha256": "f1b1748301cd4274f46733c218d510929661b4990855de5fc645dacd69c4371c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/stl.py",
+      "bytes": 170,
+      "sha256": "e1d5069541783ff83910fe440f19581484014d836c3bd61402f2d4c99e61fb03",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/__init__.py",
+      "bytes": 550,
+      "sha256": "bea7f49aa76d7fe04b562ddd918bcd7ff3a09069e9a7b75dfc40c2cbdf4d8489",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/_shared/stl.py",
+      "bytes": 5104,
+      "sha256": "8137e768075ca0dd7de25e70e7dd63c6d7d5a301028c4a41ece6e59b6555be5d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/_shared/__init__.py",
+      "bytes": 160,
+      "sha256": "0172429091cdb5c12636b432b475b8f1b79407e35d483a5bd9d15f9bf0bdbe05",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/_shared/__pycache__/stl.cpython-313.pyc",
+      "bytes": 6937,
+      "sha256": "f9c03a7b678f219c5284862cfa071db448bb7f9b497a5c0f50edd6bb85ae435f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/_shared/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 192,
+      "sha256": "7ae07cea1932cf082626c403a95407788598b235dbe8e0ccf1b6d1bcfd3a5785",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/__pycache__/stl.cpython-313.pyc",
+      "bytes": 228,
+      "sha256": "a16e0e853dedc095c8a77b9211abe7cb7b0ed2b39db0e0958a12da07e47c729f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cfg/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 1477,
+      "sha256": "074151f87b551d8c757b14edf01eb90e2086b64069e6d26fc501fac84a51a187",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/arrange.py",
+      "bytes": 1521,
+      "sha256": "19a4caaf2f4824467a9535bd7960fad6fb5e688d3c8512e304258650941da16c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/attachments.py",
+      "bytes": 3184,
+      "sha256": "0ebb6e3edd530e980b4f06a148b61f4877b509c13ee92102ca6a1fef69c7c565",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/default_fonts.py",
+      "bytes": 1918,
+      "sha256": "cc9661d671e794a9cad12756a81f8311d346123ad2708cd4fb1ed02c7295a7cd",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/extract_images.py",
+      "bytes": 3092,
+      "sha256": "4dfc5a83b30d6473c2a086b054e23416a2ed3827c3a6647c986d6ac363cbcabf",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/extract_text.py",
+      "bytes": 1386,
+      "sha256": "184bd80f4bc679448f9db82ce58e5bc16b8f6ea00fe079a49467ff0c5f0811de",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/fonts.py",
+      "bytes": 2829,
+      "sha256": "89567f0973ff3e4cb01b07bc61641f616d7d04dd858016713b5cd3db0bdcee37",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/imgtopdf.py",
+      "bytes": 2024,
+      "sha256": "5a9f60f9245dc205e05dcdba08704740e1c53af59eb69be1f50076616418e126",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/pageobjects.py",
+      "bytes": 4029,
+      "sha256": "be77329253a71a4b6d14f40e30f46b2f64874713b231b1ef46cbbbf78c0f699c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/pdfinfo.py",
+      "bytes": 1949,
+      "sha256": "d2b8bdf2124e24120f912de2ba0c316dfd969235447cfcce374a1dedd5b0b7c0",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/render.py",
+      "bytes": 21027,
+      "sha256": "889962a4636c29b327c03642468c95aa94da6365dcc06bdac16e8d3d61ff94b7",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/tile.py",
+      "bytes": 2325,
+      "sha256": "c276716f90abf0528f3936ff7c20af54880a3c6f9c87327a8b102c3967011ae1",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/toc.py",
+      "bytes": 2749,
+      "sha256": "49dbd40b0753161f6d824bcb8c5a51fc48259383e864858df2a4aa6a76fcc97c",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/_parsers.py",
+      "bytes": 3070,
+      "sha256": "789d22cfef6030c33b16e2f4d68e2c54b2d400d390d85eee1918a878cb6e7c7f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/_setup.py",
+      "bytes": 2326,
+      "sha256": "4e887dada62d361b3d3b6820ea7d5fedaa07b9cae51482a2e6c1de0469a68f60",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/_sysfonts.py",
+      "bytes": 3251,
+      "sha256": "d706fac6677a8583ea20939d0cb2fde39e4f246804c7398af98079a65b834337",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__init__.py",
+      "bytes": 119,
+      "sha256": "eb2b49690efe149596377bf9e2156556b67dc0c843b5939e5b872e2e791f6641",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__main__.py",
+      "bytes": 3954,
+      "sha256": "fd5f3e196b8511d8417f0365700dced5e7bafe77a22bb5170fdc347564a1f45b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/arrange.cpython-313.pyc",
+      "bytes": 2399,
+      "sha256": "027e9015fdd1a75e64a402f4a843e654dc2de074261c050ec6212cac6069e55f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/attachments.cpython-313.pyc",
+      "bytes": 4183,
+      "sha256": "fcb64601595ba7e7a88a99e6c20616ffe92f961cd745984bd52351555a6b8b93",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/default_fonts.cpython-313.pyc",
+      "bytes": 3497,
+      "sha256": "468b8839d189eed504bbee4973710e5a509101b27b3fe01805df3152fe0daa6b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/extract_images.cpython-313.pyc",
+      "bytes": 3926,
+      "sha256": "3ac834bbd17d09d80cc95749b99a158577c8f398b8fba1ef8986da2b9b2a5ad1",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/extract_text.cpython-313.pyc",
+      "bytes": 1686,
+      "sha256": "09423c7e8692db6607aaf98d4b49c0d0970e2f1b2a0712ed36aa55124e6f7a51",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/fonts.cpython-313.pyc",
+      "bytes": 3899,
+      "sha256": "83676b934649792b1cff663f13d3c20bbae758de00589b7c20583586230afc7d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/imgtopdf.cpython-313.pyc",
+      "bytes": 2446,
+      "sha256": "cbe7d88301c79dd2085366a9cba7aaf38e419d53a301be18014f4d057a872611",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/pageobjects.cpython-313.pyc",
+      "bytes": 5420,
+      "sha256": "4ad184fa87b766ac344a531845420b2ca229502625279e7bec79c89bb3f170d8",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/pdfinfo.cpython-313.pyc",
+      "bytes": 3397,
+      "sha256": "e4ad8d7a7284159bcaea72f65bd1f0a8ca4fb40c0c56104b061583fde2fff975",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/render.cpython-313.pyc",
+      "bytes": 26770,
+      "sha256": "ffa7ac9208f25efe218c09e91c84d710e5e2c4442e1f2ca2839e3aa28f5516ff",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/tile.cpython-313.pyc",
+      "bytes": 3108,
+      "sha256": "9190847643c6320b91eb46a2fd626fda974790bb88ea3fceb1b8c424617cafac",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/toc.cpython-313.pyc",
+      "bytes": 4176,
+      "sha256": "5161d65fc71ad1019be586ec61fd64c1f9f4af8b86ec9846a43f4e5840080cea",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/_parsers.cpython-313.pyc",
+      "bytes": 4603,
+      "sha256": "14894328115e0a7dd9e11b13ebea392f007c43192264780b14527cb98bcc87ea",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/_setup.cpython-313.pyc",
+      "bytes": 3268,
+      "sha256": "741a8084c59d2fdb8b17d85280833efa960735c11b69763d1f3e6a8c1c5f8d3d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/_sysfonts.cpython-313.pyc",
+      "bytes": 5944,
+      "sha256": "32f0c6667e02abbdd77eafe960c6f4250c2470e342b49c5085ccb06c88e30389",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 184,
+      "sha256": "66f79190a9377110468751569d28ca6eb09bfab3c353b1185990876800ce110b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_cli/__pycache__/__main__.cpython-313.pyc",
+      "bytes": 4779,
+      "sha256": "b5a6e43168287359c401caee3a8f1187697c542739e91e2eec90bfa09db64fbb",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/bindings.py",
+      "bytes": 153280,
+      "sha256": "68cfceb3b265e25fd38a6041e9ebedfce8ba051eec6569709af5a36465ce85b5",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/pdfium.dll",
+      "bytes": 7835648,
+      "sha256": "42d87f68957d745ce9377dfb1d8d63691e19082a7ec29ff421d22779d3142b29",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/version.json",
+      "bytes": 160,
+      "sha256": "e7176483fc8dc8eb85f10b13f60635f27a9c3e2e8e117d910e766f83d3227a4f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/version.py",
+      "bytes": 2664,
+      "sha256": "650422c7beaa6b233576531011a4a478eb3b73dc319febc5acd46c24b55ac241",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/__init__.py",
+      "bytes": 841,
+      "sha256": "c8279b9e5b5171d37a3bcdb6628b7da8fb009d2cb803ea0e877c0381f52722d8",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/__pycache__/bindings.cpython-313.pyc",
+      "bytes": 110978,
+      "sha256": "ff506bada51e860ebe069573816bad5f8f1fbf6998fd5d0641063ab6429e898b",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/__pycache__/version.cpython-313.pyc",
+      "bytes": 3628,
+      "sha256": "26888e49648900b3ab5598dc5333d430f28070c3197ead57a3fdadb62984f67e",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/rendering/pypdfium2_raw/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 835,
+      "sha256": "74cf4e92d102629cc66233882e343aa092da885298143405bba218c75aef0b8e",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/review/contact_sheet.png",
+      "bytes": 787138,
+      "sha256": "968e38e9f195fccf0b72710f1fbb60f71e7cc6f7743c67a68671c8e0a7137833",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_01.png",
+      "bytes": 145460,
+      "sha256": "79204841c4ed3c026019705e29c6db3f003d64c667ee3133c64121f5e082e538",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_02.png",
+      "bytes": 365164,
+      "sha256": "dab2c73b2baeff99b2316066df940ad755f4348a1ad45af87945f79119e89a07",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_03.png",
+      "bytes": 348806,
+      "sha256": "b835bf040f293015d318efeac1e01514c8eec5cebb827f1782baff01ab952412",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_04.png",
+      "bytes": 340952,
+      "sha256": "8fae2a25a09a0f9b461a0d57a3054cb717b166cab0dc3f0bd90d5ca0c92f13f4",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_05.png",
+      "bytes": 298937,
+      "sha256": "cf25e4a76aa171e1f4172a85c4aac7b71daff3848972e343f8c3bdd23d497f67",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_06.png",
+      "bytes": 348662,
+      "sha256": "21adc2511feafc6c9ab9529dbdd3404b7d8416637c06842f8172841cdce963d3",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_07.png",
+      "bytes": 315766,
+      "sha256": "34209c8f3d1e24f6836318b3e402a507ed2416edbc2020a7ccea070978e73463",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_08.png",
+      "bytes": 373404,
+      "sha256": "1754cb7691e7b9baa13b8ca184243c9bd36c3c38cb1abc832ee31c3ee23cc023",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_09.png",
+      "bytes": 268564,
+      "sha256": "e909da1447edcedd35fbad8126b7878731a21170832e466af60a0ea493e2228f",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_10.png",
+      "bytes": 352218,
+      "sha256": "9e574fc281f15e3d187d0a534fc305f8be895830b670e4932472f8f2d27bd6f4",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/review/page_11.png",
+      "bytes": 450353,
+      "sha256": "d8bd0449dd9a25be6ec1c0f434c6d54a28936e9998319422c6f13b8c609378f4",
+      "identical_copies_in_reports": [],
+      "classification": "academic_report_build_or_visual_review"
+    },
+    {
+      "path": "tmp/pdfs/tooling/tectonic.zip",
+      "bytes": 21060223,
+      "sha256": "f61ce51f0b0ade1015b7de7ef368541c5424e9756ecbd0d7af97d6d48030845f",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/pdfs/tooling/tectonic/tectonic.exe",
+      "bytes": 51538432,
+      "sha256": "99ffcfdbf1ebf8bdda9e791942e3d06aedb12463fddc33f07de6f5211c8bf08d",
+      "identical_copies_in_reports": [],
+      "classification": "local_tooling_or_cache_not_scientific_evidence"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/protected_inputs_sha256.json",
+      "bytes": 15943,
+      "sha256": "9bc0d8a1d8446ffaedf3dcd246bd132e0a454a00a4251cb30491af5ba3dd950d",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/verification.json",
+      "bytes": 17465,
+      "sha256": "3d06bae1aec77d1013eabe220c92fa6431208fe882bc49dd6b1fdd83acfe9334",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/verify_evidence.py",
+      "bytes": 8673,
+      "sha256": "1136148232cb2d3feac05052a56773a713ff136ebbef440e4e90c13c6cfd0b05",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/diagnostic_2_7B2.md",
+      "bytes": 7875,
+      "sha256": "fb767c73e983a60893c7765ff18a576ae6533c0c879499a4deab10fceb31a352",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/errors_B2_32.csv",
+      "bytes": 12061,
+      "sha256": "b6057d21fb2e7c1b34b61d749c88633b319a9ef884dd1fcdeda2cd25bd83a221",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/error_summary_32.csv",
+      "bytes": 475,
+      "sha256": "ef7180d47b7c996481817ff7fd3bac31da7b6ab82ab71e9af14aa616fe0dc8de",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/visual_errors_Czech.png",
+      "bytes": 2594351,
+      "sha256": "c2d9dc1123d15b078fe37a093578f9ac93867139ce6fe8e822151ca2499521ae",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_error_analysis/visual_errors_ID.png",
+      "bytes": 2393257,
+      "sha256": "74cc43c816f3d56d0fac4736a268867fcf6f63f067640a044119e865d9aa388d",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_visual_diagnostic/inference_run.json",
+      "bytes": 5224,
+      "sha256": "8791fc9674d9fe6fe66e1ded193f105b599045f1c3a7a2db20397ea09986a672",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    },
+    {
+      "path": "tmp/phase_2_7C_20261118/extracted/roadguard_B2_visual_diagnostic/predictions_B2_32.csv",
+      "bytes": 712203,
+      "sha256": "20156bd6b550b8dd597804934980f051a3fb14b82706ded5f8500ae3166f46ea",
+      "identical_copies_in_reports": [],
+      "classification": "scientific_provenance_or_diagnostic_preserve"
+    }
+  ],
+  "tmp_scan_errors": [],
+  "tmp_summary": {
+    "files": 183,
+    "bytes": 95210081,
+    "files_with_identical_report_copy": 0,
+    "classification_counts": {
+      "historical_frontend_test_or_baseline_evidence": 8,
+      "image_orientation_visual_test_evidence": 1,
+      "academic_report_reproduction_script_or_config": 4,
+      "academic_report_build_or_visual_review": 18,
+      "local_tooling_or_cache_not_scientific_evidence": 142,
+      "scientific_provenance_or_diagnostic_preserve": 10
+    }
+  },
+  "historical_report_sha256_at_mission_start": {
+    "reports/audit/china_motorbike_audit_01/exact_duplicates_with_China.csv": "f2c4d8f7ba90ac53d600cc6926f53c34cd727f8878be9805490ae2643056e55b",
+    "reports/audit/china_motorbike_audit_01/manifest_China_MotorBike.csv": "a5a99f2753978c79953af19a380ecc94dc45c68986bd94c8bbb628779da13071",
+    "reports/audit/china_motorbike_audit_01/manifest_summary.json": "92b6c5ad7a0b381a276a1658a115d72ced223d734abaa9a97010420bb4e9f721",
+    "reports/audit/china_motorbike_audit_01/near_duplicate_candidates_with_China.csv": "3c66d189846c3be87877bbe63af709093e9380b9aa13d8022438985c82a3f6e7",
+    "reports/audit/china_motorbike_audit_01/protected_inputs_sha256.json": "ea0ddd643f4b8fb40013bbcfcedb356104a41d0740da90f24536d2146d46e738",
+    "reports/audit/china_motorbike_audit_01/results.json": "7f986f0090bf864a9c4f8e6a13a67a9ab2f9d24fe16bf367a74a6b10ea3c1911",
+    "reports/audit/china_motorbike_audit_01/similarity_components_China.csv": "f57fc5438192df11abaf328aae37f5625be1b6d506308d14331e879957366788",
+    "reports/audit/china_motorbike_audit_01/visual_check_China_MotorBike.png": "ac74e9ba320af83d3e9d0abb44c2e6634010e2ed8e25f15a334a2018b13d5d55",
+    "reports/audit/china_motorbike_audit_01/visual_sample.csv": "1c4408f4999087fb30954c402d891370b97b2b9c69d0a34faccc89cf8bc5b558",
+    "reports/audit/china_motorbike_audit_01/audit/anomalies.csv": "5d1a3c224a187ff3f8264deed8b92e10cfbada974635f3aedb1bee54f9061403",
+    "reports/audit/china_motorbike_audit_01/audit/class_counts.csv": "7b67ab5374657aa7b2863152b0d2aa9dfe30e2f7a0c1d87dc825f211640a7880",
+    "reports/audit/china_motorbike_audit_01/audit/country_summary.csv": "89843a43a9fac022fb4078f0b9a4bd32593c673239268becb4deafcbc4cc4b04",
+    "reports/audit/china_motorbike_audit_01/audit/dimension_statistics.csv": "ba1514b065f7355372c221399df4bd411dd8c97854aaa47559b0252623af7312",
+    "reports/audit/china_motorbike_audit_01/audit/missing_associations.csv": "cf75d2918a078f17219ed61c29831520ceca0c1728d3f448d94dd230d8ac095f",
+    "reports/audit/china_motorbike_audit_01/audit/summary.json": "45ad73d5967f9f82dcf79518ed223c8266e4c0292da45c74dd15497cb9fd884b"
+  }
+}

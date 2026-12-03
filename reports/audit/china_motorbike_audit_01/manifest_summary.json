@@ -1,0 +1,54 @@
+{
+  "class_ids": {
+    "D00": 0,
+    "D10": 1,
+    "D20": 2,
+    "D40": 3
+  },
+  "countries": {
+    "China_MotorBike": {
+      "categories": {
+        "empty_xml": 0,
+        "mixed": 180,
+        "non_target_only": 43,
+        "target_only": 1754,
+        "unusable_annotation": 0
+      },
+      "image_count": 1977,
+      "instances_per_class": {
+        "D00": 2678,
+        "D10": 1096,
+        "D20": 641,
+        "D40": 235
+      },
+      "non_target_count": 277,
+      "object_count": 4927,
+      "target_count": 4650,
+      "valid_target_count": 4650
+    }
+  },
+  "dataset_root": ".",
+  "image_count": 1977,
+  "issue_counts": {},
+  "paths": "POSIX, relative to the dataset root passed as --input",
+  "pillow_version": "13.0.0",
+  "python_version": "3.13.13",
+  "scan_errors": [],
+  "schema_version": 1,
+  "sequence_metadata": {
+    "exif_context_fields_image_counts": {},
+    "limitation": "No groups inferred from filenames or numeric suffixes. Explicit metadata, if present, still requires semantic validation; timestamps/GPS alone are not validated trip identifiers.",
+    "sidecar_files_to_review": [],
+    "validated_route_or_sequence_groups": false,
+    "xml_context_fields_image_counts": {},
+    "xml_top_level_tag_counts": {
+      "filename": 1977,
+      "folder": 1977,
+      "object": 1977,
+      "segmented": 1977,
+      "size": 1977
+    }
+  },
+  "unpaired_xml_paths": [],
+  "xml_count": 1977
+}
