@@ -11,7 +11,7 @@ IoU >= 0.5), et l'opération est refusée si ces appariements sont incompatibles
 Les sous-types d'erreur demeurent des hypothèses heuristiques.
 
 Utilisation Windows PowerShell :
-    python .\\RoadGuard_B2_B4_visual_review_v2.py `
+    python .\\scripts\\analysis\\RoadGuard_B2_B4_visual_review_v2.py `
       --dataset .\\data\\processed\\roadguard_tests_v1 `
       --analysis .\\reports\\analysis\\B2_B4_error_audit_test_id_v3 `
       --archive .\\artifacts\\ZIP\\RoadGuard_B2_B4_TestID_Final_Results.zip `

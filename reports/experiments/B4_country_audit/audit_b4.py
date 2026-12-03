@@ -202,7 +202,7 @@ def run(output, archives=ARCHIVES):
         "reports/experiments/B3_multisource/dataset_summary_B3.json",
         "reports/experiments/B3_multisource/excluded_Repair_B3.csv",
         "reports/experiments/B3_multisource/groups_China_B3.csv",
-        "tmp/china_motorbike_audit_01/manifest_China_MotorBike.csv",
+        "reports/audit/china_motorbike_audit_01/manifest_China_MotorBike.csv",
         "artifacts/roadguard_B2_fulltrain_artifacts/results.csv",
         "artifacts/RoadGuard_B3_Final_Results/results.csv")]
     before = {p.relative_to(ROOT).as_posix(): sha(p) for p in sources}

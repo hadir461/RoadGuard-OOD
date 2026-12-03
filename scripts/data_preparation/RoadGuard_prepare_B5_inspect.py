@@ -4,7 +4,7 @@ Lit les paramètres B2/B4 et la provenance B4 dans l'archive d'évaluation.
 Ne lance ni Ultralytics, ni entraînement, ni inférence, ni évaluation OOD.
 
 Depuis la racine RoadGuard-OOD (PowerShell) :
-  python .\\RoadGuard_prepare_B5_inspect.py `
+  python .\\scripts\\data_preparation\\RoadGuard_prepare_B5_inspect.py `
     --archive .\\artifacts\\ZIP\\RoadGuard_B2_B4_TestID_Final_Results.zip
 """
 from __future__ import annotations

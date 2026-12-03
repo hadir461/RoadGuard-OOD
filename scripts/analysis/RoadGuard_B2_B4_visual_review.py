@@ -5,7 +5,7 @@ N'entraîne rien, ne lance aucune inférence et n'altère aucun rapport existant
 Produit dans un NOUVEAU dossier index.html, aperçus FP/FN et résumé JSON.
 
 Exemple depuis la racine RoadGuard-OOD :
-  python RoadGuard_B2_B4_visual_review.py \
+  python scripts/analysis/RoadGuard_B2_B4_visual_review.py \
     --dataset data/processed/roadguard_tests_v1 \
     --analysis reports/analysis/B2_B4_error_audit_test_id_v3 \
     --output reports/analysis/B2_B4_visual_review_test_id_v1

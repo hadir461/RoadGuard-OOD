@@ -6,7 +6,7 @@ Requiert Python >=3.9 et Pillow. Les JSONL utilises viennent de l'analyse
 Norway a conf=0.25, NMS IoU=0.70, appariement GT/prediction IoU>=0.50.
 
 Exemple sous PowerShell, depuis la racine RoadGuard-OOD :
-    python .\RoadGuard_B5_Norway_visual_review.py `
+    python .\scripts\analysis\RoadGuard_B5_Norway_visual_review.py `
       --analysis .\reports\analysis\B5_control_norway_dev_v1\norway_errors_v1 `
       --images .\data\processed\roadguard_b5_norway_dev_v1\images\val `
       --output .\reports\analysis\B5_control_norway_dev_v1\norway_visual_review_v1 `
