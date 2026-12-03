@@ -1,83 +1,38 @@
 import { Accordion } from "../components/Accordion";
-import { PageHeader } from "../components/ui";
-import { CLASS_LABELS } from "../presentation";
-import { Icon } from "../components/Icon";
+import { PageHeader, formatNumber } from "../components/ui";
+import { ThemeToggle } from "../components/ThemeToggle";
+import history from "../data/experiments.json";
+import learning from "../data/learning-history.json";
 
-export function Help({ metadata }) {
-  const questions = [
-    [
-      "Que signifie ID / OOD ?",
-      "ID désigne les domaines sources India et Japan. OOD désigne un domaine géographique différent, ici Czech. Ses résultats sont diagnostiques post hoc et ne valident pas la robustesse en conditions réelles.",
-    ],
-    [
-      "Pourquoi certaines fissures ne sont-elles pas détectées ?",
-      "L’échelle du défaut, l’éclairage, le cadrage, le revêtement et le changement de domaine peuvent limiter le modèle. Une photo sans boîte prédite ne prouve pas l’absence de dégradation.",
-    ],
-    [
-      "Comment importer une image ?",
-      "Ouvrez Analyse routière, glissez une seule photo dans la zone d’import ou utilisez Sélectionner une image. Lancez ensuite l’analyse lorsque le moteur est prêt.",
-    ],
-    [
-      "Quels formats et quelles limites ?",
-      `JPEG et PNG non animés. ${metadata ? `Limites annoncées par l’API : ${(metadata.max_upload_bytes / 1024 / 1024).toLocaleString("fr-FR")} Mio et ${(metadata.max_image_pixels / 1000000).toLocaleString("fr-FR")} millions de pixels.` : "Les limites exactes sont vérifiées à la connexion au backend."}`,
-    ],
-    [
-      "À quoi correspondent les quatre classes ?",
-      CLASS_LABELS.map(
-        (label, i) =>
-          `${["D00", "D10", "D20", "D40"][i]} : ${label.toLowerCase()}`,
-      ).join(" ; ") + ".",
-    ],
-    [
-      "Comment interpréter le score et les boîtes ?",
-      "Le score est la confiance du modèle, pas une certitude ni une mesure de gravité. La boîte localise le rectangle prédit dans l’image orientée. Ouvrez une détection pour consulter ses coordonnées xyxy.",
-    ],
-    [
-      "Que signifie une absence de détection ?",
-      "Aucune boîte n’a dépassé le seuil retourné. Cela ne garantit pas une chaussée sans dégradation : éclairage, échelle, cadrage et domaine peuvent limiter le détecteur.",
-    ],
-    [
-      "Que faire si l’analyse échoue ?",
-      "Vérifiez l’état du backend et du modèle, puis le format et la taille du fichier. Un moteur absent ou simulé n’est pas utilisé pour produire des prédictions. Aucune relance d’inférence n’est automatique.",
-    ],
-    [
-      "Pourquoi proposer un PNG serveur ?",
-      "Si les dimensions orientées navigateur/serveur diffèrent, les boîtes JSON ne sont pas superposées. Le bouton de secours génère un PNG par une seconde inférence, uniquement à votre demande.",
-    ],
-    [
-      "Les résultats sont-ils un diagnostic de sécurité ?",
-      "Non. RoadGuard-OOD est un prototype universitaire. La robustesse hors domaine n’est pas validée et une décision d’inspection humaine reste nécessaire.",
-    ],
+export function Help({ theme, onToggleTheme }) {
+  const champion = history.experiments.find((entry) => entry.code === history.champion);
+  const finalMap = history.benchmarks.native.val_id[champion.code].metrics.map50_95;
+  const lastEpoch = learning.runs.find((entry) => entry.code === champion.code).rows.at(-1);
+  const scientific = [
+    ["Pourquoi deux pays au départ ?", "India et Japan définissent les sources ID initiales. Leurs partitions historiques de validation et de test restent inchangées pour comparer les modèles sur les mêmes données."],
+    ["Pourquoi deux évaluateurs ?", "Ultralytics fournit les métriques natives du détecteur ; COCOeval apporte une évaluation selon un protocole COCO explicite. Leurs paramètres et agrégations diffèrent : les résultats restent séparés. Le F1 natif moyenné par classe est distinct du F1 COCOeval à seuil fixe."],
+    ["Pourquoi les performances OOD sont-elles faibles ?", "Les différences d’échelle, de revêtement, de prise de vue et d’annotations peuvent contribuer au changement de domaine, sans cause unique démontrée. Norway DEV est un domaine externe de développement ; Czech OOD est un domaine hors distribution déjà consulté, utilisé comme diagnostic post hoc. La robustesse OOD générale n’est pas validée."],
+    ["Pourquoi B5_DG a-t-il été sélectionné ?", `B5_DG est le champion annoncé, sélectionné sur Val ID avec COCOeval dans le protocole final standard_640, sans sélection sur Czech. Son benchmark final Ultralytics Val ID atteint ${formatNumber(finalMap * 100, 3)} % de mAP50–95 ; les ${formatNumber(lastEpoch["metrics/mAP50-95(B)"] * 100, 3)} % de l’époque ${lastEpoch.epoch} appartiennent à l’historique d’entraînement. B5_DG ajoute RandomGamma à B5_Control ; une seule expérience par configuration ne démontre pas de significativité statistique.`],
+    ["Les prédictions constituent-elles un diagnostic ?", "Non. RoadGuard-OOD est un prototype universitaire d’aide à l’inspection : ses prédictions ne constituent pas un diagnostic de sécurité routière. Une absence de détection ne garantit pas l’absence de dégradation ; l’interprétation humaine reste nécessaire."],
+    ["Pourquoi YOLO11n puis YOLO11s ?", "B0 à B3 utilisent YOLO11n ; B4, B5_Control et B5_DG utilisent YOLO11s. B4 étudie l’augmentation de capacité sur India/Japan. Cette capacité supplémentaire augmente aussi le coût de calcul et ne garantit pas un gain de généralisation OOD."],
+    ["Pourquoi sept modèles ?", `Les ${history.experiments.length} modèles étudient une progression expérimentale : B0, référence ; B1, photométrie ; B2, volume ID ; B3, ajout de China MotorBike ; B4, capacité YOLO11s ; B5_Control, configuration India/Japan/USA ; B5_DG, ajout de RandomGamma. Chaque modèle dispose de 50 époques archivées ; cette progression n’isole pas tous les facteurs.`],
+    ["Pourquoi utiliser l’USA et non un entraînement avec les quatre pays ?", "B3 explore India/Japan/China MotorBike après exclusion des images contenant Repair ; B5_Control et B5_DG explorent India/Japan/USA. Aucun entraînement cumulatif avec ces quatre pays n’a été réalisé. Ces configurations, dont les architectures et initialisations diffèrent, ne prouvent ni la supériorité de l’USA sur China ni une composition géographique optimale."],
+    ["Quelle est la différence entre ID et OOD ?", "ID désigne les distributions de référence, ici les partitions communes India/Japan de validation et de test. OOD désigne un changement de distribution, notamment géographique pour Czech. Les sources d’entraînement varient selon les modèles ; Norway DEV reste un domaine externe de développement distinct du test ID et du diagnostic Czech."],
+    ["Que signifie mAP50–95 ?", "La mAP50–95 moyenne les AP des classes pour des seuils IoU de 0,50 à 0,95, par pas de 0,05. Elle évalue la détection et la précision de localisation selon le protocole de l’évaluateur ; ce n’est pas un pourcentage d’images entièrement correctes."],
+    ["Quelle est la différence entre précision, rappel et F1-score ?", "La précision mesure la part des détections correctes : TP / (TP + FP). Le rappel mesure la part des objets annotés retrouvés : TP / (TP + FN). Le F1 combine précision et rappel par une moyenne harmonique, selon le seuil et l’agrégation retenus. Un score de confiance individuel n’est pas la précision du modèle."],
+    ["Pourquoi utilisons-nous ONNX Runtime et MLflow ?", "ONNX Runtime exécute l’inférence ONNX sur CPU dans FastAPI. MLflow conserve les paramètres, métriques, artefacts et versions du registre ; les runs importés sont historiques, sans entraînement en direct. Le modèle réellement servi est vérifié séparément par les métadonnées et le SHA-256 de FastAPI ; ouvrir cette FAQ ne lance aucune inférence."],
   ];
-  return (
-    <section className="view-panel help-page">
-      <PageHeader
-        eyebrow=""
-        title="Documentation et aide"
-        description="Importer, comprendre, vérifier : les réponses utiles, au bon endroit."
-      />
-      <div className="help-layout">
-        <aside className="help-intro surface">
-          <span className="surface-icon">
-            <Icon name="info" size={25} />
-          </span>
-          <h2>Guide d’utilisation</h2>
-          <p>
-            La console aide à observer et à documenter. Vous gardez
-            l’interprétation du résultat.
-          </p>
-          <a href="#/analysis" className="button primary">
-            Ouvrir l’analyse
-          </a>
-        </aside>
-        <div className="faq-list">
-          {questions.map(([question, answer], i) => (
-            <Accordion key={question} question={question} defaultOpen={i === 2}>
-              {answer}
-            </Accordion>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+  return <section className="view-panel help-page">
+    <PageHeader eyebrow="CONSOLE / AIDE / FAQ" title="Aide / FAQ"
+      description="Comprendre le projet, les expérimentations et les résultats."
+      action={<div className="page-heading-actions">
+        <a href="#/analysis" className="button primary">Nouvelle analyse</a>
+        {onToggleTheme && <ThemeToggle theme={theme} onToggle={onToggleTheme} />}
+      </div>} />
+    <article className="surface help-questions" aria-labelledby="help-scientific-title">
+      <h2 id="help-scientific-title">Questions scientifiques</h2>
+      <div className="faq-list">{scientific.map(([question, answer]) =>
+        <Accordion key={question} question={question}>{answer}</Accordion>)}</div>
+    </article>
+  </section>;
 }

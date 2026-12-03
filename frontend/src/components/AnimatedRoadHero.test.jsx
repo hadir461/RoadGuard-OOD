@@ -5,7 +5,7 @@ import { AnimatedRoadHero } from "./AnimatedRoadHero";
 import { Dashboard } from "../pages/Dashboard";
 import { syntheticMetadata } from "../test/fixtures";
 
-it("describes an illustration without model results and hides decorative SVG from assistive technology", () => {
+it("labels Canvas and its four counters as an illustration, separate from model results", () => {
   const { container } = render(<AnimatedRoadHero />);
   const hero = screen.getByRole("region", { name: "Animation routière illustrative" });
   expect(within(hero).getByRole("heading", { level: 2 })).toHaveTextContent("RoadGuard-OOD");
@@ -13,9 +13,11 @@ it("describes an illustration without model results and hides decorative SVG fro
   expect(within(hero).getByText(/Détection des fissures et nids-de-poule avec généralisation OOD/)).toBeVisible();
   expect(within(hero).queryByRole("img")).not.toBeInTheDocument();
   expect(container.querySelector(".road-hero__scene")).toHaveAttribute("aria-hidden", "true");
-  expect(container.querySelectorAll(".road-hero__dash")).toHaveLength(8);
-  expect(container.querySelectorAll(".road-hero__crack")).toHaveLength(3);
-  expect(within(hero).queryByText(/D00|D10|D20|D40|\d+\s?%/)).not.toBeInTheDocument();
+  expect(container.querySelector("canvas")).toBeInTheDocument();
+  expect(container.querySelector("iframe")).not.toBeInTheDocument();
+  const counters = within(hero).getByRole("group", { name: "Compteurs illustratifs, sans inférence" });
+  ["D00", "D10", "D20", "D40"].forEach((name) => expect(within(counters).getByText(name)).toBeVisible());
+  expect(counters.querySelectorAll("b")).toHaveLength(4);
 });
 
 it("can pause and resume by keyboard without replacing the illustration", async () => {
@@ -35,18 +37,26 @@ it("can pause and resume by keyboard without replacing the illustration", async 
   expect(container.querySelector(".road-hero__scene")).toBe(scene);
 });
 
-it("uses independent SVG paint definitions when mounted more than once", () => {
+it("keeps independent controls and unique descriptions across multiple mounts", async () => {
+  const user = userEvent.setup();
   const { container } = render(<><AnimatedRoadHero /><AnimatedRoadHero /></>);
+  const heroes = screen.getAllByRole("region");
+  await user.click(within(heroes[0]).getByRole("button"));
+  expect(within(heroes[0]).getByRole("button")).toHaveTextContent("Lecture");
+  expect(within(heroes[1]).getByRole("button")).toHaveTextContent("Pause");
   const ids = [...container.querySelectorAll("[id]")].map((node) => node.id);
   expect(new Set(ids).size).toBe(ids.length);
-  container.querySelectorAll(".road-hero").forEach((hero) => {
-    hero.querySelectorAll("[fill], [stroke], [clip-path]").forEach((node) => {
-      ["fill", "stroke", "clip-path"].forEach((attribute) => {
-        const reference = node.getAttribute(attribute)?.match(/^url\(#(.+)\)$/)?.[1];
-        if (reference) expect([...hero.querySelectorAll("[id]")].some((target) => target.id === reference)).toBe(true);
-      });
-    });
-  });
+});
+
+it("respects reduced motion and listens for preference changes", () => {
+  const listeners = new Set();
+  const preference = { matches: true, addEventListener: (_, fn) => listeners.add(fn), removeEventListener: (_, fn) => listeners.delete(fn) };
+  vi.stubGlobal("matchMedia", () => preference);
+  const { unmount } = render(<AnimatedRoadHero />);
+  expect(screen.getByRole("button", { name: "Reprendre l’animation routière" })).toBeDisabled();
+  expect(screen.getByRole("region")).toHaveAttribute("data-paused", "true");
+  unmount();
+  expect(listeners.size).toBe(0);
 });
 
 it("inserts only the hero between the unchanged page header and the four existing KPIs", () => {
@@ -58,8 +68,8 @@ it("inserts only the hero between the unchanged page header and the four existin
   expect(page.children[2]).toHaveClass("kpi-grid");
   expect(page.querySelectorAll(".kpi-grid .kpi-card")).toHaveLength(4);
   expect(screen.getByRole("link", { name: "Nouvelle analyse" })).toHaveAttribute("href", "#/analysis");
-  ["Modèle actif", "API FastAPI", "Classes configurées", "mAP50–95 B2 · val ID",
-    "Performances des modèles", "Modèle de démonstration", "Apprentissage du champion"].forEach((label) => {
+  ["Modèle actif", "mAP50–95 · Val ID", "Modèles entraînés", "Évaluations finales",
+    "Performances des modèles", "Champion par domaine", "Apprentissage du Champion"].forEach((label) => {
     expect(screen.getByText(label)).toBeInTheDocument();
   });
   expect(refresh).not.toHaveBeenCalled();

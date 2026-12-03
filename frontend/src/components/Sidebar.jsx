@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   AnimatePresence,
   motion,
@@ -9,6 +9,7 @@ import { VIEWS } from "../navigation";
 import { Icon } from "./Icon";
 import { AnimatedLogo } from "./AnimatedLogo";
 import { AmbientLight } from "./AmbientLight";
+import history from "../data/experiments.json";
 
 export function Sidebar(props) {
   return (
@@ -32,7 +33,34 @@ function SidebarPanel({
   const panel = useRef(null);
   const present = useIsPresent();
   const reduced = useReducedMotion();
-  const activeIndex = VIEWS.findIndex((item) => item.id === view);
+  const navigation = useRef(null);
+  const [indicator, setIndicator] = useState({ y: 0, height: 0 });
+  const confirmedChampion = metadata?.ready && metadata.backend === "onnxruntime"
+    && metadata.model_version === history.champion && metadata.artifact_sha256 === history.deployment.artifact_sha256;
+  // The highlight shares the links' scrolling coordinate system; no fixed link-height calculation.
+  useLayoutEffect(() => {
+    const nav = navigation.current;
+    function measure() {
+      const active = nav?.querySelector('[aria-current="page"]');
+      if (!active) return;
+      const next = { y: active.offsetTop, height: active.offsetHeight };
+      setIndicator((old) => old.y === next.y && old.height === next.height ? old : next);
+      if (nav.clientHeight) {
+        if (next.y < nav.scrollTop) nav.scrollTop = next.y;
+        else if (next.y + next.height > nav.scrollTop + nav.clientHeight) nav.scrollTop = next.y + next.height - nav.clientHeight;
+      }
+    }
+    measure();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(measure);
+    if (nav) {
+      observer?.observe(nav);
+      if (nav.firstElementChild) observer?.observe(nav.firstElementChild);
+      const active = nav.querySelector('[aria-current="page"]');
+      if (active) observer?.observe(active);
+    }
+    window.addEventListener("resize", measure);
+    return () => { observer?.disconnect(); window.removeEventListener("resize", measure); };
+  }, [view, collapsed, mobile]);
   const modal = mobile && open && present;
   useEffect(() => {
     if (!modal) return;
@@ -126,9 +154,11 @@ function SidebarPanel({
         <span id="sidebar-title" className="sr-only">
           Navigation RoadGuard-OOD
         </span>
-        <nav aria-label="Navigation de la console">
+        <span className="sidebar-section-label nav-label" aria-hidden="true">ESPACE DE TRAVAIL</span>
+        <nav ref={navigation} aria-label="Navigation de la console" className="grouped-navigation">
+          <div className="navigation-items">
           <motion.span className="nav-active-indicator" aria-hidden="true" initial={false}
-            animate={{ y: activeIndex * 60 }} transition={{ duration: reduced ? 0 : 0.32, ease: [0.22, 1, 0.36, 1] }}>
+            animate={{ y: indicator.y, height: indicator.height }} transition={{ duration: reduced ? 0 : 0.32, ease: [0.22, 1, 0.36, 1] }}>
             <span key={view} className="nav-light-sweep" />
           </motion.span>
           {VIEWS.map((item) => (
@@ -152,8 +182,9 @@ function SidebarPanel({
               )}
             </a>
           ))}
+          </div>
         </nav>
-        <motion.div className="sidebar-session" initial={{ opacity: reduced ? 1 : 0, y: reduced ? 0 : 12 }}
+        <motion.div className="sidebar-session" data-ready={Boolean(metadata?.ready && metadata.backend === "onnxruntime")} initial={{ opacity: reduced ? 1 : 0, y: reduced ? 0 : 12 }}
           animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : 0.4, delay: reduced ? 0 : 0.2 }}>
           <span className="session-icon">
             <Icon name="shield" size={20} />
@@ -161,9 +192,7 @@ function SidebarPanel({
           <div className="nav-label">
             <strong>{metadata?.model_version || "Modèle en attente"}</strong>
             <span>
-              {metadata?.ready && metadata.backend === "onnxruntime"
-                ? "Moteur prêt · ONNX"
-                : "État non prêt"}
+              {confirmedChampion ? "Champion actif · ONNX" : metadata?.ready && metadata.backend === "onnxruntime" ? "Moteur prêt · ONNX" : "État non prêt"}
             </span>
           </div>
         </motion.div>

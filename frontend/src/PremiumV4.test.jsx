@@ -58,25 +58,27 @@ it("retains comparison safety for absent detections, hidden boxes and PNG fallba
   expect(compare()).toBeDisabled();
 });
 
-it("retains all historical details, five runs and scientific controls in the pastel cards", async () => {
+it("retains seven collapsible historical records, provenance, checkboxes and the original epoch slider", async () => {
   render(<Experiments />);
+  const user = userEvent.setup();
+  await user.click(screen.getByText("Configurations archivées et liens des runs MLflow"));
   const runs = screen.getAllByRole("listitem");
-  expect(runs).toHaveLength(5);
+  expect(runs).toHaveLength(7);
   for (const [index, card] of runs.entries()) {
     const run = history.experiments[index];
+    await user.click(card.querySelector("summary"));
     expect(card).toHaveAttribute("data-run", run.code);
-    expect(within(card).getByText(run.best_logged_validation_map50_95.toLocaleString("fr-FR", { minimumFractionDigits: 5 }))).toBeVisible();
-    expect(within(card).getByText(run.map50_at_best_logged_epoch.toLocaleString("fr-FR", { minimumFractionDigits: 5 }))).toBeVisible();
-    expect(within(card).getByText(/hsv_v \/ seed/)).toBeVisible();
+    expect(within(card).getByText((run.best_logged_validation_map50_95 * 100).toLocaleString("fr-FR", { minimumFractionDigits: 3, maximumFractionDigits: 3 }) + " %")).toBeVisible();
+    expect(within(card).getByText("Époques / seed")).toBeVisible();
     expect(card.querySelector(".experiment-countries").textContent).toContain("India");
+    expect(within(card).getByRole("link", { name: "Run " + run.code + " dans MLflow" })).toBeVisible();
   }
-  expect(screen.getByRole("heading", { name: "B4" })).toBeVisible();
-  const user = userEvent.setup();
-  await user.selectOptions(screen.getByRole("combobox"), "train/cls_loss");
-  expect(screen.getByRole("img", { name: /Train · cls loss, historique/ })).toBeVisible();
+  expect(screen.getByText("B4 · YOLO11s · Archive")).toBeVisible();
+  expect(screen.getByRole("combobox", { name: "Métrique d’apprentissage" }).options).toHaveLength(1);
   await user.click(screen.getByRole("checkbox", { name: "B0" }));
-  expect(screen.getByRole("img", { name: /Train · cls loss/ }).querySelectorAll("polyline")).toHaveLength(4);
+  expect(screen.getByRole("img", { name: /historique observé/ }).querySelectorAll("polyline")).toHaveLength(6);
   fireEvent.change(screen.getByRole("slider", { name: /Époque à inspecter/ }), { target: { value: "23" } });
   expect(screen.getByRole("slider")).toHaveValue("23");
+  await user.click(screen.getByText("Protocole et provenance"));
   expect(screen.getByText(/Provenance de cet instantané/)).toBeVisible();
 });

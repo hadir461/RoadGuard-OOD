@@ -1,4 +1,4 @@
-import { useId, useState } from "react";
+import { useId, useLayoutEffect, useState } from "react";
 import archive from "../data/learning-history.json";
 import { formatNumber } from "./ui";
 import { useChartLabels } from "./charts";
@@ -6,20 +6,31 @@ import { RUN_COLORS } from "../presentation";
 
 export const LEARNING_METRICS = {
   "metrics/mAP50-95(B)": { label: "mAP50–95 validation ID", percent: true },
-  "metrics/mAP50(B)": { label: "mAP50 validation ID", percent: true },
-  "train/box_loss": { label: "Train · box loss", percent: false },
-  "val/box_loss": { label: "Validation · box loss", percent: false },
-  "train/cls_loss": { label: "Train · cls loss", percent: false },
-  "val/cls_loss": { label: "Validation · cls loss", percent: false },
 };
 const colors = RUN_COLORS;
 export function LearningChart({
   codes = archive.runs.map((run) => run.code),
   metric = "metrics/mAP50-95(B)",
+  compact = false,
 }) {
   const id = useId();
   const [svg, labelScale] = useChartLabels(580);
   const [epoch, setEpoch] = useState(50);
+  const [frame, setFrame] = useState({ width: 580, height: 230 });
+  useLayoutEffect(() => {
+    if (!compact) return;
+    const element = svg.current;
+    const measure = () => {
+      const { width, height } = element.getBoundingClientRect();
+      if (width <= 0 || height <= 0) return;
+      setFrame((previous) => previous.width === width && previous.height === height
+        ? previous : { width, height });
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [compact, svg]);
   const runs = archive.runs.filter((r) => codes.includes(r.code));
   const definition = LEARNING_METRICS[metric];
   const factor = definition.percent ? 100 : 1;
@@ -30,14 +41,21 @@ export function LearningChart({
   const ceiling = definition.percent
     ? Math.max(25, Math.ceil(highest / 5) * 5)
     : Math.max(1, Math.ceil(highest * 2) / 2);
-  const x = (value) => 48 + ((value - 1) / 49) * 504;
-  const y = (value) => 190 - ((value * factor) / ceiling) * 158;
+  // Compact mode uses the rendered pixel dimensions, keeping type and markers readable.
+  // The default geometry is preserved for the Dashboard and other existing consumers.
+  const width = compact ? frame.width : 580;
+  const height = compact ? frame.height : 230;
+  const left = compact ? 44 : 48, right = width - (compact ? 18 : 28);
+  const top = compact ? 18 : 32, bottom = height - (compact ? 30 : 40);
+  const x = (value) => left + ((value - 1) / 49) * (right - left);
+  const y = (value) => bottom - ((value * factor) / ceiling) * (bottom - top);
+  const ticks = compact ? [0, .2, .4, .6, .8, 1] : [0, .25, .5, .75, 1];
   return (
-    <figure className="learning-chart">
+    <figure className={`learning-chart${compact ? " learning-chart-compact" : ""}`}>
       <svg
         ref={svg}
-        style={{ "--chart-label-scale": labelScale }}
-        viewBox="0 0 580 230"
+        style={{ "--chart-label-scale": compact ? 1 : labelScale }}
+        viewBox={`0 0 ${width} ${height}`}
         role="img"
         aria-labelledby={`${id}-title`}
         aria-describedby={`${id}-desc`}
@@ -47,18 +65,18 @@ export function LearningChart({
           {runs.length} expériences, 50 observations par courbe. Chaque point
           vient d’un results.csv archivé. Aucun lissage.
         </desc>
-        {[0, 0.25, 0.5, 0.75, 1].map((r) => (
+        {ticks.map((r) => (
           <g key={r}>
             <line
-              x1="48"
-              x2="552"
-              y1={190 - r * 158}
-              y2={190 - r * 158}
+              x1={left}
+              x2={right}
+              y1={bottom - r * (bottom - top)}
+              y2={bottom - r * (bottom - top)}
               className="chart-gridline"
             />
             <text
-              x="36"
-              y={194 - r * 158}
+              x={left - 12}
+              y={bottom + 4 - r * (bottom - top)}
               textAnchor="end"
               className="chart-axis"
             >
@@ -70,7 +88,7 @@ export function LearningChart({
           <text
             key={e}
             x={x(e)}
-            y="216"
+            y={height - 14}
             textAnchor="middle"
             className="chart-axis"
           >
@@ -80,12 +98,12 @@ export function LearningChart({
         <line
           x1={x(epoch)}
           x2={x(epoch)}
-          y1="32"
-          y2="190"
+          y1={top}
+          y2={bottom}
           className="epoch-guide"
         />
         {runs.map((run) => (
-          <g key={run.code}>
+          <g key={run.code} data-run={run.code}>
             <polyline
               className="learning-line"
               points={run.rows
@@ -130,8 +148,8 @@ export function LearningChart({
         />
         <output aria-live="polite">
           {runs.map((run) => (
-            <span key={run.code}>
-              <i style={{ background: colors[run.code] }} />
+            <span key={run.code} data-run={run.code}>
+              <i style={{ background: `var(--${run.code.toLowerCase()}-ink)` }} />
               {run.code}{" "}
               <strong>
                 {formatNumber(run.rows[epoch - 1][metric] * factor, 3)}

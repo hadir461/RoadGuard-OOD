@@ -5,12 +5,12 @@ export function SourceDetails() {
     <details className="snapshot-sources">
       <summary>Provenance de cet instantané</summary>
       <p>
-        Généré le{" "}
+        Import scientifique archivé le{" "}
         {new Intl.DateTimeFormat("fr-FR", {
           dateStyle: "long",
           timeZone: "Africa/Lagos",
-        }).format(new Date(history.generated_at_utc))}
-        . Historique embarqué, sans connexion MLflow en direct.
+        }).format(new Date(history.scientific_snapshot_utc))}
+        . Instantané vérifié des sources, pas un suivi d’entraînement en direct. Les métadonnées FastAPI sont chargées séparément.
       </p>
       {history.experiments.map((e) => (
         <div key={e.code}>
@@ -19,17 +19,8 @@ export function SourceDetails() {
           <code>SHA-256 : {e.source_csv_sha256}</code>
         </div>
       ))}
-      {Object.entries(history.model_comparison).map(([code, model]) => (
-        <div key={`evaluations-${code}`}>
-          <strong>{code} · évaluations sauvegardées</strong>
-          {[model.test_id, model.czech_ood_diagnostic].map((evaluation) => (
-            <div key={evaluation.source}>
-              <code>{evaluation.source}</code>
-              <code>SHA-256 : {evaluation.source_sha256}</code>
-            </div>
-          ))}
-        </div>
-      ))}
+      <p>56 évaluations finales : 28 Ultralytics + 28 COCOeval. Les courbes utilisent les 350 valeurs d’entraînement originales.</p>
+      <details><summary>Empreintes des sources scientifiques vérifiées</summary>{Object.entries(history.sources).map(([path, sha]) => <div key={path}><code>{path}</code><code>SHA-256 : {sha}</code></div>)}</details>
     </details>
   );
 }

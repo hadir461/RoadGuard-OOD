@@ -1,5 +1,6 @@
 import { CLASS_COLORS } from "../api";
 import { Icon } from "./Icon";
+import { architectureFor } from "../presentation";
 
 export function ModelPanel({
   metadata,
@@ -24,7 +25,7 @@ export function ModelPanel({
         <span className="model-monogram">RG</span>
         <div>
           <strong>{metadata?.model_version || "Modèle en attente"}</strong>
-          <small>YOLO11n · architecture du projet</small>
+          <small>{architectureFor(metadata?.model_version)} · architecture du modèle actif</small>
         </div>
       </div>
       <details className="model-details" open={expanded || undefined}>

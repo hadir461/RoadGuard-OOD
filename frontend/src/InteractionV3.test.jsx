@@ -20,7 +20,7 @@ const viewportProps = {
   selectedIndex: 0,
 };
 
-it("opens Dashboard without a hash, with six exact navigation destinations", async () => {
+it("opens Dashboard without a hash, with eight exact navigation destinations", async () => {
   window.history.replaceState(null, "", "/");
   const api = {
     connection: vi.fn(async () => syntheticConnection()),
@@ -39,12 +39,14 @@ it("opens Dashboard without a hash, with six exact navigation destinations", asy
   ).toEqual([
     "Dashboard",
     "Analyse routière",
+    "Données et audit",
     "Expériences",
+    "Généralisation ID/OOD",
     "Modèle IA",
     "Aide / FAQ",
     "À propos",
   ]);
-  expect(screen.getByText("21,214 %")).toBeInTheDocument();
+  expect(within(document.querySelector(".kpi-grid")).getByText("23,999 %")).toBeInTheDocument();
   expect(api.predict).not.toHaveBeenCalled();
 });
 
@@ -85,21 +87,25 @@ it("draws exactly 50 observed points per selected run and reads the exact chosen
   );
 });
 
-it("filters runs and switches from validation mAP to recorded validation loss", async () => {
+it("filters all seven runs independently and retains only the validation mAP metric", async () => {
   render(<Experiments />);
   const user = userEvent.setup();
   const chart = () => screen.getByRole("img", { name: /historique observé/ });
-  expect(chart().querySelectorAll("polyline")).toHaveLength(5);
+  expect(chart().querySelectorAll("polyline")).toHaveLength(7);
   await user.click(screen.getByRole("checkbox", { name: "B0" }));
-  expect(chart().querySelectorAll("polyline")).toHaveLength(4);
-  await user.selectOptions(screen.getByRole("combobox"), "val/box_loss");
+  expect(chart().querySelectorAll("polyline")).toHaveLength(6);
+  const metric = screen.getByRole("combobox", { name: "Métrique d’apprentissage" });
+  expect(metric.options).toHaveLength(1);
+  expect(metric.value).toBe("metrics/mAP50-95(B)");
   expect(chart()).toHaveAccessibleName(
-    "Validation · box loss, historique observé",
+    "mAP50–95 validation ID, historique observé",
   );
   await user.click(screen.getByRole("checkbox", { name: "B1" }));
   await user.click(screen.getByRole("checkbox", { name: /B2/ }));
   await user.click(screen.getByRole("checkbox", { name: "B3" }));
   await user.click(screen.getByRole("checkbox", { name: "B4" }));
+  await user.click(screen.getByRole("checkbox", { name: "B5_Control" }));
+  await user.click(screen.getByRole("checkbox", { name: /B5_DG/ }));
   expect(
     screen.getByText("Sélectionnez au moins une expérience."),
   ).toBeInTheDocument();

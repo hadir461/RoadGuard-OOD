@@ -64,17 +64,25 @@ it("opens all useful views with an active link and no inference or reconnect loo
   ).toHaveAttribute("aria-current", "page");
   expect(screen.getByText("Aucune image importée")).toBeInTheDocument();
   await go(user, "Modèle IA", "Modèle IA");
+  await user.click(screen.getByText("Configuration du moteur et traçabilité MLflow"));
+  await user.click(screen.getByText("Classes du détecteur et détails techniques"));
   expect(screen.getByText("SYNTHETIC_B2.onnx")).toBeVisible();
   expect(screen.getByText("25 %")).toBeVisible();
   expect(screen.getByText("Nid-de-poule")).toBeInTheDocument();
-  await go(user, "Expériences", "Historique des expériences");
+  await go(user, "Données et audit", "Données et audit");
+  await go(user, "Généralisation ID/OOD", "Généralisation ID/OOD");
+  await go(user, "Expériences", "Expériences");
+  await user.click(screen.getByText("Configurations archivées et liens des runs MLflow"));
   expect(
-    screen.getByRole("list", { name: "Expériences historiques B0 à B4" })
+    screen.getByRole("list", { name: "Sept expériences historiques" })
       .children,
-  ).toHaveLength(5);
-  expect(screen.getByText("0,21214")).toBeVisible();
-  expect(screen.getByText("0,21518")).toBeVisible();
+  ).toHaveLength(7);
+  await user.click(screen.getByText("Historiques récapitulatifs d’entraînement"));
+  const trainingHistory = screen.getByRole("table", { name: /Maxima journalisés de validation ID/ });
+  expect(within(trainingHistory).getByText("21,214 %")).toBeVisible();
+  expect(within(trainingHistory).getByText("21,518 %")).toBeVisible();
   await go(user, "À propos", "À propos");
+  await user.click(screen.getByText("Ressources graphiques SVG"));
   expect(screen.getByRole("link", { name: "Logo clair SVG" })).toHaveAttribute(
     "href",
     "/brand/logo-light.svg",
@@ -207,7 +215,7 @@ it("handles deep links and hash changes without accepting arbitrary view IDs", a
   expect(
     screen.getByRole("heading", {
       level: 1,
-      name: "Historique des expériences",
+      name: "Expériences",
     }),
   ).toBeVisible();
   expect(viewFromHash("#/unknown")).toBe("overview");

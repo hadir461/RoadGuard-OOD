@@ -65,11 +65,12 @@ export function StatusBadge({ ready, children }) {
   );
 }
 
-export function KpiCard({ icon, label, value, detail, delay = 0 }) {
+export function KpiCard({ icon, label, value, detail, delay = 0, tone, className = "" }) {
   const reduced = useReducedMotion();
   return (
     <motion.div
-      className="kpi-card"
+      className={`kpi-card ${className}`.trim()}
+      data-tone={tone}
       style={{ "--kpi-delay": `${delay}s` }}
       initial={{ opacity: reduced ? 1 : 0.15, y: reduced ? 0 : 12 }}
       animate={{

@@ -12,8 +12,11 @@ import { AnimatedSection } from "./components/ui";
 import { AnimatedLogo } from "./components/AnimatedLogo";
 import { AnalysisSummary } from "./components/AnalysisSummary";
 import { AmbientLight } from "./components/AmbientLight";
+import { ThemeToggle } from "./components/ThemeToggle";
+import { useTheme } from "./theme";
 
 export default function App({ api = defaultApi }) {
+  const [theme, toggleTheme] = useTheme();
   const view = useView();
   const mobile = useMobileNavigation();
   const [collapsed, setCollapsed] = useState(false);
@@ -291,13 +294,16 @@ export default function App({ api = defaultApi }) {
                 <div>
                   <h1>Analyse routière</h1>
                   <p>
-                    JPEG / PNG · Détection B2 ONNX · Vérification humaine
+                    JPEG / PNG · Détection {metadata?.model_version || "modèle non confirmé"} ONNX · Vérification humaine
                     requise
                   </p>
                 </div>
-                <button className="button primary new-analysis-button" disabled={busy} onClick={() => input.current?.click()}>
-                  <Icon name="upload" size={19} /> Nouvelle analyse
-                </button>
+                <div className="page-heading-actions analysis-heading-actions">
+                  <button className="button primary new-analysis-button" disabled={busy} onClick={() => input.current?.click()}>
+                    <Icon name="upload" size={19} /> Nouvelle analyse
+                  </button>
+                  <ThemeToggle theme={theme} onToggle={toggleTheme} />
+                </div>
                 <ol className="journey" aria-label="Étapes de l’analyse">
                   {["Importer", "Analyser", "Explorer"].map((label, i) => {
                     const done =
@@ -366,6 +372,8 @@ export default function App({ api = defaultApi }) {
             {view !== "analysis" && (
               <ConsoleViews
                 view={view}
+                theme={theme}
+                onToggleTheme={toggleTheme}
                 metadata={metadata}
                 connection={connection}
                 ready={ready}
