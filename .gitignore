@@ -256,3 +256,121 @@ frontend/coverage/
 # Isolated local MLflow environment, SQLite database, artifacts and downloads.
 .venv-mlflow/
 .local/mlflow/
+
+# RoadGuard-OOD: shared protection for every local virtual environment.
+# .venv-export was previously protected only by .git/info/exclude.
+.venv*/
+
+# Generated frontend caches; source/configuration and lockfiles stay eligible.
+.vite/
+.vite-temp/
+.vitest/
+.eslintcache
+.stylelintcache
+.nyc_output/
+node_modules/
+
+# Local work, incomplete downloads, rotating logs and editor/Windows state.
+/tmp/
+*.tmp
+*.temp
+*.crdownload
+*.part
+*.partial
+*.download
+*.log.*
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vs/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.vscode/*.local.json
+.history/
+
+# Additional model/checkpoint formats and data archives (not scientific tables).
+*.pth
+*.ckpt
+*.safetensors
+*.weights
+*.h5
+*.hdf5
+*.tflite
+*.engine
+*.torchscript
+*.onnx.data
+*.onnx_data
+/artifacts/**/*.bin
+/artifacts/**/*.pb
+*.zst
+*.lz4
+*.tbz
+*.tbz2
+
+# Mixed artifact folders: keep provenance, metrics, YAML, CSV and figures eligible.
+# Override local blanket exclusions of these folders, NOT the binary/data rules.
+!/artifacts/benchmarks/coco_final_v1/
+!/artifacts/benchmarks/ultralytics_final_v1/
+!/artifacts/roadguard_B5_DG_onnx/
+!/artifacts/benchmarks/*.zip.sha256
+!/artifacts/ZIP/*.zip.sha256
+
+# Extracted datasets and per-image labels must not become GitHub source assets.
+/artifacts/**/images/
+/artifacts/**/labels/
+/artifacts/**/annotations/
+/artifacts/**/datasets/
+/artifacts/**/ground_truth/
+/artifacts/**/data/raw/
+/artifacts/**/data/processed/
+
+# Full prediction payloads and resumable benchmark chunks; small diagnostics in
+# reports/, metrics.json, class_metrics.csv and checksum manifests are retained.
+/artifacts/**/predictions.json
+/artifacts/**/predictions_coco.json
+/artifacts/benchmarks/**/chunk_*.json
+/artifacts/benchmarks/.coco_final_v1_extracting/
+/artifacts/benchmarks/.ultralytics_staging_*/
+/artifacts/.b5_dg_export_*/
+
+# Local tracking/database stores and private authentication files.
+.local/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+.kaggle/
+kaggle.json
+kaggle_api_token
+credentials.json
+credentials/
+.credentials
+.ssh/
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+
+# Public examples remain eligible; review contents before publishing (M1.1.D).
+!.env.example
+!.env.*.example
+!.env.sample
+
+# Future DVC shared metadata remain eligible: .dvc/config, .dvcignore, *.dvc,
+# dvc.yaml, dvc.lock and params.yaml. Do not initialize DVC here.
+# Keep sidecars beside ignored directories (e.g. data/raw.dvc), or later adjust
+# ignored parent directories explicitly when choosing another DVC layout.
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# Internal publication inventories and arbitration reports stay local until reviewed.
+/reports/repository_publication/
