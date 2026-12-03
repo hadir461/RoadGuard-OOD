@@ -198,7 +198,22 @@ def all_b4_runs(client):
             if (tags.get("roadguard.experiment") == "B4"
                     or re.search(r"(^|[^a-z0-9])B4($|[^a-z0-9])", tags.get("mlflow.runName", ""), re.I)):
                 found.append((experiment, run))
-    return found
+    # Unified logical copies are references to the original, not new historical
+    # imports. Keep the legacy importer/verification scoped to its original B4.
+    originals = {run.info.run_id: (experiment, run) for experiment, run in found}
+    historical = []
+    for experiment, run in found:
+        tags = run.data.tags
+        source = originals.get(tags.get("roadguard.source_run_id"))
+        if (experiment.name == "RoadGuard-OOD" and tags.get("roadguard.copy_kind") == "logical_copy"
+                and tags.get("roadguard.provenance") == "historical_import"
+                and tags.get("roadguard.migration") in {"pending_copy", "verified_copy"}
+                and source is not None and source[0].name == B4_EXPERIMENT
+                and tags.get("roadguard.source_experiment_id") == source[1].info.experiment_id
+                and tags.get("source_fingerprint") == source[1].data.tags.get("source_fingerprint")):
+            continue
+        historical.append((experiment, run))
+    return historical
 
 
 def find_b4(client):

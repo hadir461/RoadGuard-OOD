@@ -14,6 +14,12 @@ B2_ONNX_SHA = "741b6d5de32119a7b34110948e933671e186bfb89d1d3b3bb211dff0104cefc3"
 B2_CHECKPOINT_SHA = "ba69e6f703a7a3bf4b08019ea6870bb6c2a9ddf500f0859f8723dc5f66819731"
 
 
+B5_DG_ONNX_SHA = "3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a"
+B5_DG_CHECKPOINT_SHA = "d12171a48c9509c8d2e3e7f78f81322f4f8b070565b7f63a68ec6db0d0314977"
+
+B5_DG_MODEL = ROOT / "artifacts/roadguard_B5_DG_onnx/B5_DG_best.onnx"
+
+
 @dataclass(frozen=True)
 class Settings:
     model_path: Path = DEFAULT_MODEL
@@ -52,6 +58,12 @@ class Settings:
             value = getattr(self, field)
             if value is None and self.model_version == "B2":
                 value = default
+            elif value is None and self.model_version == "B5_DG":
+                value = (
+                    B5_DG_ONNX_SHA
+                    if field == "expected_model_sha256"
+                    else B5_DG_CHECKPOINT_SHA
+                )
             if value is not None:
                 if not re.fullmatch(r"[0-9a-fA-F]{64}", value):
                     raise ValueError(f"{field} must be a 64-character SHA256")
@@ -67,7 +79,9 @@ class Settings:
 
     @classmethod
     def from_env(cls):
-        path = os.environ.get("MODEL_PATH", str(DEFAULT_MODEL))
+        version = os.environ.get("MODEL_VERSION", "B2")
+        default_path = B5_DG_MODEL if version == "B5_DG" else DEFAULT_MODEL
+        path = os.environ.get("MODEL_PATH", str(default_path))
         if not path.strip():
             raise ValueError("MODEL_PATH cannot be empty")
         return cls(model_path=Path(path), model_version=os.environ.get("MODEL_VERSION", "B2"),

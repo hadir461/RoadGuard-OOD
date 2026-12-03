@@ -131,6 +131,14 @@ def postprocess(output, transform: Letterbox, settings: Settings):
     return result
 
 
+def expected_export_version(model_version):
+    """The B5 DG export uses its own verified Ultralytics version.
+
+    Other existing configurations retain the original 8.4.211 contract.
+    """
+    return "8.4.218" if model_version == "B5_DG" else "8.4.211"
+
+
 def verify_provenance(settings, actual_sha):
     if not settings.expected_model_sha256 or not settings.expected_source_checkpoint_sha256:
         raise ModelLoadError("model_identity_not_configured", "Explicit trusted model/checkpoint SHA required for this version")
@@ -144,7 +152,7 @@ def verify_provenance(settings, actual_sha):
     except (OSError, ValueError, UnicodeError) as exc:
         raise ModelLoadError("model_provenance_invalid", "Unreadable/invalid provenance JSON") from exc
     expected = {"selected_model":settings.model_version, "source_checkpoint_sha256":settings.expected_source_checkpoint_sha256,
-                "onnx_sha256":actual_sha, "ultralytics_version":"8.4.211", "opset":17, "precision":"FP32",
+                "onnx_sha256":actual_sha, "ultralytics_version":expected_export_version(settings.model_version), "opset":17, "precision":"FP32",
                 "imgsz":640, "batch":1, "dynamic":False, "nms_embedded":False, "classes":list(CLASSES),
                 "input_name":"images", "input_shape":INPUT_SHAPE, "output_name":"output0", "output_shape":OUTPUT_SHAPE}
     if not isinstance(provenance, dict) or any(provenance.get(k) != v for k,v in expected.items()):
@@ -152,7 +160,7 @@ def verify_provenance(settings, actual_sha):
     return provenance, hashlib.sha256(content).hexdigest()
 
 
-def verify_session(session):
+def verify_session(session, expected_version="8.4.211"):
     inputs, outputs = session.get_inputs(), session.get_outputs()
     if session.get_providers() != ["CPUExecutionProvider"] or len(inputs) != 1 or len(outputs) != 1:
         raise ModelLoadError("model_incompatible", "One CPU input/output required")
@@ -163,7 +171,7 @@ def verify_session(session):
     try:
         names, args = ast.literal_eval(metadata["names"]), ast.literal_eval(metadata["args"])
         valid = (names == dict(enumerate(CLASSES)) and metadata["task"] == "detect" and
-                 metadata["version"] == "8.4.211" and ast.literal_eval(metadata["imgsz"]) == [640,640] and
+                 metadata["version"] == expected_version and ast.literal_eval(metadata["imgsz"]) == [640,640] and
                  metadata["batch"] == "1" and ast.literal_eval(metadata["end2end"]) is False and
                  args["opset"] == 17 and args["nms"] is False and args["dynamic"] is False and
                  args.get("quantize") in (None,32))
@@ -201,7 +209,10 @@ class OnnxDetector:
             raise ModelLoadError("onnx_dependencies_missing", "ONNX Runtime CPU dependency missing") from exc
         except Exception as exc:
             raise ModelLoadError("model_load_failed", "ONNX Runtime could not initialize this model") from exc
-        verify_session(self.session)
+        verify_session(
+            self.session,
+            expected_version=expected_export_version(settings.model_version)
+        )
 
     def predict(self, image: Image.Image) -> list[Detection]:
         tensor, transform = preprocess(image)
