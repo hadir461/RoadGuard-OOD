@@ -1,0 +1,430 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[utf8]{inputenc}\fi
+\usepackage[french]{babel}
+\frenchsetup{SmallCapsFigTabCaptions=false}
+\usepackage{lmodern,microtype}
+\usepackage[margin=19mm,top=20mm,bottom=19mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{graphicx,xcolor,booktabs,tabularx,array,enumitem,amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{caption,fancyhdr,titlesec}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=teal,urlcolor=teal,breaklinks=true]{hyperref}
+\definecolor{navy}{HTML}{142D45}
+\definecolor{teal}{HTML}{147D87}
+\definecolor{ochre}{HTML}{B78031}
+\definecolor{pale}{HTML}{EFF4F6}
+\definecolor{ink}{HTML}{273C49}
+\definecolor{muted}{HTML}{60727D}
+\definecolor{linegray}{HTML}{CED9DE}
+\color{ink}
+\hypersetup{pdftitle={RoadGuard-OOD - Premier suivi scientifique},pdfauthor={Nour Ben Hassine et Hadir Felli},pdfsubject={Détection routière, protocole ID/OOD et audit RDD2022}}
+\titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{teal}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\linespread{1.045}
+\setlist[itemize]{leftmargin=1.3em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=3pt,topsep=3pt,parsep=0pt}
+\captionsetup{font=small,labelfont={bf,color=navy},justification=raggedright,singlelinecheck=false,hypcap=false,skip=5pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\source}[1]{{\footnotesize\color{muted}#1\par}}
+\newcommand{\repofile}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\focus}[2]{\par\smallskip\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{4pt}\textbf{\color{navy}#1}\par\smallskip #2\vspace{4pt}}}\par\smallskip}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}ROADGUARD-OOD}
+\fancyhead[R]{\small\sffamily\color{muted}Premier suivi / 11 novembre 2026}
+\fancyfoot[L]{\footnotesize\color{muted}Nour Ben Hassine / Hadir Felli \quad TEK-UP University}
+\fancyfoot[R]{\small\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\emergencystretch=1.5em
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+{\sffamily\small\color{teal}TEK-UP UNIVERSITY \hfill ANNÉE UNIVERSITAIRE 2026--2027\par}
+\vspace{12mm}
+{\color{ochre}\rule{25mm}{1.4pt}\par}
+\vspace{9mm}
+{\sffamily\bfseries\fontsize{34}{38}\selectfont\color{navy}ROADGUARD-OOD\par}
+\vspace{8mm}
+{\sffamily\fontsize{22}{27}\selectfont\color{navy}Détection intelligente des\par dégradations routières et évaluation\par de la robustesse entre pays\par}
+\vspace{9mm}
+{\sffamily\large\color{teal}Premier suivi\par}
+{\large Revue bibliographique, justification des choix\par et premiers développements\par}
+\vspace{13mm}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[pale] (0,0) rectangle (16.8,2.35);
+\draw[teal,line width=1.1pt] (0,0) -- (0,2.35);
+\node[anchor=west,text=navy,font=\sffamily\bfseries] at (0.6,1.7) {QUESTION DE RECHERCHE};
+\node[anchor=west,text width=15.2cm,font=\normalsize] at (0.6,0.95)
+{Comment un détecteur entraîné sur des pays sources se comporte-t-il sur un pays non observé, et quelles stratégies simples peuvent améliorer sa robustesse ?};
+\end{tikzpicture}
+\vfill
+\begin{minipage}[t]{0.56\linewidth}
+{\small\sffamily\color{muted}RÉALISÉ PAR}\par\smallskip
+{\large\bfseries Nour Ben Hassine}\par
+{\large\bfseries Hadir Felli}\par\medskip
+Classe : \textbf{ing-5-j-sdiaf-b}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}
+{\small\sffamily\color{muted}ENCADRANT DEEP LEARNING}\par\smallskip
+{\large\bfseries Haythem Ghazouani}\par\medskip
+Modules : Deep Learning Avancé\par et MLOps
+\end{minipage}
+\vspace{13mm}
+{\color{linegray}\rule{\linewidth}{0.5pt}\par}
+\vspace{4mm}
+{\small\color{muted}Suivi du \textbf{11 novembre 2026} / État local vérifié le 10 novembre 2026\par}
+{\small\color{muted}Audit réel disponible ; entraînements et performances de détection à produire.\par}
+\end{titlepage}
+\setcounter{page}{1}
+\hypersetup{pageanchor=true}
+
+\section{Introduction et problématique}
+\label{sec:introduction}
+Le repérage visuel des fissures et nids-de-poule peut assister l'inspection des chaussées. Une photographie peut contenir plusieurs défauts : il faut déterminer \emph{leur classe et leur position}. Une classification globale de l'image ne répond donc pas à ce besoin. RoadGuard-OOD se place dans l'axe détection d'objets du guide pédagogique, avec une chaîne reproductible de préparation, d'apprentissage et d'évaluation \cite{guide2026,cadrage2026}.
+
+\textbf{Le sujet et son orientation générale ont été validés par l'enseignant.} Son retour écrit demande un audit avant les partitions, un protocole sans fuite, une baseline YOLO11n solide avant les variantes et un équilibre entre analyse et infrastructure \cite{recommandationsprof}.
+
+Le verrou scientifique retenu est la \textbf{généralisation entre domaines d'acquisition}. Un modèle performant sur les routes ayant servi à l'apprentissage pourrait moins bien fonctionner ailleurs. Les pays constituent des domaines observables, mais ils agrègent plusieurs facteurs : caméra, résolution, éclairage, angle de vue, revêtement et fréquence des catégories. Le projet ne cherchera pas à isoler un effet causal de la géographie.
+
+\focus{Problématique}{Dans quelle mesure un modèle entraîné sur le Japon et l'Inde conserve-t-il sa capacité de détection sur un pays absent de l'entraînement, et des augmentations prudentes ou un rééquilibrage des sources réduiraient-ils l'écart observé ?}
+
+\subsection{Trois décisions qui structurent le projet}
+\begin{enumerate}
+\item \textbf{Des classes fixes.} D00, D10, D20 et D40 restent les catégories cibles. Ici, OOD désigne un changement de domaine entre pays, \emph{pas} la détection de catégories inconnues.
+\item \textbf{Une comparaison contrôlée.} YOLO11n pré-entraîné constitue la baseline envisagée. Les variantes modifieront les données d'apprentissage ou leur échantillonnage, sans revendiquer une nouvelle architecture.
+\item \textbf{Un test cible protégé.} La République tchèque est un candidat OOD. Le choix final sera figé avant les entraînements ; aucun résultat OOD ne servira à choisir les hyperparamètres, les seuils ou le modèle.
+\end{enumerate}
+
+\subsection{Ce que démontre ce premier suivi}
+L'examen local confirme un pipeline d'audit exécuté sur trois domaines et une suite de tests synthétiques. Il établit une base vérifiable pour discuter la qualité des annotations et les risques de fuite. Il ne fournit encore \textbf{aucune mesure de performance d'un détecteur}.
+
+\focus{Lecture des preuves}{\textbf{Publications :} connaissances attribuées aux auteurs.\quad
+\textbf{Cadrage :} choix et hypothèses proposés.\par
+\textbf{Projet local :} code, rapports existants et tests réexécutés.\quad
+\textbf{Prévu :} étapes non encore réalisées.}
+
+\subsection{Périmètre et faisabilité}
+Le délai maximal de trois semaines impose de prioriser la baseline, une ou deux variantes interprétables et un protocole sans fuite. L'application et le MLOps restent des objectifs du projet global, non des acquis du premier suivi. Le guide demande une démonstration technique sans diapositives : l'oral associé à ce rapport réserve un créneau à VS Code, aux tests et aux rapports réellement produits \cite{guide2026}.
+
+\vfill
+\source{Organisation du document : littérature (p.~2), dataset (p.~3), protocole (p.~4), modèle (p.~5), réalisations (p.~6--7), architecture cible (p.~8), limites et feuille de route (p.~9).}
+
+\newpage
+\section{Recherche bibliographique et état de l'art}
+\label{sec:litterature}
+La littérature sélectionnée couvre trois questions complémentaires : comment disposer d'annotations routières multinationales, comment adapter un détecteur à ces défauts et comment éviter une comparaison expérimentale trompeuse. Il s'agit d'une synthèse documentaire ; elle ne constitue pas une reproduction des expériences des auteurs.
+
+\textbf{RDD2022, Arya et al. (2024).} L'article de données décrit l'extension multinationale de RDD2020 et l'organisation de CRDDC'2022. Son apport est un support commun de détection annotée, avec une diversité de plateformes et de conditions. Les mêmes classes permettent des comparaisons inter-domaines ; cette hétérogénéité ne garantit cependant ni une distribution équilibrée ni une robustesse universelle. Ce travail motive notre séparation par pays et l'audit préalable des annotations \cite{arya2024rdd2022}.
+
+\textbf{RDD-YOLO, Li et al. (2024).} Les auteurs partent de YOLOv8x, ajoutent SimAM au backbone pour réallouer l'attention aux caractéristiques, GhostConv au neck pour limiter les calculs redondants et une interpolation bilinéaire lors du suréchantillonnage. Sur RDD2022, leur protocole réserve 30\,\% du train officiel à la validation, puis utilise le test du challenge. Ils étudient notamment F1, mAP50, mAP50--95, paramètres et FLOPs, avec des ablations. Ce protocole ne correspond pas à un pays intégralement exclu de l'entraînement. Nous retenons la logique d'ablation, sans transposer leurs scores à notre projet \cite{li2024rddyolo}.
+
+\textbf{RDD2020, Arya et al. (2021).} Ce jeu de 26\,336 images introduit un support routier annoté couvrant l'Inde, le Japon et la République tchèque, à partir de smartphones embarqués. Il fournit un précédent pertinent pour le transfert entre pays. RDD2022 élargit ensuite le périmètre documentaire à six pays et à davantage de conditions de capture ; les deux éditions ne doivent pas être traitées comme des jeux indépendants sans examiner leur recouvrement \cite{arya2021rdd2020,arya2024rdd2022}.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{1.9cm}YYYYY@{}}
+\toprule
+\textbf{Publication} & \textbf{Objectif} & \textbf{Approche} & \textbf{Contribution} & \textbf{Limite} & \textbf{Intérêt pour nous}\\
+\midrule
+Arya et al., 2024 & Données routières globales & Corpus multinational annoté & Référence commune & Domaines et classes hétérogènes & Justifier l'étude ID/OOD\\
+Li et al., 2024 & Adapter la détection & YOLOv8x amélioré & Ablations de modules & Pas notre test par pays tenu à l'écart & Contrôler une modification à la fois\\
+Arya et al., 2021 & Étendre la couverture routière & Images smartphone de trois pays & Corpus RDD2020 & Couverture plus restreinte & Comprendre l'origine des données\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Comparaison documentaire des trois travaux principaux. Sources : \cite{arya2024rdd2022,li2024rddyolo,arya2021rdd2020}.}
+\end{center}
+
+\subsection*{Positionnement scientifique de notre projet}
+Notre contribution envisagée porte sur la qualité de préparation des données, le protocole ID/OOD, le contrôle des fuites et la comparaison traçable de variantes YOLO11n. Elle est expérimentale et méthodologique, sans nouveauté architecturale revendiquée. Gulrajani et Lopez-Paz soulignent que le choix du modèle et les conditions de comparaison font partie du problème de généralisation de domaine ; cette observation soutient notre sélection sur validation ID uniquement \cite{gulrajani2020domainbed}.
+
+\newpage
+\section{Étude des jeux de données et justification du choix de RDD2022}
+\label{sec:dataset}
+\subsection{Critères de sélection}
+Un dataset utile doit associer des classes pertinentes à des boîtes exploitables, un volume compatible avec les ressources et des conditions d'accès documentées. Pour notre question, la diversité des domaines importe autant que le nombre d'images. La qualité des annotations, la résolution, les dispositifs de capture, les déséquilibres et la possibilité de réserver un domaine indépendant déterminent la validité du protocole.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.45cm}YY@{}}
+\toprule
+\textbf{Critère} & \textbf{RDD2020} & \textbf{RDD2022}\\
+\midrule
+Volume publié & 26\,336 images ; plus de 31\,000 instances & 47\,420 images ; plus de 55\,000 instances\\
+Domaines & Inde, Japon, République tchèque & Les trois précédents + Norvège, États-Unis, Chine\\
+Tâche / catégories & Détection de quatre dommages routiers & Même taxonomie cible ; diversité d'acquisition élargie\\
+Annotations utiles & Boîtes de détection routière & XML PASCAL VOC du train ; test officiel sans annotations publiques\\
+Faisabilité / intérêt & Référence documentaire cohérente & Sous-ensemble de pays possible ; davantage de domaines candidats\\
+Usage dans ce projet & Comparaison bibliographique seulement & Seules archives locales analysées : India, Japan, Czech\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Comparaison documentaire, distincte de l'audit local. Sources : \cite{arya2021rdd2020,arya2024rdd2022,figshare2022}.}
+\end{center}
+
+\subsection{Pourquoi retenir RDD2022 ?}
+La notice de dépôt de RDD2022 identifie six pays, des images routières et quatre catégories annotées \cite{figshare2022}. Les fichiers JPEG et XML permettent de commencer par un contrôle lisible des boîtes avant conversion. La présence de plusieurs domaines rend possible une séparation source/cible explicite, ce qui répond directement à notre problématique. Ce choix ne constitue pas une preuve de supériorité sur d'autres jeux : aucun benchmark comparatif de datasets n'a été exécuté ici.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}lYlY@{}}
+\toprule
+\textbf{Code} & \textbf{Dégradation ciblée} & \textbf{Code} & \textbf{Dégradation ciblée}\\
+\midrule
+D00 & Fissure longitudinale & D10 & Fissure transversale\\
+D20 & Fissures en réseau & D40 & Nid-de-poule\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Limites documentaires et conditions d'utilisation}
+La couverture multinationale mélange des conditions de capture ; une baisse OOD pourrait refléter un changement de caméra ou de distribution des classes autant qu'un changement de pays. La taille des archives ne résout pas les risques de séquences proches, d'annotations incomplètes ou de classes rares. Le test officiel non annoté ne remplace pas notre futur test ID local indépendant.
+
+\focus{Licence à clarifier pour les archives utilisées}{La notice Figshare v1 affiche \textbf{CC BY 4.0}, tandis que le README Sekilab indique \textbf{CC BY-SA 4.0} pour les images \cite{figshare2022,sekilab}. La licence MIT du code du dépôt ne vaut pas licence des images. Les obligations exactes doivent être conservées et vérifiées avant redistribution ; aucune archive n'est incluse dans ce rapport.}
+
+\source{Les 47\,420 images sont un chiffre publié, non le volume du sous-ensemble local. Les résultats de notre audit local sont présentés séparément en section~\ref{sec:realisations}.}
+
+\newpage
+\section{Méthodologie scientifique ID/OOD}
+\label{sec:protocole}
+Les données \emph{In Distribution} (ID) proviendront des domaines sources. Le test \emph{Out of Distribution} (OOD) proviendra d'un domaine tenu à l'écart du fine-tuning et de toute sélection. Il s'agit d'une hypothèse de protocole à figer, non de splits déjà créés.
+
+\begin{center}
+\begin{tikzpicture}[>=Latex,font=\small,
+domainbox/.style={draw=teal,fill=pale,rounded corners=2pt,text width=7.5cm,align=center,minimum height=11mm},
+partitionbox/.style={draw=linegray,rounded corners=2pt,text width=4.1cm,align=center,minimum height=11mm}]
+\node[domainbox] (src) at (0,0) {\textbf{Sources candidates : Japon + Inde}\\Domaines d'apprentissage ID};
+\node[partitionbox] (train) at (-5,-1.6) {\textbf{Train ID}\\Apprentissage et augmentations};
+\node[partitionbox] (val) at (0,-1.6) {\textbf{Validation ID}\\Sélection des modèles et seuils};
+\node[partitionbox] (idtest) at (5,-1.6) {\textbf{Test ID indépendant}\\Mesure après sélection};
+\node[domainbox] (ood) at (0,-3.3) {\textbf{Cible candidate : République tchèque}\\Test OOD réservé à l'évaluation finale};
+\draw[->,teal] (src.south) -- (0,-0.8) -| (train.north);
+\draw[->,teal] (src.south) -- (val.north);
+\draw[->,teal] (src.south) -- (0,-0.8) -| (idtest.north);
+\end{tikzpicture}
+\captionof{figure}{Protocole envisagé. Le test OOD n'alimente ni l'apprentissage ni la sélection. Les proportions et manifestes restent à définir.}
+\end{center}
+
+\subsection{Prévenir la fuite avant de mesurer}
+\begin{itemize}
+\item Rechercher les doublons exacts et quasi-doublons, puis regrouper les images proches d'un même trajet lorsque l'information est disponible. Sans identifiant fiable, documenter la limite d'une séparation aléatoire image par image.
+\item Figer les partitions sources et cible, leurs listes de fichiers et leur version. Ne jamais placer Czech dans l'entraînement ; conserver les images d'un même groupe dans une seule partition.
+\item Appliquer les augmentations uniquement au train. Estimer toute transformation apprise sur le train ; figer le prétraitement d'évaluation et la conversion des coordonnées.
+\item Choisir hyperparamètres, checkpoints et seuils sur la validation ID. Geler le plan avant d'ouvrir les résultats du test ID et du test OOD ; ne pas modifier ensuite le modèle en fonction de l'OOD.
+\end{itemize}
+
+\subsection{Mesurer détection, localisation et transfert}
+L'IoU mesure le recouvrement entre boîte prédite et annotée : $\mathrm{IoU}=|B_p\cap B_a|/|B_p\cup B_a|$. À une règle d'appariement et un seuil de confiance fixés, la précision mesure $TP/(TP+FP)$, le rappel $TP/(TP+FN)$ et $F_1=2PR/(P+R)$. L'AP résume la courbe précision--rappel. La mAP50 utilise une IoU de 0,50 ; la mAP50--95 moyenne les AP sur les classes et les seuils 0,50 à 0,95 par pas de 0,05 \cite{ultralyticsmetrics}.
+\[
+\Delta\mathrm{mAP}=\mathrm{mAP}_{\mathrm{OOD}}-\mathrm{mAP}_{\mathrm{ID}}.
+\]
+Un écart négatif indiquera une performance inférieure sur la cible. Il faudra publier aussi les AP par classe, les effectifs et l'incertitude liée à la taille des tests ; cet écart ne mesure pas à lui seul un effet géographique causal. La métrique principale prévue est mAP50--95, plus exigeante sur la localisation. \textbf{Aucun de ces scores n'est encore mesuré dans le projet.}
+
+\newpage
+\section{Choix de YOLO11n et stratégie de modélisation}
+\label{sec:modele}
+\subsection{Un détecteur léger comme référence expérimentale}
+YOLO prédit des boîtes et leurs catégories en un passage du réseau ; une simple classification ne localiserait pas les différents dommages d'une image \cite{redmon2016yolo}. Le modèle retenu est \textbf{YOLO11n de détection}, non sa variante de classification. La documentation Ultralytics décrit la variante nano avec environ 2,6 millions de paramètres et 6,5 GFLOPs à 640 pixels pour la configuration publiée. Ces caractéristiques documentaires ne sont ni une mesure de notre configuration à quatre classes ni une garantie de temps réel \cite{ultralyticsyolo11}.
+
+Le \emph{transfer learning} réutilisera des poids pré-entraînés ; le \emph{fine-tuning} adaptera les paramètres à nos quatre catégories. À l'inverse, un entraînement depuis zéro apprendrait toutes les représentations sur le corpus routier disponible. La première option est retenue comme hypothèse de faisabilité sur GPU Kaggle/Colab, à vérifier par un essai court. Le budget mémoire, le batch, le nombre d'époques et les durées ne sont pas encore mesurés.
+
+\subsection{Plan d'expériences prévu}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}L{0.7cm}L{3.1cm}YY@{}}
+\toprule
+\textbf{Run} & \textbf{Changement contrôlé} & \textbf{Hypothèse} & \textbf{Comparaison prévue}\\
+\midrule
+B0 & Fine-tuning YOLO11n de référence & Référence pour la détection et le transfert & mAP50--95 et AP par classe ; coût d'entraînement\\
+B1 & B0 + une politique photométrique prudente & Une variation d'éclairage modérée améliore la tolérance aux captures nouvelles & B1 vs B0, mêmes splits et budget\\
+B2 & B0 + échantillonnage équilibré entre pays sources & Réduire la domination d'un domaine améliore l'équilibre des performances & B2 vs B0 ; métriques ventilées par source et classe\\
+B3 & B1 + B2, si ressources disponibles & Les effets pourraient être complémentaires & B3 vs B1 et B2 ; option secondaire\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Expériences non exécutées. B2 fixe d'abord une seule stratégie par pays ; une pondération par classe exigerait une ablation distincte et une prise en charge vérifiée.}
+\end{center}
+
+\subsection{Conditions d'une comparaison interprétable}
+Toutes les variantes partiront du même checkpoint initial et des mêmes manifestes. La résolution, l'optimiseur, le budget d'itérations, le prétraitement et les règles de sélection seront consignés. Les réglages d'augmentation déjà actifs dans la baseline seront explicités : B1 ne devra pas être une modification implicite de plusieurs paramètres.
+
+Une première répétition établira le coût ; plusieurs graines seront utilisées si le budget le permet. À défaut, l'absence de répétitions sera signalée et un petit gain ne sera pas présenté comme robuste. Le modèle final sera choisi sur la validation ID avec une règle annoncée avant les tests. Les variantes préenregistrées pourront être évaluées ensemble une fois sur OOD, sans que ce classement ne rétroagisse sur la sélection.
+
+\focus{Décision de périmètre}{Priorité à B0 et à une ablation utile, puis à B2 selon le budget, conformément au retour de l'enseignant \cite{recommandationsprof}. L'export ONNX est une possibilité documentée de YOLO11 \cite{ultralyticsyolo11} ; sa parité et sa latence restent à tester. Aucun poids de détecteur n'est chargé ou entraîné pour préparer ce suivi.}
+
+\newpage
+\section{Travaux réalisés et état d'avancement au premier suivi}
+\label{sec:realisations}
+\subsection{Résultats de notre audit local}
+Les six rapports présents dans \repofile{reports/eda/} ont été relus et confrontés entre eux le 10 novembre 2026. Ils concernent les dossiers \repofile{India/train}, \repofile{Japan/train} et \repofile{Czech/train}. Le mot \emph{train} désigne ici le rangement officiel : \textbf{il ne définit pas nos futurs splits}. Les fichiers Czech seront réservés à l'évaluation OOD si ce domaine est confirmé.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+\textbf{Pays} & \textbf{Images} & \textbf{XML} & \textbf{D00} & \textbf{D10} & \textbf{D20} & \textbf{D40}\\
+\midrule
+Inde & 7\,706 & 7\,706 & 1\,555 & 68 & 2\,021 & 3\,187\\
+Japon & 10\,506 & 10\,506 & 4\,049 & 3\,979 & 6\,199 & 2\,243\\
+Rép. tchèque & 2\,829 & 2\,829 & 988 & 399 & 161 & 197\\
+\midrule
+\textbf{Total} & \textbf{21\,041} & \textbf{21\,041} & \textbf{6\,592} & \textbf{4\,446} & \textbf{8\,381} & \textbf{5\,627}\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Effectifs locaux : fichiers et instances des quatre classes, y compris la boîte D20 signalée. Source : \repofile{summary.json} et \repofile{class_counts.csv}.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/classes_par_pays.pdf}
+\captionof{figure}{Composition des instances cibles par pays. Chaque barre est normalisée par le total local D00+D10+D20+D40 du pays : Inde 6\,831, Japon 16\,470, République tchèque 1\,745. Les 9\,656 autres étiquettes sont exclues de ce dénominateur. Source : rapports locaux, figure originale.}
+\end{center}
+
+\textbf{Lecture scientifique.} L'Inde ne contient que 68 instances D10, contre 3\,979 au Japon. L'absence d'un équilibrage ou d'une lecture par classe masquerait cette différence. Les dimensions XML sont 720\,$\times$\,720 pour l'Inde, 600\,$\times$\,600 pour Czech et 540 à 1\,080 pixels de côté pour le Japon. Les effectifs et la capture changent donc simultanément.
+
+\textbf{Qualité observée.} Les rapports comptent 21\,041 appariements uniques image/XML, sans fichier associé manquant, XML mal formé, échec de décodage ou écart de dimensions XML/image. Ils recensent 6\,472 XML sans objet : 3\,921 en Inde, 794 au Japon et 1\,757 en République tchèque. L'absence d'objet n'établit pas, à elle seule, que l'image est un négatif correctement annoté.
+
+\textbf{Périmètre des classes.} Sur 34\,702 objets XML, 25\,046 appartiennent aux quatre classes cibles. Les 9\,656 autres portent D44, D50, D43, D01, D11 ou D0w0. \emph{Inconnu} signifie ici hors taxonomie du projet : ces objets ne prouvent pas un problème de détection open-set, et ne sont pas automatiquement remappés.
+
+\newpage
+\section*{Travaux réalisés : fonctionnement, tests et preuves}
+\subsection{Un audit en lecture seule, avec des limites explicites}
+\repofile{src/data/audit.py} explore récursivement les entrées et déduplique les chemins qui se recouvrent. Il reconnaît les trois pays, compte les extensions image/XML et recherche des associations uniques par nom de base dans un même pays et une même partition. Il contrôle les métadonnées, les classes et les boîtes ; Pillow peut effectuer \texttt{open()} puis \texttt{load()} sans sauvegarde. Les anomalies et statistiques sont exportées en JSON et cinq CSV. L'identification des pays est actuellement limitée à India, Japan et Czech ; les autres emplacements sont \texttt{unassigned}.
+
+Le mode CLI \texttt{rdd2022} accepte $0\leq x_{\min}<x_{\max}\leq W$, de même pour $y$, et mesure des étendues géométriques. Le mode historique \texttt{voc}, conservé par défaut dans l'API Python, utilise une origine à 1 et des bornes incluses, avec $x_{\max}-x_{\min}+1$. Les 36 boîtes ayant un minimum à zéro motivent cette distinction ; elles ne prouvent pas l'inclusivité exacte des pixels des annotations originales.
+
+Une boîte D20 de \repofile{Japan_001265.xml}, objet 4, a les coordonnées $(198,474,198,475)$ : elle est signalée pour largeur géométrique nulle. Aucun fichier brut n'a été corrigé. Les statistiques de boîtes excluent cette boîte ; les comptes de classes la conservent. Les statistiques globales de boîtes incluent aussi les classes hors cible.
+
+\subsection{Tests et avancement vérifiés}
+\textbf{27 tests ont été définis et exécutés avec succès le 10 novembre 2026}, dans l'environnement virtuel existant : Python 3.13.13 et Pillow 13.0.0. Ils couvrent XML valides/invalides, boîtes, classes, associations inter-pays et inter-partitions, doublons de noms, statistiques, CSV, absence de Pillow et corruption synthétique. Ils ne prouvent pas la complétude sémantique des annotations réelles.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{2.5cm}L{2.45cm}L{4.2cm}Y@{}}
+\toprule
+\textbf{Travail} & \textbf{État vérifié} & \textbf{Fichier ou preuve} & \textbf{Intérêt scientifique}\\
+\midrule
+Audit qualité & Implémenté et testé & \repofile{src/data/audit.py} ; 27 tests & Détecter les erreurs avant apprentissage\\
+Trois domaines réels & Rapports présents, cohérents & Six fichiers de \repofile{reports/eda/} & Décrire déséquilibres et domaines\\
+Décodage & 21\,041 succès consignés & Champ \texttt{image\_verification} du JSON & Écarter les échecs de lecture signalés\\
+Doublons de contenu & Prévu, non implémenté & Aucun hash/perceptual hash dans l'audit & Éviter les fuites visuelles\\
+Splits / conversion & Prévus, non implémentés & Aucun manifeste ou convertisseur trouvé & Figer une évaluation indépendante\\
+YOLO / MLOps / API & Cadrés, non implémentés & Aucun run, poids, service ou CI local trouvé & Résultats et démonstrateur à produire\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{État local : le fonctionnement d'un script ne vaut pas validation de tout le pipeline expérimental.}
+\end{center}
+
+\textbf{Jalons Git vérifiés.} Le 6 novembre : initialisation (\texttt{1e0214f}), puis audit minimal et tests (\texttt{491cccc}). Le 7 novembre : enrichissement qualité RDD2022 (\texttt{b31c100}). À l'inspection, \repofile{docs/} et \repofile{reports/} étaient non suivis : ces réalisations locales existent, sans être assimilées à des artefacts publiés ou à un versioning DVC.
+
+\source{Les rapports existants ont été inspectés, sans relancer ni écraser l'audit complet pour la rédaction. Le JSON n'enregistre pas de date d'exécution ni de version du moteur : la preuve reproductible devra être enrichie lors d'une étape ultérieure.}
+
+\newpage
+\section{Architecture cible Deep Learning/MLOps}
+\label{sec:architecture}
+L'architecture demandée par le guide est une cible progressive \cite{guide2026}. L'audit et les fichiers locaux constituent la partie existante ; aucun service de tracking ou d'inférence n'est déclaré opérationnel.
+
+\begin{center}
+\begin{tikzpicture}[>=Latex,font=\footnotesize,
+stage/.style={draw=linegray,fill=white,rounded corners=2pt,text width=2.55cm,align=center,minimum height=14mm},
+done/.style={stage,draw=teal,fill=pale},
+arr/.style={->,draw=muted,line width=0.7pt}]
+\node[done] (data) at (0,0) {\textbf{RDD2022 local}\\Trois domaines};
+\node[done] (audit) at (3.4,0) {\textbf{Audit}\\JSON / CSV / tests};
+\node[stage] (split) at (6.8,0) {Splits ID/OOD\\après déduplication};
+\node[stage] (convert) at (10.2,0) {Conversion\\XML vers YOLO};
+\node[stage] (train) at (10.2,-2.2) {Fine-tuning YOLO11n\\suivi MLflow};
+\node[stage] (id) at (6.8,-2.2) {Validation puis test ID\\sélection sur val ID};
+\node[stage] (ood) at (3.4,-2.2) {Évaluation OOD finale\\après gel du modèle};
+\node[stage] (onnx) at (0,-2.2) {Export ONNX\\et tests de parité};
+\node[stage] (api) at (0,-4.4) {ONNX Runtime\\+ FastAPI};
+\node[stage] (react) at (3.4,-4.4) {React\\rendu des détections};
+\node[stage,text width=5.9cm] (ops) at (8.5,-4.4) {Docker Compose / GitHub Actions\\Tests, builds et supervision};
+\draw[arr] (data) -- (audit);
+\draw[arr] (audit) -- (split);
+\draw[arr] (split) -- (convert);
+\draw[arr] (convert) -- (train);
+\draw[arr] (train) -- (id);
+\draw[arr] (id) -- (ood);
+\draw[arr] (ood) -- (onnx);
+\draw[arr] (onnx) -- (api);
+\draw[arr] (api) -- (react);
+\draw[arr] (react) -- (ops);
+\end{tikzpicture}
+\captionof{figure}{Chaîne cible. En bleu pétrole : composants existants ; en contour gris : composants prévus. L'export portera sur un modèle sélectionné avant l'évaluation OOD. Le tracking accompagnera les entraînements.}
+\end{center}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.5cm}YL{3.3cm}@{}}
+\toprule
+\textbf{Composant} & \textbf{Rôle prévu ou existant} & \textbf{État constaté}\\
+\midrule
+Git & Historique du code et des décisions & Existant ; trois commits\\
+DVC & Versions de données et modèles sans les stocker dans Git & Prévu ; aucune configuration trouvée\\
+MLflow & Paramètres, métriques, artefacts et provenance des runs & Prévu ; aucun run trouvé\\
+ONNX Runtime & Exécution du modèle exporté, parité et latence à vérifier & Prévu\\
+FastAPI & API d'inférence typée, routes et erreurs explicites & Prévu\\
+React & Upload et affichage des boîtes, classes, confiance & Prévu\\
+Docker Compose & Orchestration reproductible des services & Prévu\\
+GitHub Actions & Tests et construction des conteneurs & Prévu ; aucun workflow trouvé\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\focus{Traçabilité à construire}{Associer à chaque expérience : commit, manifeste des splits, configuration, version des données, poids initiaux, graines, environnement et métriques. Un rapport CSV non suivi n'est pas un versioning DVC ; un test unitaire local ne constitue pas une CI.}
+
+Le guide exige à terme une API et une interface réelles. Pour tenir le délai, leur contrat pourra être préparé en parallèle des premiers entraînements, sans produire d'inférences fictives. Les droits des données et du logiciel devront être vérifiés avant toute diffusion.
+
+\newpage
+\section{Limites actuelles et feuille de route}
+\label{sec:roadmap}
+\subsection{Ce qui reste à valider}
+L'audit numérique est disponible ; la complétude des annotations, les images sans objet, les étiquettes hors cible et la boîte dégénérée exigent encore une décision documentée. Aucun contrôle de doublons de contenu, split figé, convertisseur YOLO, entraînement ou score ID/OOD n'est établi. Un seul pays cible ne permettra pas une conclusion universelle. L'OOD est défini relativement à notre fine-tuning, sans garantie d'absence de contextes similaires dans le pré-entraînement. Le coût GPU et les dates finales restent à confirmer.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{1.45cm}L{2.6cm}YL{2.45cm}Y@{}}
+\toprule
+\textbf{Phase} & \textbf{Objectif} & \textbf{Livrable} & \textbf{État actuel} & \textbf{Prochaine action}\\
+\midrule
+J1--J3 & Clore l'EDA et la qualité & Politique des labels ; revue visuelle ; liste de doublons & Audit numérique exécuté ; graphique de ce suivi & Examiner annotations/vides, puis doublons et quasi-doublons\\
+J3--J4 & Figer le protocole & Pays retenus ; manifestes train/val/test ; conversion testée & Pays candidats, aucun split & Valider les domaines, grouper les séquences, figer puis convertir\\
+J4--J6 & Baseline traçable & Configurations, versions, B0 et coût mesuré & Prévu & Préparer les traces ; exécuter B0 et analyser la validation ID\\
+J6--J10 & Ablations équitables & B1/B2, mêmes données et budget ; comparaison ID & Prévu & Tester les hypothèses ; sélectionner sur validation ID\\
+J9--J12 & Prototype intégrable & ONNX, parité, FastAPI/React minimaux & Prévu & Définir le contrat tôt ; connecter un modèle réel validé\\
+J12--J15 & Évaluation et livraison & Test ID/OOD final, analyse d'erreurs, Docker/CI, rapport & Prévu & Geler le modèle, évaluer OOD une fois, vérifier la démo\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Ordre de travail proposé sur au plus trois semaines de travail. J désigne un jour de travail, non une date contractuelle. L'intégration démarre en parallèle ; les dates sont à confirmer avec l'enseignant.}
+\end{center}
+
+La séquence scientifique est la suivante : interpréter l'audit, visualiser les annotations, rechercher les doublons, confirmer les domaines, figer les partitions, convertir, tracer, entraîner B0, analyser la validation ID, comparer les variantes, puis réserver l'OOD à l'évaluation finale. L'intégration logicielle ne doit pas conduire à ouvrir le test cible prématurément. Si le budget se réduit, B3 sera abandonné avant de diminuer les contrôles de fuite ou de revendiquer un gain non vérifié.
+
+\subsection{Trois questions à soumettre à l'enseignant}
+\begin{enumerate}
+\item La République tchèque est-elle un choix de cible OOD suffisant pour ce premier protocole, compte tenu des faibles effectifs D20/D40 et de sa forte proportion de XML sans objet ?
+\item Un pilote de 2\,000 à 4\,000 images sources, stratifié par pays et classes présentes, serait-il acceptable pour mesurer le coût avant d'étendre l'apprentissage ? Cette taille reste une hypothèse du cadrage, non un sous-ensemble déjà constitué.
+\item Faut-il prioriser B0+B1 ou B0+B2 pour l'ablation principale, tout en réservant le temps nécessaire aux livrables MLOps et applicatifs du guide ?
+\end{enumerate}
+
+\focus{Conclusion du premier suivi}{La réalisation vérifiée est un audit qualité testable et exécuté sur trois domaines. Elle permet maintenant de décider des exclusions et du protocole. La robustesse de YOLO11n reste une question expérimentale ouverte ; sa réponse exigera les entraînements et les tests indépendants à venir.}
+
+\clearpage
+\renewcommand{\refname}{Bibliographie et documents de référence}
+\begingroup
+\small\raggedright
+\setlength{\bibsep}{6pt}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\endgroup
+\end{document}
