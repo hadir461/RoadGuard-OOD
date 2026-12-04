@@ -1,4 +1,4 @@
-﻿# RoadGuard-OOD - Data and Model Versioning
+# RoadGuard-OOD - Data and Model Versioning
 
 ## 1. Purpose
 
@@ -302,6 +302,35 @@ local dataset using relative paths, sizes and SHA-256.
 - Final integrity failures: 0.
 - Verdict for the tested scope: PASS.
 
+### Fresh GitHub clone validation
+
+Validation date: 2026-12-04.
+
+Published commit:
+
+`b07ab6427bdfd7f3927e221d2a6ba8371d302999`
+
+| Check | Result |
+|---|---:|
+| GitHub files checked out | 2070 |
+| DVC pointers recovered | 17 |
+| Initial DVC cache files | 0 |
+| Champion ONNX fetched | 1 |
+| Champion ONNX restored | 1 |
+| SHA-256 match | PASS |
+| Targeted DVC status | Up to date |
+| Git working tree | Clean |
+
+Champion SHA-256:
+
+`3b07ebae47fd1df0fb8d9cf5825b267d2daabb3868019548f49a40a684510d4a`
+
+Overall verdict: PASS.
+
+The existing Python environment and authorized OAuth
+configuration were reused. This test does not establish
+fresh environment installation or separate collaborator access.
+
 ## 11. Security rules
 
 Never commit:
@@ -333,7 +362,10 @@ The Norway DEV integrity test compares the restored
 dataset with the current original dataset, rather than
 an independent historical SHA-256 manifest.
 
-Restoration from a fresh GitHub clone remains to be tested.
+Targeted restoration from a fresh GitHub clone was
+successfully validated on 2026-12-04.
+
+This test covered the champion ONNX artifact only.
 
 Separate collaborator authentication remains to be tested.
 

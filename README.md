@@ -9,12 +9,11 @@
 
 Projet académique de Deep Learning avancé et MLOps, réalisé par **Nour Ben Hassine et Hadir Felli**.
 
-> **État local vérifié au 3 décembre 2026.** La phase Deep Learning est terminée pour le périmètre
+> **État vérifié au 4 décembre 2026.** La phase Deep Learning est terminée pour le périmètre
 > académique actuel. B5_DG — YOLO11s est le Champion MLflow V2 et le modèle
-> actif FastAPI ; B2 est le modèle de rollback. Ce README décrit le dépôt de travail local,
-> plus avancé que sa version publiée. Les modifications, preuves et artefacts locaux ne sont
-> pas tous versionnés ou publiés sur GitHub. Un clone ne fournit ni les datasets, ni les poids,
-> ni la base MLflow. Le prototype nécessite une vérification humaine ; sa robustesse OOD
+> actif FastAPI ; B2 est le modèle de rollback. Le code source et les métadonnées DVC sont publiés sur GitHub.
+> Les datasets et les poids sont récupérables via DVC avec un accès Google Drive autorisé.
+> Certaines archives intermédiaires et la base MLflow restent hors Git. Le prototype nécessite une vérification humaine ; sa robustesse OOD
 > et son aptitude à un déploiement autonome ne sont pas établies.
 
 ## Sommaire
@@ -81,7 +80,7 @@ RoadGuard-OOD/
 ├── reports/
 │   ├── audit/china_motorbike_audit_01/
 │   └── repository_reorganization/    # Preuves M1.1.A et M1.1.A.2
-├── data/                             # Données locales, exclues de Git
+├── data/                             # Pointeurs DVC suivis ; contenus hors Git
 │   ├── raw/RDD2022/
 │   │   ├── India/
 │   │   ├── Japan/
@@ -426,6 +425,33 @@ des inférences en direct et les métriques affichées proviennent des archives 
 
 ## Installation et lancement sous PowerShell
 
+### Versioning et récupération DVC
+
+Les ressources volumineuses sont stockées dans Google Drive,
+via le remote DVC `roadguard_remote`.
+
+- 8 datasets versionnés.
+- 7 modèles entraînés.
+- 9 artefacts de modèles : 7 checkpoints PT et 2 exports ONNX.
+- 17 pointeurs DVC publiés sur GitHub.
+- 71 803 objets dans le cache inventorié.
+
+La restauration indépendante des neuf artefacts et des
+3 201 fichiers du dataset Norway DEV a été validée.
+
+Un nouveau clone GitHub a également permis de récupérer
+le modèle champion B5_DG ONNX depuis un cache vide,
+avec une empreinte SHA-256 conforme.
+
+Pour installer DVC et récupérer les ressources, consulter
+[la documentation DVC](docs/DVC_VERSIONING.md).
+
+Les sept autres datasets sont synchronisés mais n'ont pas
+fait l'objet d'une restauration indépendante exhaustive.
+
+La portabilité complète de MLflow et l'accès depuis un
+autre compte Google restent à valider.
+
 ### Prérequis et artefacts privés
 
 Commandes depuis la **racine du dépôt**, dans des terminaux séparés. Environnement local
@@ -442,8 +468,12 @@ Récupérer séparément la base MLflow et son stockage privé. Le démarrage ex
 approuvées V2/V3, MLflow accessible et l’image de smoke test
 `data/processed/roadguard_v1/images/val/India__India_007789__8c35d4f88528.jpg`.
 Les archives scientifiques sont nécessaires pour régénérer les tableaux. Aucun transfert n’est automatique.
-Il n’existe pas encore de procédure DVC de récupération. Les emplacements locaux sont documentés
-pour les membres disposant de ces ressources, sans présumer leur présence après un clone.
+Les données et les poids sont désormais versionnés avec DVC et
+synchronisés avec Google Drive. Leur récupération nécessite une
+authentification autorisée.
+
+Consulter le [guide DVC](docs/DVC_VERSIONING.md) pour installer
+l'environnement dédié, configurer le remote et récupérer les ressources.
 
 Installation initiale **uniquement si les environnements sont absents** :
 
@@ -596,22 +626,21 @@ une cohérence des octets, pas une certification indépendante de l’exécution
 
 ### Disponibilité des fichiers et des preuves
 
-| Ressources | Disponibilité au 3 décembre 2026 |
+| Ressources | Disponibilité au 4 décembre 2026 |
 |---|---|
-| Sources `src/`, frontend, tests et dépendances documentées | Base suivie par Git ; modifications et ajouts locaux sélectionnés pour de futurs commits, non publiés par cette préparation |
-| `scripts/`, notebook B5_DG et preuves scientifiques sélectionnées | Sources et preuves retenues explicitement ; aucun ajout à l’index ni publication automatique |
-| Images/XML, datasets préparés, poids PT/ONNX, archives ZIP | Ressources locales privées ; formats volumineux et données exclus de Git |
+| Sources `src/`, frontend, tests et dépendances documentées | Code source et dépendances sélectionnés, publiés sur GitHub |
+| `scripts/`, notebook B5_DG et preuves scientifiques sélectionnées | Sources et preuves sélectionnées, publiées sur GitHub |
+| Images/XML, datasets préparés, poids PT/ONNX, archives ZIP | Datasets et poids récupérables via DVC ; archives ZIP conservées séparément hors Git |
 | `artifacts/benchmarks/ultralytics_final_v1/` et `coco_final_v1/` | Extraits de métriques/protocoles sélectionnés pour GitHub ; archives complètes et sorties intermédiaires conservées séparément |
 | `.local/mlflow/` | Base et artefacts de suivi locaux hors Git |
 | `reports/repository_publication/` | Inventaires et arbitrages internes ignorés par Git ; restent locaux jusqu’à validation distincte |
-| Métadonnées et stockage DVC | Prévus ; non initialisés ni utilisables pour récupérer les ressources à ce stade |
+| Métadonnées et stockage DVC | 17 pointeurs publiés ; 8 datasets et 9 artefacts synchronisés avec Google Drive |
 
-Les liens relatifs visent les sources et preuves sélectionnées pour le futur arbre Git, sans annoncer
-leur publication déjà effectuée. Les rapports historiques liés conservent leurs chemins locaux de
+Les liens relatifs visent les sources et preuves sélectionnées et publiées sur GitHub. Les rapports historiques liés conservent leurs chemins locaux de
 provenance et leurs SHA-256 originaux ; ces chemins ne sont pas des instructions de lancement.
 Le snapshot React dérivé expose des chemins relatifs et des identifiants d’artefacts externes,
-tout en conservant les empreintes des sources originales. Les archives, datasets et modèles
-hors Git resteront des prérequis locaux ou du futur DVC ; aucun lien de récupération n’est inventé.
+tout en conservant les empreintes des sources originales. Les datasets et modèles versionnés hors Git sont récupérables via DVC.
+Les autres archives locales ne sont pas toutes incluses dans ce périmètre.
 Les anciennes documentations dans `docs/` et les diagnostics
 [2.7A](reports/domain_shift/diagnostic_2_7A.md)/[2.7C archivé](reports/domain_shift/diagnostic_final_2_7C.md)
 décrivent leur état historique ; les tableaux finaux et la promotion du 29 novembre font autorité sur l’état actuel.
@@ -620,15 +649,15 @@ décrivent leur état historique ; les tableaux finaux et la promotion du 29 nov
 
 | Composant | État local | Portée / travail restant |
 |---|---|---|
-| Historique Git | Existant | Dernières modifications et publication à sécuriser |
+| Historique Git | Publié | Code et métadonnées DVC synchronisés avec GitHub |
 | Deep Learning et diagnostics ID/OOD | Terminé pour les sept expériences | Limites OOD documentées |
 | MLflow Tracking et Model Registry | Validés | Imports historiques, provenance et alias vérifiés |
 | Promotion et rollback fonctionnel | Validés | TestClient ; pas de basculement de service sans interruption |
 | Export ONNX et FastAPI | Validés localement | Parité brute et inférences réelles ; précision ONNX complète à compléter |
 | Déploiement piloté par MLflow | Validé localement | Artefacts contrôlés avant démarrage |
 | Frontend React | Intégré et testé | 156 tests React validés en M1.1.E ; 151 lors d’une validation antérieure ; revue navigateur partielle, limites ci-dessus |
-| Versioning Git des dernières modifications | À finaliser | Validation puis publication maîtrisée |
-| DVC : données et modèles | À réaliser | Métadonnées et stockage distant à organiser |
+| Versioning Git des dernières modifications | Validé | Publication du commit DVC et clonage indépendant réussis |
+| DVC : données et modèles | Validé | Synchronisation complète et restauration ciblée vérifiée par SHA-256 |
 | Pipeline reproductible de bout en bout | À réaliser | Relier les étapes et leurs entrées/sorties versionnées |
 | Orchestration Prefect | À réaliser | Planification et suivi des tâches |
 | Gestion des erreurs et reprise de bout en bout | Partielle | Erreurs API et outils historiques présents ; orchestration/reprise intégrées à finaliser |
