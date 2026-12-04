@@ -1,0 +1,5 @@
+outs:
+- md5: d65926a7b03391c5b09e524fbb5bcbb8
+  size: 5507034
+  hash: md5
+  path: B1_best.pt

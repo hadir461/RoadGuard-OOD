@@ -221,8 +221,20 @@ __marimo__/
 
 # RoadGuard-OOD: local data, model weights and experiment artifacts
 .venv/
-data/raw/
-data/processed/
+# Keep raw contents private; allow only the approved DVC metadata.
+data/raw/?*
+!data/raw/RDD2022.dvc
+!data/raw/.gitignore
+# Keep prepared contents private; expose only approved DVC pointers.
+data/processed/?*
+!data/processed/.gitignore
+!data/processed/roadguard_v1.dvc
+!data/processed/roadguard_b0_5k.dvc
+!data/processed/roadguard_b2_fulltrain.dvc
+!data/processed/roadguard_b3_china_no_repair_v1.dvc
+!data/processed/roadguard_b5_us_v1.dvc
+!data/processed/roadguard_b5_norway_dev_v1.dvc
+!data/processed/roadguard_tests_v1.dvc
 datasets/
 RDD2022/
 *.zip

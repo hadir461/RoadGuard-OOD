@@ -1,0 +1,8 @@
+# RoadGuard-OOD - DVC and Google Drive dependencies
+# Validated with Python 3.13.13 on Windows
+# Compatibility pins for the current academic environment
+dvc[gdrive]==3.67.1
+dvc-gdrive==3.0.1
+PyDrive2==1.21.2
+pyOpenSSL==24.2.1
+cryptography==43.0.3

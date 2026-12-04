@@ -1,0 +1,4 @@
+[core]
+    remote = roadguard_remote
+['remote "roadguard_remote"']
+    url = gdrive://1FljxtT5G_W2GO7xGmnwJJ_Jl3ofsxWts

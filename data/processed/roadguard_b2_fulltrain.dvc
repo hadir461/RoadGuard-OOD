@@ -1,0 +1,6 @@
+outs:
+- md5: a31b92c23e5d0fc5bc0d8ab7f5a24f24.dir
+  size: 1074359995
+  nfiles: 28519
+  hash: md5
+  path: roadguard_b2_fulltrain

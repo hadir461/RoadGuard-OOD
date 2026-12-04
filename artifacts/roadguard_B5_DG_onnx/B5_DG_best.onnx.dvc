@@ -1,0 +1,5 @@
+outs:
+- md5: 81992ac1c8d270132c05fa1bd82668dd
+  size: 37893351
+  hash: md5
+  path: B5_DG_best.onnx

@@ -1,0 +1,6 @@
+outs:
+- md5: 63096c0abecaafb0e048f4faf9a799e9.dir
+  size: 1389765073
+  nfiles: 37336
+  hash: md5
+  path: roadguard_v1

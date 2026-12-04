@@ -1,0 +1,5 @@
+outs:
+- md5: 2105c55c85ea9063d43d6a4a62051e3f
+  size: 10626942
+  hash: md5
+  path: B2_best.onnx
