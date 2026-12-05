@@ -1,0 +1,54 @@
+pipeline:
+  profile: smoke
+  output_dir: pipeline_runs/smoke
+  scientific_comparison: false
+  promote_model: false
+
+data:
+  source: data/processed/roadguard_b0_5k
+  train_split: train
+  val_split: val
+  train_images: 32
+  val_images: 16
+  seed: 42
+  classes:
+    - D00
+    - D10
+    - D20
+    - D40
+
+train:
+  architecture: yolo11n.yaml
+  pretrained: false
+  epochs: 1
+  imgsz: 320
+  batch: 4
+  device: cpu
+  workers: 0
+  seed: 42
+  optimizer: AdamW
+  lr0: 0.001
+  deterministic: true
+  amp: false
+  plots: false
+
+evaluate:
+  split: val
+  imgsz: 320
+  batch: 4
+  device: cpu
+  workers: 0
+  conf: 0.001
+  iou: 0.7
+  max_det: 300
+  plots: false
+
+export:
+  format: onnx
+  imgsz: 320
+  batch: 1
+  device: cpu
+  opset: 17
+  dynamic: false
+  half: false
+  simplify: false

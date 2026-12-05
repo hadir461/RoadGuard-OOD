@@ -386,3 +386,6 @@ id_ed25519
 
 # Internal publication inventories and arbitration reports stay local until reviewed.
 /reports/repository_publication/
+
+# Generated, DVC-cached smoke pipeline outputs (not source code).
+/pipeline_runs/smoke/

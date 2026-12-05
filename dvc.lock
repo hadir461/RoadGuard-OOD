@@ -1,0 +1,539 @@
+schema: '2.0'
+stages:
+  validate_data:
+    cmd: '".venv-dvc/Scripts/python.exe" -B -m src.pipeline.data validate --params
+      params.yaml'
+    deps:
+    - path: data/processed/roadguard_b0_5k
+      hash: md5
+      md5: 0ad8ca183b4695a684a8b8d49ef4a3f6.dir
+      size: 498807184
+      nfiles: 13174
+    - path: requirements-dvc.lock.txt
+      hash: md5
+      md5: d1bfd3dbc599d6a8ba24ac5023087bc7
+      size: 2354
+    - path: requirements-dvc.txt
+      hash: md5
+      md5: b12b8a9707ab6f974d631d44b36d02f3
+      size: 255
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+    outs:
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+  prepare_data:
+    cmd: '".venv-dvc/Scripts/python.exe" -B -m src.pipeline.data prepare --params
+      params.yaml'
+    deps:
+    - path: data/processed/roadguard_b0_5k
+      hash: md5
+      md5: 0ad8ca183b4695a684a8b8d49ef4a3f6.dir
+      size: 498807184
+      nfiles: 13174
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+    - path: requirements-dvc.lock.txt
+      hash: md5
+      md5: d1bfd3dbc599d6a8ba24ac5023087bc7
+      size: 2354
+    - path: requirements-dvc.txt
+      hash: md5
+      md5: b12b8a9707ab6f974d631d44b36d02f3
+      size: 255
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+    outs:
+    - path: pipeline_runs/smoke/dataset
+      hash: md5
+      md5: 4c8e109bd8b339c3214eebec87524be6.dir
+      size: 3298743
+      nfiles: 97
+  train:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.train --params params.yaml'
+    deps:
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+    - path: pipeline_runs/smoke/dataset
+      hash: md5
+      md5: 4c8e109bd8b339c3214eebec87524be6.dir
+      size: 3298743
+      nfiles: 97
+    - path: requirements-data.txt
+      hash: md5
+      md5: bb3c2d44244501fcb91ffc58c2848526
+      size: 16
+    - path: requirements-train.txt
+      hash: md5
+      md5: 439a2055b06953f3cf2baeb8eb28c3c9
+      size: 548
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    - path: src/pipeline/train.py
+      hash: md5
+      md5: 14eca689ec3b387d5f310f9bcf743b12
+      size: 29808
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+        train:
+          architecture: yolo11n.yaml
+          pretrained: false
+          epochs: 1
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          seed: 42
+          optimizer: AdamW
+          lr0: 0.001
+          deterministic: true
+          amp: false
+          plots: false
+    outs:
+    - path: pipeline_runs/smoke/training
+      hash: md5
+      md5: 56ed5ae407d1a3ed54a09a4cbd336f52.dir
+      size: 10864335
+      nfiles: 5
+  evaluate:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.evaluate --params params.yaml'
+    deps:
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+    - path: pipeline_runs/smoke/dataset
+      hash: md5
+      md5: 4c8e109bd8b339c3214eebec87524be6.dir
+      size: 3298743
+      nfiles: 97
+    - path: pipeline_runs/smoke/training/train_report.json
+      hash: md5
+      md5: f5b72727cdf2d97ca6dab74866bb88fb
+      size: 7717
+    - path: pipeline_runs/smoke/training/weights/best.pt
+      hash: md5
+      md5: 760b0c99e38ad868c29e10f17e41332a
+      size: 5427098
+    - path: requirements-data.txt
+      hash: md5
+      md5: bb3c2d44244501fcb91ffc58c2848526
+      size: 16
+    - path: requirements-train.txt
+      hash: md5
+      md5: 439a2055b06953f3cf2baeb8eb28c3c9
+      size: 548
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    - path: src/pipeline/evaluate.py
+      hash: md5
+      md5: 6bd9f281fda18c0171923c45595df242
+      size: 28285
+    - path: src/pipeline/train.py
+      hash: md5
+      md5: 14eca689ec3b387d5f310f9bcf743b12
+      size: 29808
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        evaluate:
+          split: val
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          conf: 0.001
+          iou: 0.7
+          max_det: 300
+          plots: false
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+        train:
+          architecture: yolo11n.yaml
+          pretrained: false
+          epochs: 1
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          seed: 42
+          optimizer: AdamW
+          lr0: 0.001
+          deterministic: true
+          amp: false
+          plots: false
+    outs:
+    - path: pipeline_runs/smoke/evaluation
+      hash: md5
+      md5: 8eb68af228616aa604356e1db43eb070.dir
+      size: 8265
+      nfiles: 2
+  export_onnx:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.export export --params
+      params.yaml'
+    deps:
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+    - path: pipeline_runs/smoke/dataset
+      hash: md5
+      md5: 4c8e109bd8b339c3214eebec87524be6.dir
+      size: 3298743
+      nfiles: 97
+    - path: pipeline_runs/smoke/evaluation/evaluation_report.json
+      hash: md5
+      md5: f89def59b12ad574cb90794b5c554258
+      size: 8167
+    - path: pipeline_runs/smoke/evaluation/metrics.json
+      hash: md5
+      md5: 29e245a8ea07c5979d26b35f13d11923
+      size: 98
+    - path: pipeline_runs/smoke/training/train_report.json
+      hash: md5
+      md5: f5b72727cdf2d97ca6dab74866bb88fb
+      size: 7717
+    - path: pipeline_runs/smoke/training/weights/best.pt
+      hash: md5
+      md5: 760b0c99e38ad868c29e10f17e41332a
+      size: 5427098
+    - path: requirements-data.txt
+      hash: md5
+      md5: bb3c2d44244501fcb91ffc58c2848526
+      size: 16
+    - path: requirements-export.txt
+      hash: md5
+      md5: 8d4712622cc54a7489e9c3eaa885dee4
+      size: 295
+    - path: requirements-train.txt
+      hash: md5
+      md5: 439a2055b06953f3cf2baeb8eb28c3c9
+      size: 548
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    - path: src/pipeline/evaluate.py
+      hash: md5
+      md5: 6bd9f281fda18c0171923c45595df242
+      size: 28285
+    - path: src/pipeline/export.py
+      hash: md5
+      md5: a1516fab691814d10bd9e47a2446dc01
+      size: 34744
+    - path: src/pipeline/train.py
+      hash: md5
+      md5: 14eca689ec3b387d5f310f9bcf743b12
+      size: 29808
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        evaluate:
+          split: val
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          conf: 0.001
+          iou: 0.7
+          max_det: 300
+          plots: false
+        export:
+          format: onnx
+          imgsz: 320
+          batch: 1
+          device: cpu
+          opset: 17
+          dynamic: false
+          half: false
+          simplify: false
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+        train:
+          architecture: yolo11n.yaml
+          pretrained: false
+          epochs: 1
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          seed: 42
+          optimizer: AdamW
+          lr0: 0.001
+          deterministic: true
+          amp: false
+          plots: false
+    outs:
+    - path: pipeline_runs/smoke/export
+      hash: md5
+      md5: e25b781ac7189ca63327ad2dcb5e5018.dir
+      size: 10450090
+      nfiles: 2
+  validate_export:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.export validate --params
+      params.yaml'
+    deps:
+    - path: pipeline_runs/smoke/data_validation.json
+      hash: md5
+      md5: 166cfcb03e9de61d10b14f386bd83c22
+      size: 3228387
+    - path: pipeline_runs/smoke/dataset
+      hash: md5
+      md5: 4c8e109bd8b339c3214eebec87524be6.dir
+      size: 3298743
+      nfiles: 97
+    - path: pipeline_runs/smoke/evaluation/evaluation_report.json
+      hash: md5
+      md5: f89def59b12ad574cb90794b5c554258
+      size: 8167
+    - path: pipeline_runs/smoke/evaluation/metrics.json
+      hash: md5
+      md5: 29e245a8ea07c5979d26b35f13d11923
+      size: 98
+    - path: pipeline_runs/smoke/export/export_report.json
+      hash: md5
+      md5: 65d1173533eac3c76515975242f66993
+      size: 8686
+    - path: pipeline_runs/smoke/export/model.onnx
+      hash: md5
+      md5: d6329f6a0016cf2670f932bbf53ea075
+      size: 10441404
+    - path: pipeline_runs/smoke/training/train_report.json
+      hash: md5
+      md5: f5b72727cdf2d97ca6dab74866bb88fb
+      size: 7717
+    - path: pipeline_runs/smoke/training/weights/best.pt
+      hash: md5
+      md5: 760b0c99e38ad868c29e10f17e41332a
+      size: 5427098
+    - path: requirements-data.txt
+      hash: md5
+      md5: bb3c2d44244501fcb91ffc58c2848526
+      size: 16
+    - path: requirements-export.txt
+      hash: md5
+      md5: 8d4712622cc54a7489e9c3eaa885dee4
+      size: 295
+    - path: requirements-train.txt
+      hash: md5
+      md5: 439a2055b06953f3cf2baeb8eb28c3c9
+      size: 548
+    - path: src/__init__.py
+      hash: md5
+      md5: fa59ffcf5a9269ce166a030a86e0c03d
+      size: 37
+    - path: src/pipeline/__init__.py
+      hash: md5
+      md5: 08b1ec39b2ca0466acae22299a3bc239
+      size: 76
+    - path: src/pipeline/data.py
+      hash: md5
+      md5: 14cc07785dceee0f1502e494fae0e159
+      size: 21269
+    - path: src/pipeline/evaluate.py
+      hash: md5
+      md5: 6bd9f281fda18c0171923c45595df242
+      size: 28285
+    - path: src/pipeline/export.py
+      hash: md5
+      md5: a1516fab691814d10bd9e47a2446dc01
+      size: 34744
+    - path: src/pipeline/train.py
+      hash: md5
+      md5: 14eca689ec3b387d5f310f9bcf743b12
+      size: 29808
+    params:
+      params.yaml:
+        data:
+          source: data/processed/roadguard_b0_5k
+          train_split: train
+          val_split: val
+          train_images: 32
+          val_images: 16
+          seed: 42
+          classes:
+          - D00
+          - D10
+          - D20
+          - D40
+        evaluate:
+          split: val
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          conf: 0.001
+          iou: 0.7
+          max_det: 300
+          plots: false
+        export:
+          format: onnx
+          imgsz: 320
+          batch: 1
+          device: cpu
+          opset: 17
+          dynamic: false
+          half: false
+          simplify: false
+        pipeline:
+          profile: smoke
+          output_dir: pipeline_runs/smoke
+          scientific_comparison: false
+          promote_model: false
+        train:
+          architecture: yolo11n.yaml
+          pretrained: false
+          epochs: 1
+          imgsz: 320
+          batch: 4
+          device: cpu
+          workers: 0
+          seed: 42
+          optimizer: AdamW
+          lr0: 0.001
+          deterministic: true
+          amp: false
+          plots: false
+    outs:
+    - path: pipeline_runs/smoke/export_validation
+      hash: md5
+      md5: 2454799e02ebfe6b0398e1d1c6bd1037.dir
+      size: 10798
+      nfiles: 1

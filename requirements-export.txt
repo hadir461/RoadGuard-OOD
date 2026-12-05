@@ -1,0 +1,6 @@
+# Additional direct pins for smoke ONNX export/validation; not a complete lock.
+# Inspected route: Ultralytics 8.4.218, Torch 2.15.0, dynamo=False, simplify=False.
+# onnxslim/onnxscript/onnx_ir are not required by that inspected route.
+-r requirements-train.txt
+onnx==1.23.2
+onnxruntime==1.32.0

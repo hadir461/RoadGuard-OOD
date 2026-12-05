@@ -1,0 +1,136 @@
+# Windows smoke pipeline. Explicit interpreters; no terminal activation required.
+# All six outputs are independent and cached. Default DVC reproduction removes
+# only the stage's previous outputs before invoking our no-overwrite CLI.
+# Parameter groups are semantic inputs; full-YAML hashes remain historical proof.
+stages:
+  validate_data:
+    cmd: '".venv-dvc/Scripts/python.exe" -B -m src.pipeline.data validate --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - requirements-dvc.txt
+      - requirements-dvc.lock.txt
+      - data/processed/roadguard_b0_5k
+    params:
+      - pipeline
+      - data
+    outs:
+      - pipeline_runs/smoke/data_validation.json
+
+  prepare_data:
+    cmd: '".venv-dvc/Scripts/python.exe" -B -m src.pipeline.data prepare --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - requirements-dvc.txt
+      - requirements-dvc.lock.txt
+      - data/processed/roadguard_b0_5k
+      - pipeline_runs/smoke/data_validation.json
+    params:
+      - pipeline
+      - data
+    outs:
+      - pipeline_runs/smoke/dataset
+
+  train:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.train --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - src/pipeline/train.py
+      - requirements-data.txt
+      - requirements-train.txt
+      - pipeline_runs/smoke/data_validation.json
+      - pipeline_runs/smoke/dataset
+    params:
+      - pipeline
+      - data
+      - train
+    outs:
+      - pipeline_runs/smoke/training
+
+  evaluate:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.evaluate --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - src/pipeline/train.py
+      - src/pipeline/evaluate.py
+      - requirements-data.txt
+      - requirements-train.txt
+      - pipeline_runs/smoke/data_validation.json
+      - pipeline_runs/smoke/dataset
+      - pipeline_runs/smoke/training/weights/best.pt
+      - pipeline_runs/smoke/training/train_report.json
+    params:
+      - pipeline
+      - data
+      - train
+      - evaluate
+    outs:
+      - pipeline_runs/smoke/evaluation
+
+  export_onnx:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.export export --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - src/pipeline/train.py
+      - src/pipeline/evaluate.py
+      - src/pipeline/export.py
+      - requirements-data.txt
+      - requirements-train.txt
+      - requirements-export.txt
+      - pipeline_runs/smoke/data_validation.json
+      - pipeline_runs/smoke/dataset
+      - pipeline_runs/smoke/training/weights/best.pt
+      - pipeline_runs/smoke/training/train_report.json
+      - pipeline_runs/smoke/evaluation/metrics.json
+      - pipeline_runs/smoke/evaluation/evaluation_report.json
+    params:
+      - pipeline
+      - data
+      - train
+      - evaluate
+      - export
+    outs:
+      - pipeline_runs/smoke/export
+
+  validate_export:
+    cmd: '".venv-export/Scripts/python.exe" -B -m src.pipeline.export validate --params params.yaml'
+    deps:
+      - src/__init__.py
+      - src/pipeline/__init__.py
+      - src/pipeline/data.py
+      - src/pipeline/train.py
+      - src/pipeline/evaluate.py
+      - src/pipeline/export.py
+      - requirements-data.txt
+      - requirements-train.txt
+      - requirements-export.txt
+      - pipeline_runs/smoke/data_validation.json
+      - pipeline_runs/smoke/dataset
+      - pipeline_runs/smoke/training/weights/best.pt
+      - pipeline_runs/smoke/training/train_report.json
+      - pipeline_runs/smoke/evaluation/metrics.json
+      - pipeline_runs/smoke/evaluation/evaluation_report.json
+      - pipeline_runs/smoke/export/model.onnx
+      - pipeline_runs/smoke/export/export_report.json
+    params:
+      - pipeline
+      - data
+      - train
+      - evaluate
+      - export
+    outs:
+      - pipeline_runs/smoke/export_validation
+
+# Top-level metrics reference a file INSIDE the cached evaluation output.
+# It is not declared as a second stage output, avoiding directory/file overlap.
+metrics:
+  - pipeline_runs/smoke/evaluation/metrics.json

@@ -9,12 +9,18 @@
 
 Projet académique de Deep Learning avancé et MLOps, réalisé par **Nour Ben Hassine et Hadir Felli**.
 
-> **État vérifié au 4 décembre 2026.** La phase Deep Learning est terminée pour le périmètre
+> **État documentaire vérifié au 5 décembre 2026.** La phase Deep Learning est terminée pour le périmètre
 > académique actuel. B5_DG — YOLO11s est le Champion MLflow V2 et le modèle
-> actif FastAPI ; B2 est le modèle de rollback. Le code source et les métadonnées DVC sont publiés sur GitHub.
+> actif FastAPI ; B2 est le modèle de rollback. Le code source historique et les métadonnées DVC M1 sont publiés sur GitHub.
 > Les datasets et les poids sont récupérables via DVC avec un accès Google Drive autorisé.
 > Certaines archives intermédiaires et la base MLflow restent hors Git. Le prototype nécessite une vérification humaine ; sa robustesse OOD
 > et son aptitude à un déploiement autonome ne sont pas établies.
+
+Le **pipeline DVC smoke M2 à six étapes a été exécuté et validé localement**.
+Il constitue une validation technique MLOps séparée des sept expérimentations scientifiques ;
+son modèle n'est pas promu et B5_DG reste Champion. Les six sorties finales smoke sont
+synchronisées sur Google Drive via `roadguard_remote` depuis M2.10.B. Les métadonnées M2,
+dont `dvc.lock`, restent locales : leur publication GitHub reste à effectuer.
 
 ## Sommaire
 
@@ -24,6 +30,7 @@ Projet académique de Deep Learning avancé et MLOps, réalisé par **Nour Ben H
 - [Résultats scientifiques définitifs](#résultats-scientifiques-définitifs)
 - [MLflow et registre des modèles](#mlflow-et-registre-des-modèles)
 - [Déploiement ONNX et application](#déploiement-onnx-et-application)
+- [Pipeline DVC smoke](#pipeline-dvc-smoke)
 - [Installation et lancement sous PowerShell](#installation-et-lancement-sous-powershell)
 - [Validation et reproductibilité](#validation-et-reproductibilité)
 - [État MLOps et perspectives](#état-mlops-et-perspectives)
@@ -45,11 +52,14 @@ flowchart LR
 ```
 
 **Les runs sont des imports historiques, pas des entraînements suivis en direct.**
+Cette description concerne les sept modèles scientifiques ; le pipeline smoke local
+est distinct de ces imports et n'écrit pas dans MLflow.
 
 | Emplacement | Rôle |
 |---|---|
 | [src/data/](src/data/) | Audit, manifestes, groupes de similarité, conversion YOLO et packages |
 | [src/analysis/](src/analysis/) | Protocoles d’évaluation, comparaisons et diagnostics |
+| [src/pipeline/](src/pipeline/) | Six étapes DVC smoke : validation, préparation, entraînement technique, évaluation et export/validation ONNX |
 | [src/mlops/](src/mlops/) · [scripts/](scripts/) | Imports historiques, unification et déploiement par le registre |
 | [src/api/](src/api/) · [frontend/](frontend/) | Backend ONNX CPU et interface React/Vite |
 | [reports/](reports/) · [artifacts/](artifacts/) | Preuves, configurations et résultats archivés, en partie locaux |
@@ -64,6 +74,7 @@ RoadGuard-OOD/
 │   ├── data/                         # Audit, manifestes et préparation
 │   ├── analysis/                     # Évaluation et diagnostics
 │   ├── api/                          # FastAPI et ONNX Runtime
+│   ├── pipeline/                     # Pipeline DVC smoke isolé des expériences historiques
 │   └── mlops/                        # Tracking et imports historiques
 ├── scripts/
 │   ├── analysis/
@@ -77,6 +88,11 @@ RoadGuard-OOD/
 ├── tests_mlflow/
 ├── notebook/                         # Notebooks archivés localement
 ├── docs/
+│   └── DVC_PIPELINE.md               # Fonctionnement et preuves du smoke M2
+├── dvc.yaml                         # Six étapes smoke, actuellement locales
+├── dvc.lock                         # Généré par DVC ; publication M2 à effectuer
+├── params.yaml                      # Profil smoke et paramètres contrôlés
+├── pipeline_runs/smoke/             # Sorties en cache DVC et synchronisées, hors Git
 ├── reports/
 │   ├── audit/china_motorbike_audit_01/
 │   └── repository_reorganization/    # Preuves M1.1.A et M1.1.A.2
@@ -423,6 +439,40 @@ L’absence de détection ne garantit pas une route sans dommage.
 L’état applicatif local est une **console scientifique** : les illustrations animées ne sont pas
 des inférences en direct et les métriques affichées proviennent des archives ou du backend identifié.
 
+## Pipeline DVC smoke
+
+Le [guide du pipeline DVC](docs/DVC_PIPELINE.md) décrit les six étapes réelles,
+leurs dépendances, paramètres, contrôles d'intégrité, échecs et preuves locales :
+`validate_data` → `prepare_data` → `train` → `evaluate` → `export_onnx` → `validate_export`.
+Il complète le [versioning historique M1](docs/DVC_VERSIONING.md), sans changer les
+8 datasets, 9 artefacts de modèles et 17 pointeurs historiques.
+
+La source B0 contient **6 583 images et autant de labels**, dont 5 000 train et 1 583 val ID.
+Le smoke sélectionne **32 train + 16 val ID**, seed 42 : 50 objets, 21 labels vides,
+les quatre classes dans chaque split. Il ne consulte ni Test ID, ni Norway, ni Czech.
+Une époque YOLO11n initialisée aléatoirement, CPU, imgsz 320, batch 4, AdamW,
+lr0 0.001 a été exécutée. Les cinq métriques de validation sont réellement **0.0** :
+ce résultat valide un fonctionnement technique, pas une qualité de détection.
+
+Le compte rendu de première exécution indique six étapes réussies, code 0,
+**00:05:43.1592796**, 28 fichiers protégés sans divergence et DVC à jour.
+Les rapports locaux confirment l'entraînement, l'évaluation, l'export FP32
+`[1,3,320,320]` → `[1,8,2100]` et la **parité brute sur 3/3 images val ID**.
+Cela ne valide ni la parité après NMS, ni l'accuracy ONNX complète, ni une équivalence
+exacte du prétraitement FastAPI. Les SHA-256 et tolérances figurent dans le guide.
+
+Les dépendances granulaires et les essais de réexécution sélective sont documentés
+avec leurs limites : les empreintes et étapes affectées sont disponibles, mais les
+messages intermédiaires A1–A3 ne démontrent pas formellement le mécanisme du run cache.
+Le smoke n'est pas une huitième expérimentation du benchmark et ne remplace jamais B5_DG.
+
+M2.10.B a synchronisé les **six sorties finales**, soit **108 fichiers, 27 860 618 octets
+(26,57 Mio)**, sur `roadguard_remote`. Le compte rendu indique **17 nouveaux objets
+transférés**, code retour 0, durée **00:01:12.5980468**, **139 fichiers protégés contrôlés**
+et **0 divergence SHA-256** ; cache et remote synchronisés, données et pipeline à jour.
+Aucune restauration indépendante des sorties smoke n'a encore été réalisée.
+Les résultats détaillés sont dans le [guide du pipeline](docs/DVC_PIPELINE.md#synchronisation-distante-m210b).
+
 ## Installation et lancement sous PowerShell
 
 ### Versioning et récupération DVC
@@ -434,7 +484,7 @@ via le remote DVC `roadguard_remote`.
 - 7 modèles entraînés.
 - 9 artefacts de modèles : 7 checkpoints PT et 2 exports ONNX.
 - 17 pointeurs DVC publiés sur GitHub.
-- 71 803 objets dans le cache inventorié.
+- 71 803 objets dans l'inventaire de cache historique M1, hors nouveaux objets smoke.
 
 La restauration indépendante des neuf artefacts et des
 3 201 fichiers du dataset Norway DEV a été validée.
@@ -461,14 +511,15 @@ vérifié : Windows, Python **3.13.13**, Node.js **24.13.1** (projet : Node ≥ 
 |---|---|
 | `.venv` | API/tests : [requirements-api.txt](requirements-api.txt), ONNX Runtime 1.32.0 ; aucun besoin de Torch/Ultralytics |
 | `.venv-mlflow` | MLflow 3.18.0 isolé : [requirements-mlflow.txt](requirements-mlflow.txt), [instantané des versions](requirements-mlflow.lock.txt) |
-| `.venv-export` | Export/parité seulement ; environnement existant avec Torch 2.15.0+cpu, ONNX 1.23.2 ; non requis pour servir l’API |
+| `.venv-dvc` | DVC 3.67.1 et étapes data smoke ; Python 3.13.13, PyYAML 6.0.4 ; [requirements DVC](requirements-dvc.lock.txt) |
+| `.venv-export` | Train/évaluation/export/parité smoke ; Torch 2.15.0+cpu, torchvision 0.29.2+cpu, Ultralytics 8.4.218, PyYAML 6.0.4, ONNX 1.23.2, ORT 1.32.0 ; [train](requirements-train.txt), [export](requirements-export.txt) ; non requis pour servir l’API |
 | `frontend/` | Dépendances [package.json](frontend/package.json) et verrou [package-lock.json](frontend/package-lock.json) |
 
 Récupérer séparément la base MLflow et son stockage privé. Le démarrage exige les versions
 approuvées V2/V3, MLflow accessible et l’image de smoke test
 `data/processed/roadguard_v1/images/val/India__India_007789__8c35d4f88528.jpg`.
 Les archives scientifiques sont nécessaires pour régénérer les tableaux. Aucun transfert n’est automatique.
-Les données et les poids sont désormais versionnés avec DVC et
+Les données et les poids scientifiques historiques sont versionnés avec DVC et
 synchronisés avec Google Drive. Leur récupération nécessite une
 authentification autorisée.
 
@@ -484,6 +535,11 @@ py -3.13 -m venv .venv
 py -3.13 -m venv .venv-mlflow
 & .\.venv-mlflow\Scripts\python.exe -m pip install -r requirements-mlflow.txt
 ```
+
+Pour les deux environnements smoke, suivre les [instructions d'installation](docs/DVC_PIPELINE.md#4-environnements-et-installation).
+Les requirements train/export ne sont pas des locks exhaustifs ; les wheels PyTorch
+CPU compatibles doivent être disponibles. Aucune réinstallation indépendante ni
+portabilité Linux n'est démontrée. Aucun environnement n'est recréé pour cette documentation.
 
 Les commandes utilisent les interpréteurs explicites. Activation interactive facultative : `.\.venv\Scripts\Activate.ps1`, puis `deactivate` pour sortir.
 
@@ -529,7 +585,8 @@ Interface : **http://127.0.0.1:5173**. Le backend autorise par défaut les origi
 
 ## Validation et reproductibilité
 
-Commandes à choisir selon les ressources disponibles ; elles ne relancent aucun entraînement :
+Les commandes de contrôle applicatif ci-dessous sont à choisir selon les ressources
+disponibles ; ce premier bloc ne relance aucun entraînement :
 
 ```powershell
 # Racine : tests Python et MLflow, certains contrôles réels nécessitent les artefacts locaux
@@ -548,6 +605,36 @@ Invoke-RestMethod http://127.0.0.1:8000/model/metadata
 Set-Location frontend
 npm.cmd test -- --maxWorkers=2
 npm.cmd run build
+```
+
+### Reproduction du pipeline smoke M2
+
+Depuis la racine, avec la source B0 et les deux environnements disponibles.
+Ces commandes sont documentées pour une exécution ultérieure autorisée ; elles
+ne sont pas lancées pour cette mise à jour documentaire.
+
+```powershell
+& .\.venv-dvc\Scripts\python.exe -m dvc dag
+
+# Peut entraîner le modèle smoke si nécessaire ; jamais les modèles historiques :
+& .\.venv-dvc\Scripts\python.exe -m dvc repro validate_export
+
+& .\.venv-dvc\Scripts\python.exe -m dvc status
+& .\.venv-dvc\Scripts\python.exe -m dvc metrics show
+```
+
+Le dry-run initial ne pouvait pas poursuivre après `validate_data` : le rapport
+intermédiaire n'existait pas encore et `--dry` ne le produisait pas. L'exécution
+réelle ultérieure a généré les rapports et `dvc.lock` ; le dry-run seul ne validait pas le cache.
+
+Les suites ciblées M2 ont validé **155 tests distincts** : data 33, train 31,
+evaluate 35, export 37, intégration DVC 19. La seconde exécution des 19 tests
+dans `.venv-dvc` ne porte pas ce total à 174. Tests synthétiques et exécution
+réelle smoke restent deux preuves distinctes, non relancées pour M2.10.A.
+
+```powershell
+& .\.venv-export\Scripts\python.exe -B -m unittest discover -s tests -p "test_pipeline_*.py" -v
+& .\.venv-dvc\Scripts\python.exe -B -m unittest discover -s tests -p "test_pipeline_dvc.py" -v
 ```
 
 ### Inventaires à périmètre explicite
@@ -593,7 +680,7 @@ un inventaire, pas une nouvelle partition scientifique. Les anciens rapports res
 Une [validation antérieure du 3 décembre](frontend/reports/scientific_ui/final_interface_validation_20261203_1796306126098.json)
 rapporte **151 tests frontend réussis**, un build Vite réussi, **336 métriques principales vérifiées**
 et **350 observations historiques vérifiées**. Le build signale un bundle > 500 Ko, sans échec.
-La dernière validation technique **M1.1.E du 3 décembre 2026** rapporte **317 tests Python**,
+La validation technique **M1.1.E du 3 décembre 2026** rapporte **317 tests Python**,
 **25 tests MLflow** et **156 tests React**, soit **498 tests distincts réussis, sans échec ni test ignoré**.
 Les **cinq tests de portabilité sont déjà compris dans les 156 tests React** et ne s’ajoutent pas au total.
 Le build Vite a réussi, avec un avertissement non bloquant sur la taille du bundle (> 500 Ko).
@@ -626,17 +713,19 @@ une cohérence des octets, pas une certification indépendante de l’exécution
 
 ### Disponibilité des fichiers et des preuves
 
-| Ressources | Disponibilité au 4 décembre 2026 |
+| Ressources | Disponibilité documentée au 5 décembre 2026 |
 |---|---|
-| Sources `src/`, frontend, tests et dépendances documentées | Code source et dépendances sélectionnés, publiés sur GitHub |
+| Sources historiques `src/`, frontend, tests et dépendances documentées | Périmètre M1 sélectionné et publié sur GitHub ; ajouts M2 locaux |
 | `scripts/`, notebook B5_DG et preuves scientifiques sélectionnées | Sources et preuves sélectionnées, publiées sur GitHub |
 | Images/XML, datasets préparés, poids PT/ONNX, archives ZIP | Datasets et poids récupérables via DVC ; archives ZIP conservées séparément hors Git |
 | `artifacts/benchmarks/ultralytics_final_v1/` et `coco_final_v1/` | Extraits de métriques/protocoles sélectionnés pour GitHub ; archives complètes et sorties intermédiaires conservées séparément |
 | `.local/mlflow/` | Base et artefacts de suivi locaux hors Git |
 | `reports/repository_publication/` | Inventaires et arbitrages internes ignorés par Git ; restent locaux jusqu’à validation distincte |
 | Métadonnées et stockage DVC | 17 pointeurs publiés ; 8 datasets et 9 artefacts synchronisés avec Google Drive |
+| Pipeline M2 et sorties smoke | Six sorties finales synchronisées sur Google Drive (M2.10.B) ; métadonnées dont `dvc.lock` non encore publiées sur GitHub ; restauration indépendante smoke non réalisée |
 
-Les liens relatifs visent les sources et preuves sélectionnées et publiées sur GitHub. Les rapports historiques liés conservent leurs chemins locaux de
+Les liens historiques visent les sources et preuves sélectionnées et publiées sur GitHub ;
+les nouveaux liens M2 désignent des fichiers actuellement locaux. Les rapports historiques liés conservent leurs chemins locaux de
 provenance et leurs SHA-256 originaux ; ces chemins ne sont pas des instructions de lancement.
 Le snapshot React dérivé expose des chemins relatifs et des identifiants d’artefacts externes,
 tout en conservant les empreintes des sources originales. Les datasets et modèles versionnés hors Git sont récupérables via DVC.
@@ -649,18 +738,18 @@ décrivent leur état historique ; les tableaux finaux et la promotion du 29 nov
 
 | Composant | État local | Portée / travail restant |
 |---|---|---|
-| Historique Git | Publié | Code et métadonnées DVC synchronisés avec GitHub |
+| Historique Git M1 | Publié | Code historique et métadonnées DVC M1 synchronisés avec GitHub ; M2 non encore publié sur GitHub |
 | Deep Learning et diagnostics ID/OOD | Terminé pour les sept expériences | Limites OOD documentées |
 | MLflow Tracking et Model Registry | Validés | Imports historiques, provenance et alias vérifiés |
 | Promotion et rollback fonctionnel | Validés | TestClient ; pas de basculement de service sans interruption |
 | Export ONNX et FastAPI | Validés localement | Parité brute et inférences réelles ; précision ONNX complète à compléter |
 | Déploiement piloté par MLflow | Validé localement | Artefacts contrôlés avant démarrage |
 | Frontend React | Intégré et testé | 156 tests React validés en M1.1.E ; 151 lors d’une validation antérieure ; revue navigateur partielle, limites ci-dessus |
-| Versioning Git des dernières modifications | Validé | Publication du commit DVC et clonage indépendant réussis |
-| DVC : données et modèles | Validé | Synchronisation complète et restauration ciblée vérifiée par SHA-256 |
-| Pipeline reproductible de bout en bout | À réaliser | Relier les étapes et leurs entrées/sorties versionnées |
+| Versioning Git M1 | Validé | Publication du commit DVC M1 et clonage indépendant réussis ; publication M2 à effectuer |
+| DVC : données et modèles historiques | Validé | Synchronisation M1 complète et restauration ciblée vérifiée par SHA-256 |
+| Pipeline DVC smoke à six étapes | Exécuté, validé et sorties synchronisées | Publication GitHub des métadonnées M2, restauration indépendante smoke et réinstallation à effectuer ; aucune promotion |
 | Orchestration Prefect | À réaliser | Planification et suivi des tâches |
-| Gestion des erreurs et reprise de bout en bout | Partielle | Erreurs API et outils historiques présents ; orchestration/reprise intégrées à finaliser |
+| Gestion des erreurs et reprise de bout en bout | Partielle | Contrôles d'intégrité et réexécution sélective smoke testés ; mécanisme précis du run cache non formellement démontré ; orchestration à finaliser |
 | Docker et CI GitHub Actions | À réaliser | Conteneurisation et tests automatisés |
 | CD et Continuous Training contrôlé | À réaliser selon les exigences du projet | Déclencheurs, validations et règles de promotion |
 | Monitoring système/modèle et détection de dérive | À réaliser | Télémétrie, alertes et diagnostic de dérive |
@@ -681,7 +770,15 @@ décrivent leur état historique ; les tableaux finaux et la promotion du 29 nov
 - Une confiance élevée ne mesure ni la gravité du défaut ni la sécurité de la route.
   L’absence de détection ne prouve pas l’absence de dommage ; inspection humaine requise.
 
-Les perspectives concernent d’abord la reproductibilité et la traçabilité MLOps,
+Le smoke reste technique : métriques nulles, aucune promotion automatique, parité
+limitée à trois images val ID avant NMS. Une nouvelle exécution d'entraînement
+bit à bit identique, la réinstallation indépendante et la portabilité Linux ne
+sont pas démontrées. Les sorties finales M2 sont synchronisées à distance ; leur
+restauration indépendante et la publication GitHub M2 restent à effectuer.
+Les réserves M1 de sécurité et de portabilité restent ouvertes, voir le [guide](docs/DVC_PIPELINE.md#8-limites-et-suite-soumise-à-validation).
+
+Les perspectives concernent d’abord la publication contrôlée des métadonnées M2,
+la restauration indépendante du smoke, la reproductibilité et la traçabilité MLOps,
 puis des réplications multi-seed, une validation ONNX plus étendue et une évaluation
 externe prospective avec protocole gelé. Aucun nouvel entraînement n’est déclenché par ce README.
 
