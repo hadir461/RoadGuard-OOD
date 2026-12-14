@@ -1,0 +1,10 @@
+**
+!requirements-api.txt
+!src/
+!src/**
+!deploy/
+!deploy/roadguard-demo/
+!deploy/roadguard-demo/monitoring.py
+!deploy/roadguard-demo/entrypoint.py
+**/__pycache__/
+**/.env*

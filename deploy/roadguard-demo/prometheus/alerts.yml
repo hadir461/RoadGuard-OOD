@@ -1,0 +1,12 @@
+groups:
+  - name: roadguard
+    rules:
+      - alert: RoadGuardScrapeUnavailable
+        expr: up{job="roadguard"} == 0
+        for: 30s
+        labels: {severity: warning}
+        annotations: {summary: 'RoadGuard API metrics unreachable'}
+      - alert: RoadGuardServerErrors
+        expr: sum(increase(roadguard_http_requests_total{status=~"5.."}[5m])) > 0
+        labels: {severity: warning}
+        annotations: {summary: 'At least one observed server error in the last 5 minutes'}

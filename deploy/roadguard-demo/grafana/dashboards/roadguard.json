@@ -1,0 +1,506 @@
+{
+  "uid": "roadguard-live",
+  "title": "RoadGuard - Live API and Model Monitoring",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "API scrape availability",
+      "type": "stat",
+      "description": "Availability of the metrics endpoint, not proof of model accuracy.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "up{job=\"roadguard\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": true,
+          "range": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "HTTP requests / status",
+      "type": "timeseries",
+      "description": "Actual HTTP responses since process start.",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (status) (roadguard_http_requests_total)",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "HTTP p95 /predict (5m)",
+      "type": "timeseries",
+      "description": "End-to-end API latency, not historical benchmark.",
+      "gridPos": {
+        "x": 0,
+        "y": 7,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(roadguard_http_duration_seconds_bucket{route=\"/predict\"}[5m])))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "CPU process",
+      "type": "timeseries",
+      "description": "CPU percentage of one logical core; can exceed 100%.",
+      "gridPos": {
+        "x": 12,
+        "y": 7,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "rate(process_cpu_seconds_total{job=\"roadguard\"}[1m]) * 100",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "RAM process",
+      "type": "timeseries",
+      "description": "Resident memory of API process, not total Windows RAM.",
+      "gridPos": {
+        "x": 0,
+        "y": 14,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "process_resident_memory_bytes{job=\"roadguard\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bytes"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Successful JSON predictions",
+      "type": "stat",
+      "description": "Counts /predict only, not PNG visualization calls.",
+      "gridPos": {
+        "x": 12,
+        "y": 14,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "roadguard_predictions_total",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": true,
+          "range": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Detected objects by class",
+      "type": "timeseries",
+      "description": "Predicted classes, not annotated ground truth.",
+      "gridPos": {
+        "x": 0,
+        "y": 21,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "roadguard_detected_objects_total{model=\"B5_DG\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Confidence mean (5m)",
+      "type": "timeseries",
+      "description": "Confidence proxy, not precision or mAP. No values when no detections.",
+      "gridPos": {
+        "x": 12,
+        "y": 21,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(roadguard_detection_confidence_sum{model=\"B5_DG\"}[5m])) / sum(rate(roadguard_detection_confidence_count{model=\"B5_DG\"}[5m]))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "No-detection fraction (5m)",
+      "type": "timeseries",
+      "description": "Empty results can be correct.",
+      "gridPos": {
+        "x": 0,
+        "y": 28,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(roadguard_empty_predictions_total{model=\"B5_DG\"}[5m])) / sum(rate(roadguard_predictions_total{model=\"B5_DG\"}[5m]))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Engine p95 (5m)",
+      "type": "timeseries",
+      "description": "Histogram estimate from real engine timing.",
+      "gridPos": {
+        "x": 12,
+        "y": 28,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(roadguard_inference_seconds_bucket{model=\"B5_DG\"}[5m])))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "Confidence shift vs preceding 5m",
+      "type": "timeseries",
+      "description": "Exploratory output-shift proxy only. Requires >=20 observed detections in each window; not concept drift or validated threshold.",
+      "gridPos": {
+        "x": 0,
+        "y": 35,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "abs((sum(rate(roadguard_detection_confidence_sum{model=\"B5_DG\"}[5m])) / sum(rate(roadguard_detection_confidence_count{model=\"B5_DG\"}[5m]))) - (sum(rate(roadguard_detection_confidence_sum{model=\"B5_DG\"}[5m] offset 5m)) / sum(rate(roadguard_detection_confidence_count{model=\"B5_DG\"}[5m] offset 5m)))) and on() (sum(increase(roadguard_detection_confidence_count{model=\"B5_DG\"}[5m])) >= 20) and on() (sum(increase(roadguard_detection_confidence_count{model=\"B5_DG\"}[5m] offset 5m)) >= 20)",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Instrumentation parse errors",
+      "type": "stat",
+      "description": "Must remain zero for valid RoadGuard JSON.",
+      "gridPos": {
+        "x": 12,
+        "y": 35,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "roadguard-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "roadguard_monitor_parse_errors_total",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "roadguard-prometheus"
+          },
+          "legendFormat": "{{class_name}} {{status}} {{model}}",
+          "instant": true,
+          "range": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        }
+      }
+    }
+  ],
+  "tags": [
+    "roadguard",
+    "mlops"
+  ]
+}

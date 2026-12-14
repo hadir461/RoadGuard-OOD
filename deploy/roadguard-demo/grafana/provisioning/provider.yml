@@ -1,0 +1,9 @@
+apiVersion: 1
+providers:
+  - name: RoadGuard
+    type: file
+    folder: RoadGuard
+    disableDeletion: true
+    editable: false
+    options:
+      path: /etc/roadguard/dashboards
